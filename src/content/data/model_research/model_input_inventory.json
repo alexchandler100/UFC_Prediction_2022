@@ -1,6 +1,6 @@
 {
   "additional_event_results": {
-    "approved_ufcstats_identity_links": 653,
+    "approved_ufcstats_identity_links": 655,
     "note": "Separate revision-pinned secondary-source research ledger. Unlinked identities do not merge into production history.",
     "production_enabled": false,
     "promotions": [
@@ -23,13 +23,13 @@
         "unresolved_participant_occurrences": 268
       },
       {
-        "bouts": 257,
-        "events": 25,
+        "bouts": 265,
+        "events": 26,
         "first_event_date": "2025-04-03",
-        "last_event_date": "2026-11-14",
+        "last_event_date": "2026-12-11",
         "promotion": "PFL",
         "status": "collected_research_only",
-        "unresolved_participant_occurrences": 378
+        "unresolved_participant_occurrences": 394
       },
       {
         "bouts": 467,
@@ -41,13 +41,13 @@
         "unresolved_participant_occurrences": 524
       },
       {
-        "bouts": 251,
-        "events": 129,
+        "bouts": 260,
+        "events": 133,
         "first_event_date": "2024-02-09",
-        "last_event_date": "2026-11-20",
+        "last_event_date": "2026-12-11",
         "promotion": "ONE",
         "status": "collected_research_only",
-        "unresolved_participant_occurrences": 471
+        "unresolved_participant_occurrences": 487
       },
       {
         "bouts": 512,
@@ -68,31 +68,31 @@
         "unresolved_participant_occurrences": 749
       },
       {
-        "bouts": 1003,
-        "events": 74,
+        "bouts": 1015,
+        "events": 75,
         "first_event_date": "2022-01-28",
-        "last_event_date": "2026-10-30",
+        "last_event_date": "2026-12-04",
         "promotion": "ACA",
         "status": "collected_research_only",
-        "unresolved_participant_occurrences": 1825
+        "unresolved_participant_occurrences": 1846
       },
       {
-        "bouts": 641,
-        "events": 61,
+        "bouts": 654,
+        "events": 62,
         "first_event_date": "2023-02-10",
-        "last_event_date": "2026-11-21",
+        "last_event_date": "2026-12-05",
         "promotion": "OKTAGON",
         "status": "collected_research_only",
-        "unresolved_participant_occurrences": 1123
+        "unresolved_participant_occurrences": 1148
       },
       {
-        "bouts": 569,
-        "events": 48,
+        "bouts": 606,
+        "events": 51,
         "first_event_date": "2024-02-23",
-        "last_event_date": "2026-11-14",
+        "last_event_date": "2026-12-05",
         "promotion": "Cage Warriors",
         "status": "collected_research_only",
-        "unresolved_participant_occurrences": 1128
+        "unresolved_participant_occurrences": 1202
       },
       {
         "bouts": 1424,
@@ -131,10 +131,10 @@
         "unresolved_participant_occurrences": 406
       }
     ],
-    "records": 7232
+    "records": 7311
   },
   "coverage_note": "A dataset being stored does not mean production uses it. Winner, outcome and simulation models have different contracts. Historical results, post-fight stats, and later market prices must not enter earlier forecasts.",
-  "data_through": "2026-11-21",
+  "data_through": "2026-12-05",
   "evaluation_rule": "Use all valid chronological coverage; select settings on earlier fights, test on later untouched cards, and compare probability quality and price-matched returns with the market. No automatic promotion.",
   "external_history_enabled": false,
   "external_history_records_available": 10448,
@@ -225,8 +225,8 @@
   "feature_count": 82,
   "layoff_contract": "For this point-in-time feature contract: log(1+days) per fighter, capped at five years, then fighter minus opponent. No recorded history uses two years plus has_history. This is time since the latest replayed source fight, not necessarily the latest MMA fight anywhere.",
   "layoff_feature_present": true,
-  "model_id": "3b2b61a685d5d21d890d",
-  "model_sha256": "8a23d2be3317101447e2dd66c80277ed755e62cd7d6450382979b92f28848628",
+  "model_id": "7af075c3733fb0735413",
+  "model_sha256": "35895b685e9aeee61986b063bb426866882d2f831d2c6c8d0f69035e217a6fdd",
   "model_version": "point-in-time-elo-logistic-v2",
   "next_feature_candidates": [
     {
@@ -397,8 +397,8 @@
       "sha256": "bd993561ef4af4ada404e09e1bf3058cfca99a6426eb98431852d35502fe52b8"
     }
   ],
-  "training_fights": 4982,
-  "training_window_start": "2016-11-26",
+  "training_fights": 4971,
+  "training_window_start": "2016-12-09",
   "uncertainty_scope": {
     "production_winner": "zero-intercept L2 logistic with symmetric logit calibration",
     "published_bayesian_winner": {

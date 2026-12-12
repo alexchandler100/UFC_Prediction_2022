@@ -85,13 +85,13 @@
     "dataset_sha256": "35403eeecf8dcd7171f4b0ec50077f463b134f7e5c8396372a5f1fe05cfcd4ff",
     "execution_enabled": false,
     "forecast_metrics": {
-      "accuracy": 0.5875706214689266,
-      "brier_score": 0.257638140393008,
-      "count": 177,
-      "expected_calibration_error": 0.14227585334802262,
-      "log_loss": 0.7325500424011555,
-      "positive_rate": 0.5141242937853108,
-      "roc_auc": 0.6127012522361359
+      "accuracy": 0.6031746031746031,
+      "brier_score": 0.25058313123775267,
+      "count": 189,
+      "expected_calibration_error": 0.13614781711322754,
+      "log_loss": 0.7152156612855498,
+      "positive_rate": 0.5238095238095238,
+      "roc_auc": 0.6300785634118967
     },
     "hypothetical_profit_units": 2.657962879925039,
     "hypothetical_risk_units": 63.0,
@@ -108,8 +108,8 @@
       "minimum_shadow_selections": 100,
       "positive_clv_requirement_met": false,
       "positive_return_requirement_met": false,
-      "scored_fights": 177,
-      "settled_events": 14,
+      "scored_fights": 189,
+      "settled_events": 15,
       "shadow_selections": 63,
       "status": "collecting_prospective_evidence"
     },
@@ -120,8 +120,8 @@
       "definition": "whole-card bootstrap of one-unit Bayesian shadow selections",
       "event_count": 14
     },
-    "scored_forecasts": 177,
-    "settled_events": 14,
+    "scored_forecasts": 189,
+    "settled_events": 15,
     "settled_shadow_selections": 63,
     "source": "weekly_prediction_history",
     "source_limit": "timestamped weekly publication; not yet an immutable T-24 decision/CLV ledger",
@@ -498,51 +498,51 @@
     "locked_forecasts": 172,
     "metrics": {
       "bayesian_logistic": {
-        "accuracy": 0.5894039735099338,
-        "brier_score": 0.26142208296815267,
-        "count": 151,
-        "expected_calibration_error": 0.15818615278558074,
-        "log_loss": 0.7892862981753616,
-        "positive_rate": 0.5298013245033113,
-        "roc_auc": 0.6281690140845071
+        "accuracy": 0.6073619631901841,
+        "brier_score": 0.2521557950403542,
+        "count": 163,
+        "expected_calibration_error": 0.15141835414582283,
+        "log_loss": 0.7608107319161044,
+        "positive_rate": 0.5398773006134969,
+        "roc_auc": 0.6498484848484849
       },
       "frozen_blend": {
-        "accuracy": 0.5827814569536424,
-        "brier_score": 0.2610318341906819,
-        "count": 151,
-        "expected_calibration_error": 0.1669256567561475,
-        "log_loss": 0.807718333191982,
-        "positive_rate": 0.5298013245033113,
-        "roc_auc": 0.6269366197183098
+        "accuracy": 0.6012269938650306,
+        "brier_score": 0.25188674457945315,
+        "count": 163,
+        "expected_calibration_error": 0.15156064697917884,
+        "log_loss": 0.7779509095864424,
+        "positive_rate": 0.5398773006134969,
+        "roc_auc": 0.649090909090909
       },
       "published_production": {
-        "accuracy": 0.5827814569536424,
-        "brier_score": 0.26025741425143,
-        "count": 151,
-        "expected_calibration_error": 0.16060327416308898,
-        "log_loss": 0.8307259886164149,
-        "positive_rate": 0.5298013245033113,
-        "roc_auc": 0.6255281690140845
+        "accuracy": 0.6012269938650306,
+        "brier_score": 0.2512882342554539,
+        "count": 163,
+        "expected_calibration_error": 0.14629077142456143,
+        "log_loss": 0.7994422698629657,
+        "positive_rate": 0.5398773006134969,
+        "roc_auc": 0.6472727272727272
       }
     },
     "paired_log_loss_intervals": {
       "bayesian_minus_production": {
         "bootstrap_samples": 10000,
-        "ci_95_lower": -0.11053566059252397,
-        "ci_95_upper": 0.010818001153171969,
+        "ci_95_lower": -0.10333402264015276,
+        "ci_95_upper": 0.010598126080108993,
         "definition": "bayesian_probability minus published production log loss",
-        "event_count": 12,
-        "fight_count": 151,
-        "point_difference": -0.04143969044105293
+        "event_count": 13,
+        "fight_count": 163,
+        "point_difference": -0.0386315379468607
       },
       "blend_minus_production": {
         "bootstrap_samples": 10000,
-        "ci_95_lower": -0.06080779694293988,
-        "ci_95_upper": 0.005623454425882943,
+        "ci_95_lower": -0.05697835885137054,
+        "ci_95_upper": 0.00545130918747348,
         "definition": "frozen_blend_probability minus published production log loss",
-        "event_count": 12,
-        "fight_count": 151,
-        "point_difference": -0.02300765542443267
+        "event_count": 13,
+        "fight_count": 163,
+        "point_difference": -0.021491360276523163
       }
     },
     "paper_only": true,
@@ -557,10 +557,10 @@
       "minimum_settled_events": 20,
       "status": "collecting_prospective_evidence"
     },
-    "scored_dataset_sha256": "a2a23483a591311c46d1b55ab1221a77b5503c5c1abe1d56b3bf635cfc66e525",
-    "scored_fights": 151,
-    "settled_events": 12,
-    "unresolved_completed_forecasts": 5
+    "scored_dataset_sha256": "fca1dec720c88fd287fa1937289e0f0b3c533392e276cad1b17d0b77a34e4e85",
+    "scored_fights": 163,
+    "settled_events": 13,
+    "unresolved_completed_forecasts": 7
   },
   "prospective_model_market_comparison": {
     "blend": {
@@ -1001,8 +1001,8 @@
     "status": "collecting_results"
   },
   "quote_dataset_sha256": "841385b310f9cc011d54012ab0f1e33467917e789bbbd7d990d9fcaae8099de3",
-  "report_sha256": "2cac06c3494b71af09c72de6969d3ebadfca1ac5bf770f89f033b045093dedef",
-  "result_source_sha256": "29252a4ea11b864f3865f1d46ef7f8d1d149e5404bec9868372d6083c6f9d70d",
+  "report_sha256": "dabf30af0cffbed2cf62330af1effd4f4b60c072d241d324cff18db42fac18cc",
+  "result_source_sha256": "4c20b6f348b173d5d4fd44ba42f7a65e417cc7ee57ef045023f64e8854339d66",
   "schema_version": 6,
   "settlement_dataset_sha256": "287dc1b08bcba9137238edcd7e62d1ed7c91d21e2190bcee1689eb88c707e937",
   "settlements_total": 125,

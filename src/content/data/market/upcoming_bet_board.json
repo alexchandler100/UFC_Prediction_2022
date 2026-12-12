@@ -8,14 +8,14 @@
     "one_selection_per_fight": true,
     "ranking": "calibrated_mean_expected_return_descending"
   },
-  "announced_event_count": 7,
-  "announced_matchup_count": 55,
+  "announced_event_count": 6,
+  "announced_matchup_count": 62,
   "bayesian_kelly": {
     "calibration_artifact_sha256": "2e84f775d3cfec880299d798214205805caf46ee008050a12d335215a16a1a7c",
     "moneyline_only": false,
     "policy_version": "robust-bayesian-kelly-moneyline-v1",
     "total_rounds": {
-      "calibration_artifact_sha256": "78f3c084a957f3f7d649128ae800d1655e1605e4e0038feac781a700ac7c1cfb",
+      "calibration_artifact_sha256": "a1f4fa8310a680e9c6469b604617899d6fd20eae1c1a1fd0a6614c4798fc7477",
       "policy_version": "robust-bayesian-kelly-totals-v1",
       "status": "available"
     }
@@ -23,9 +23,9 @@
   "bets": [],
   "eligible_offer_count": 0,
   "execution_enabled": false,
-  "forecast_publication_sha256": "2bf916b7fe864fd4aed3af1ebf696a30d6fe1b6d4f8845b4a49bff9a9ee7474a",
-  "market_evaluable_matchup_count": 7,
-  "market_matched_matchup_count": 8,
+  "forecast_publication_sha256": "575d89947e4ca90c142e2895f4efc2981ade4743e586ee365a5c4a5f80e9ef79",
+  "market_evaluable_matchup_count": 5,
+  "market_matched_matchup_count": 6,
   "market_matchups": [
     {
       "book_count": 4,
@@ -302,161 +302,6 @@
       "matchup_id": "matchup_ebfcd1e62188fc8037b9556126bb907220227fee2f25496a0ecf5aa24bed9a71"
     },
     {
-      "book_count": 8,
-      "book_quotes": [
-        {
-          "book": "Bally Bet",
-          "book_key": "ballybet",
-          "fighter_moneyline": -177,
-          "first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
-          "no_vig_fighter_probability": 0.6053006554573952,
-          "opponent_moneyline": 140,
-          "source_quote_updated_at_utc": "2026-11-14T18:24:42.000000Z"
-        },
-        {
-          "book": "BetOnline.ag",
-          "book_key": "betonlineag",
-          "fighter_moneyline": -171,
-          "first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
-          "no_vig_fighter_probability": 0.6072179143416189,
-          "opponent_moneyline": 145,
-          "source_quote_updated_at_utc": "2026-11-14T18:24:35.000000Z"
-        },
-        {
-          "book": "betPARX",
-          "book_key": "betparx",
-          "fighter_moneyline": -177,
-          "first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
-          "no_vig_fighter_probability": 0.6053006554573952,
-          "opponent_moneyline": 140,
-          "source_quote_updated_at_utc": "2026-11-14T18:24:14.000000Z"
-        },
-        {
-          "book": "BetRivers",
-          "book_key": "betrivers",
-          "fighter_moneyline": -177,
-          "first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
-          "no_vig_fighter_probability": 0.6053006554573952,
-          "opponent_moneyline": 140,
-          "source_quote_updated_at_utc": "2026-11-14T18:24:43.000000Z"
-        },
-        {
-          "book": "BetUS",
-          "book_key": "betus",
-          "fighter_moneyline": -170,
-          "first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
-          "no_vig_fighter_probability": 0.6037569709421778,
-          "opponent_moneyline": 142,
-          "source_quote_updated_at_utc": "2026-11-14T18:24:57.000000Z"
-        },
-        {
-          "book": "Betwhale",
-          "book_key": "betwhale",
-          "fighter_moneyline": -185,
-          "first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
-          "no_vig_fighter_probability": 0.6060543230354551,
-          "opponent_moneyline": 137,
-          "source_quote_updated_at_utc": "2026-11-14T18:25:15.000000Z"
-        },
-        {
-          "book": "DraftKings",
-          "book_key": "draftkings",
-          "fighter_moneyline": -170,
-          "first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
-          "no_vig_fighter_probability": 0.6037569709421778,
-          "opponent_moneyline": 142,
-          "source_quote_updated_at_utc": "2026-11-14T18:24:57.000000Z"
-        },
-        {
-          "book": "Hard Rock Bet",
-          "book_key": "hardrockbet",
-          "fighter_moneyline": -175,
-          "first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
-          "no_vig_fighter_probability": 0.60431654676259,
-          "opponent_moneyline": 140,
-          "source_quote_updated_at_utc": "2026-11-14T18:23:43.000000Z"
-        }
-      ],
-      "consensus_fighter_probability": 0.6051255865495256,
-      "event_id": "a1bf037613180253",
-      "event_start_utc": "2026-12-05T17:00:00.000000Z",
-      "latest_source_quote_updated_at_utc": "2026-11-14T18:25:15.000000Z",
-      "matchup_id": "matchup_6fe25dca2c189cbe26e74bb1cb5aed4aaa1fcc3d874284ebd44cdadf441a4d32"
-    },
-    {
-      "book_count": 7,
-      "book_quotes": [
-        {
-          "book": "Bally Bet",
-          "book_key": "ballybet",
-          "fighter_moneyline": -157,
-          "first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
-          "no_vig_fighter_probability": 0.5788611224907825,
-          "opponent_moneyline": 125,
-          "source_quote_updated_at_utc": "2026-11-14T18:24:42.000000Z"
-        },
-        {
-          "book": "BetOnline.ag",
-          "book_key": "betonlineag",
-          "fighter_moneyline": -155,
-          "first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
-          "no_vig_fighter_probability": 0.5850959973966807,
-          "opponent_moneyline": 132,
-          "source_quote_updated_at_utc": "2026-11-14T18:24:35.000000Z"
-        },
-        {
-          "book": "betPARX",
-          "book_key": "betparx",
-          "fighter_moneyline": -157,
-          "first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
-          "no_vig_fighter_probability": 0.5788611224907825,
-          "opponent_moneyline": 125,
-          "source_quote_updated_at_utc": "2026-11-14T18:24:14.000000Z"
-        },
-        {
-          "book": "BetRivers",
-          "book_key": "betrivers",
-          "fighter_moneyline": -157,
-          "first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
-          "no_vig_fighter_probability": 0.5788611224907825,
-          "opponent_moneyline": 125,
-          "source_quote_updated_at_utc": "2026-11-14T18:24:43.000000Z"
-        },
-        {
-          "book": "BetUS",
-          "book_key": "betus",
-          "fighter_moneyline": -155,
-          "first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
-          "no_vig_fighter_probability": 0.5829926410466066,
-          "opponent_moneyline": 130,
-          "source_quote_updated_at_utc": "2026-11-14T18:24:57.000000Z"
-        },
-        {
-          "book": "DraftKings",
-          "book_key": "draftkings",
-          "fighter_moneyline": -155,
-          "first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
-          "no_vig_fighter_probability": 0.5829926410466066,
-          "opponent_moneyline": 130,
-          "source_quote_updated_at_utc": "2026-11-14T18:24:57.000000Z"
-        },
-        {
-          "book": "Hard Rock Bet",
-          "book_key": "hardrockbet",
-          "fighter_moneyline": -155,
-          "first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
-          "no_vig_fighter_probability": 0.5776397515527951,
-          "opponent_moneyline": 125,
-          "source_quote_updated_at_utc": "2026-11-14T18:23:43.000000Z"
-        }
-      ],
-      "consensus_fighter_probability": 0.5807577712164339,
-      "event_id": "a1bf037613180253",
-      "event_start_utc": "2026-12-05T17:00:00.000000Z",
-      "latest_source_quote_updated_at_utc": "2026-11-14T18:24:57.000000Z",
-      "matchup_id": "matchup_a170aed50ede873a7b1147ecf51609e68a94549738347a6065f3ecf67a2ab4cf"
-    },
-    {
       "book_count": 5,
       "book_quotes": [
         {
@@ -610,7 +455,7 @@
   "offers": [],
   "paper_only": true,
   "policy_version": "calibrated-upcoming-paper-allocation-v2",
-  "publication_sha256": "2e1e2aa5af9498d0859567be6189896d7d66231138f9bcaffdf0c691d2048126",
+  "publication_sha256": "1ca3ec14f38683289a00d353c9aa1f7fe7f0a1ac78b181c454acc55986ff3eb0",
   "qualification_policy": "calibrated_mean_5pct_positive_probability_floor_and_stake",
   "qualified_bet_count": 0,
   "schema_version": 2,
