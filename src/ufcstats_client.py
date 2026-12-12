@@ -13,9 +13,10 @@ import hashlib
 import re
 import time
 from dataclasses import dataclass
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlsplit, urlunsplit
 
 import requests
+from bs4 import BeautifulSoup
 from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 
@@ -101,7 +102,36 @@ class UFCStatsClient:
                 f"status={response.status_code}, bytes={len(response.content)}, "
                 f"title={title!r}"
             )
+        self._normalize_links(response)
         return response
+
+    @staticmethod
+    def _normalize_links(response: requests.Response) -> None:
+        """Keep source links absolute and compatible with saved UFCStats IDs.
+
+        The source changed to relative links in late 2026. Every downstream
+        scraper shares this adapter; normalize both anchors and row links.
+        External links and non-HTTP schemes are left untouched.
+        """
+        if urlsplit(response.url).hostname not in {"ufcstats.com", "www.ufcstats.com"}:
+            return
+        soup = BeautifulSoup(response.content, "html.parser")
+        changed = False
+        for node in soup.find_all(True):
+            for attribute in ("href", "data-link"):
+                value = node.get(attribute)
+                if not isinstance(value, str) or not value.strip() or value.startswith("#"):
+                    continue
+                parsed = urlsplit(urljoin(response.url, value))
+                if parsed.scheme not in {"http", "https"} or parsed.hostname not in {"ufcstats.com", "www.ufcstats.com"}:
+                    continue
+                canonical = urlunsplit(("http", "ufcstats.com", parsed.path, parsed.query, parsed.fragment))
+                if canonical != value:
+                    node[attribute] = canonical
+                    changed = True
+        if changed:
+            response._content = str(soup).encode("utf-8")
+            response.encoding = "utf-8"
 
     def _get(self, url: str) -> requests.Response:
         self._wait_for_rate_limit()

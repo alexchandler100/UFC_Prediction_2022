@@ -155,6 +155,21 @@ class CrossPlatformReproductionTests(unittest.TestCase):
 
 
 class UFCStatsClientTests(unittest.TestCase):
+    def test_source_relative_and_redirected_links_keep_canonical_identities(self):
+        from bs4 import BeautifulSoup
+        page = make_response('<a href="/event-details/abc">Event</a>'
+                             '<a href="https://www.ufcstats.com:443/fighter-details/def">Fighter</a>'
+                             '<tr data-link="/fight-details/ghi"></tr>'
+                             '<a href="https://example.com/other">External</a>')
+        page.url = 'https://www.ufcstats.com:443/statistics/events/upcoming'
+        client = UFCStatsClient(session=FakeSession([page]), min_request_interval=0)
+        result = client.get('http://ufcstats.com/statistics/events/upcoming')
+        soup = BeautifulSoup(result.text, 'html.parser')
+        self.assertEqual([a['href'] for a in soup.find_all('a')], [
+            'http://ufcstats.com/event-details/abc', 'http://ufcstats.com/fighter-details/def',
+            'https://example.com/other'])
+        self.assertEqual(soup.tr['data-link'], 'http://ufcstats.com/fight-details/ghi')
+
     def test_literal_target_browser_check(self):
         import hashlib
         for target in ('"00"', "'00'"):
