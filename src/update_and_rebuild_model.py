@@ -30,7 +30,7 @@ from fight_predictor.bayesian_logistic_shadow import (
     build_shadow_forecasts as build_bayesian_logistic_shadow_forecasts,
 )
 from fight_predictor.outcome_model import InsufficientVerifiedScheduleData
-from fight_predictor.upcoming_outcomes import publish_upcoming_outcomes
+from fight_predictor.upcoming_outcomes import publish_upcoming_outcomes, outcome_issuance_is_prospective
 from market_tracker import EarlyMarketObservationStore
 from market_tracker._common import canonical_hash
 from upcoming_bet_board import (
@@ -297,29 +297,32 @@ else:
         )
     else:
         print('Bayesian/logistic paper forecasts were already locked.')
-outcome_publication = build_outcome_forecast_publication(
-    outcome_model,
-    feature_builder,
-    predicted_odds_df,
-    {
-        'date': card_date,
-        'title': card_title,
-        'event_url': predicted_odds_df['event url'].iloc[0],
-        'event_id': predicted_odds_df['event id'].iloc[0],
-    },
-    selected_c=float(outcome_evaluation['selected_c']),
-    training_input_sha256=outcome_training_sha256,
-    model_trained_through=str(point_in_time_fights['date'].max()),
-    forecast_issued_at_utc=predicted_odds_df['forecast issued at'].iloc[0],
-    source_commit_sha=predicted_odds_df['forecast source commit'].iloc[0],
-    unavailable_reason=outcome_evaluation.get('reason', 'Insufficient verified schedule history.'),
-)
-write_outcome_forecast_publication(
-    Path(__file__).resolve().parent
-    / 'content/data/external/outcome_forecasts.json',
-    outcome_publication,
-    archive_directory=Path(__file__).resolve().parent / 'content/data/market/joint_forecast_archive',
-)
+if outcome_issuance_is_prospective(card_date, predicted_odds_df['forecast issued at'].iloc[0]):
+    outcome_publication = build_outcome_forecast_publication(
+        outcome_model,
+        feature_builder,
+        predicted_odds_df,
+        {
+            'date': card_date,
+            'title': card_title,
+            'event_url': predicted_odds_df['event url'].iloc[0],
+            'event_id': predicted_odds_df['event id'].iloc[0],
+        },
+        selected_c=float(outcome_evaluation['selected_c']),
+        training_input_sha256=outcome_training_sha256,
+        model_trained_through=str(point_in_time_fights['date'].max()),
+        forecast_issued_at_utc=predicted_odds_df['forecast issued at'].iloc[0],
+        source_commit_sha=predicted_odds_df['forecast source commit'].iloc[0],
+        unavailable_reason=outcome_evaluation.get('reason', 'Insufficient verified schedule history.'),
+    )
+    write_outcome_forecast_publication(
+        Path(__file__).resolve().parent
+        / 'content/data/external/outcome_forecasts.json',
+        outcome_publication,
+        archive_directory=Path(__file__).resolve().parent / 'content/data/market/joint_forecast_archive',
+    )
+else:
+    print('Skipping same-day outcome research issuance; retaining prior valid records.')
 publish_upcoming_outcomes(
     outcome_model, feature_builder, all_upcoming_forecasts,
     Path(__file__).resolve().parent / 'content/data/external/upcoming_outcome_forecasts',

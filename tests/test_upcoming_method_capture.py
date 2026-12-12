@@ -154,6 +154,24 @@ class UpcomingMethodCaptureTests(unittest.TestCase):
         self.assertEqual([row['matchups'][0]['scheduled_rounds'] for row in publications], [5, 5])
         self.assertEqual([row['event_date'] for row in publications], ['2026-08-30', '2026-09-05'])
 
+    def test_same_day_research_is_skipped_without_blocking_later_cards(self):
+        frame = _forecast_frame()
+        frame['event id'] = ['a' * 16, 'b' * 16]
+        frame['event url'] = ['http://ufcstats.com/event-details/' + value for value in frame['event id']]
+        announced = build_upcoming_forecast_publication(frame, generated_at_utc=OBSERVED)
+        class Builder:
+            def matchup_features(self, *args):
+                return pd.DataFrame([{'skill_diff': 0.25}])
+        model = DiscreteTimeOutcomeModel(['skill_diff'], c_value=0.1).fit(_training_frame())
+        with tempfile.TemporaryDirectory() as directory:
+            prior = Path(directory) / ('a' * 16 + '.json')
+            prior.write_text('preserved prior forecast')
+            publications = publish_upcoming_outcomes(model, Builder(), announced, directory,
+                selected_c=0.1, training_input_sha256='c' * 64, model_trained_through='2026-08-22',
+                forecast_issued_at_utc='2026-08-30T12:00:00Z', source_commit_sha='d' * 40)
+            self.assertEqual(prior.read_text(), 'preserved prior forecast')
+        self.assertEqual([p['event_id'] for p in publications], ['b' * 16])
+
 
 if __name__ == '__main__':
     unittest.main()
