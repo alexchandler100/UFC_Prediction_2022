@@ -155,6 +155,25 @@ class CrossPlatformReproductionTests(unittest.TestCase):
 
 
 class UFCStatsClientTests(unittest.TestCase):
+    def test_current_fight_rows_parse_names_and_source_fight_ids(self):
+        import data_handler.data_handler as handler_module
+        html = '<table class="b-fight-details__table"><tr class="row-clickable b-fight-details__table-row__hover b-fight-details__table-row" data-href="/fight-details/abc">' \
+               '<p><a href="/fighter-details/a">Alpha</a></p><p><a href="/fighter-details/b">Beta</a></p>' \
+               '<p>View Matchup</p><p>Lightweight</p></tr></table>'
+        def response():
+            page = make_response(html)
+            page.url = 'https://www.ufcstats.com/event-details/event'
+            return page
+        client = UFCStatsClient(session=FakeSession([response(), response()]), min_request_interval=0)
+        handler = DataHandler.__new__(DataHandler)
+        with patch.object(handler_module, 'ufcstats_client', client):
+            fights = handler._upcoming_card_fights('http://ufcstats.com/event-details/event', 'Card')
+        self.assertEqual(fights[0][:5], ['Alpha', 'Beta', 'Lightweight',
+                                       'http://ufcstats.com/fighter-details/a', 'http://ufcstats.com/fighter-details/b'])
+        with patch.object(fight_stat_helpers, 'ufcstats_client', client):
+            self.assertEqual(fight_stat_helpers.get_event_fight_urls('http://ufcstats.com/event-details/event'),
+                             ['http://ufcstats.com/fight-details/abc'])
+
     def test_source_relative_and_redirected_links_keep_canonical_identities(self):
         from bs4 import BeautifulSoup
         page = make_response('<a href="/event-details/abc">Event</a>'

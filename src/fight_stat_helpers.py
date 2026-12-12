@@ -716,14 +716,9 @@ def get_event_fight_urls(url):
     """Return the source fight IDs advertised by one UFCStats event page."""
     page = ufcstats_client.get(url, expected_text='b-fight-details__table')
     soup = BeautifulSoup(page.content, "html.parser")
-    rows = soup.find_all(
-        "tr",
-        class_=(
-            "b-fight-details__table-row "
-            "b-fight-details__table-row__hover js-fight-details-click"
-        ),
-    )
-    fight_urls = [row.get('data-link') for row in rows if row.get('data-link')]
+    rows = soup.select('tr.b-fight-details__table-row__hover')
+    fight_urls = [row.get('data-link') or row.get('data-href') for row in rows
+                  if row.get('data-link') or row.get('data-href')]
     if not fight_urls:
         raise UFCStatsError(f'No fight IDs were found for event {url}')
     if len(fight_urls) != len(set(fight_urls)):

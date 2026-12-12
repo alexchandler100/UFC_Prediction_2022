@@ -2081,15 +2081,9 @@ class DataHandler:
             card_link, expected_text='b-fight-details__table'
         )
         soup = BeautifulSoup(page.content, "html.parser")
-        fights = soup.find_all(
-            "tr",
-            {
-                "class": (
-                    "b-fight-details__table-row "
-                    "b-fight-details__table-row__hover js-fight-details-click"
-                )
-            },
-        )
+        # The source renamed its click-handler class in late 2026. Match
+        # the stable fight-row class, independent of JS class names/order.
+        fights = soup.select("tr.b-fight-details__table-row__hover")
         if not fights:
             return []
         fights_list = []

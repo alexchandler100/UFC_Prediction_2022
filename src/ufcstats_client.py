@@ -118,7 +118,7 @@ class UFCStatsClient:
         soup = BeautifulSoup(response.content, "html.parser")
         changed = False
         for node in soup.find_all(True):
-            for attribute in ("href", "data-link"):
+            for attribute in ("href", "data-link", "data-href"):
                 value = node.get(attribute)
                 if not isinstance(value, str) or not value.strip() or value.startswith("#"):
                     continue
