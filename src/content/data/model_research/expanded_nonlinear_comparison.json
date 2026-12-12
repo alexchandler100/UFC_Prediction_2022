@@ -1,0 +1,855 @@
+{
+  "all_candidates_exploratory": {
+    "age_experience": {
+      "accuracy": 0.6363279717536289,
+      "auc": 0.6911622171527221,
+      "brier": 0.22230454662483737,
+      "calibration_intercept": -0.08996235053004954,
+      "calibration_slope": 1.0689529254510224,
+      "ece_10_bin": 0.019971187144068613,
+      "fights": 2549,
+      "log_loss": 0.6347843467117151
+    },
+    "age_exposure": {
+      "accuracy": 0.6347587289132993,
+      "auc": 0.6913367038658365,
+      "brier": 0.22219016338087438,
+      "calibration_intercept": -0.09018923576725629,
+      "calibration_slope": 1.0706321757292128,
+      "ece_10_bin": 0.020006299755875485,
+      "fights": 2549,
+      "log_loss": 0.6345113214283403
+    },
+    "age_weight": {
+      "accuracy": 0.6355433503334641,
+      "auc": 0.6901646217399346,
+      "brier": 0.22264152331781537,
+      "calibration_intercept": -0.09086386462021835,
+      "calibration_slope": 1.0636106634059699,
+      "ece_10_bin": 0.020264183291019405,
+      "fights": 2549,
+      "log_loss": 0.6355368370621686
+    },
+    "baseline": {
+      "accuracy": 0.6386818360141232,
+      "auc": 0.690630741722671,
+      "brier": 0.22247814443613537,
+      "calibration_intercept": -0.08956194892697021,
+      "calibration_slope": 1.0610987238265233,
+      "ece_10_bin": 0.019898777350896353,
+      "fights": 2549,
+      "log_loss": 0.6352212637999964
+    },
+    "experience_curve": {
+      "accuracy": 0.639466457434288,
+      "auc": 0.6906683519329182,
+      "brier": 0.22248410572004448,
+      "calibration_intercept": -0.08968932466752999,
+      "calibration_slope": 1.0618086122633528,
+      "ece_10_bin": 0.01992669605384453,
+      "fights": 2549,
+      "log_loss": 0.6352373308092499
+    },
+    "form_experience": {
+      "accuracy": 0.6398587681443704,
+      "auc": 0.6901196127998027,
+      "brier": 0.22261409016159836,
+      "calibration_intercept": -0.0894333626886204,
+      "calibration_slope": 1.0619532824102969,
+      "ece_10_bin": 0.020288355926435207,
+      "fights": 2549,
+      "log_loss": 0.6355013706295809
+    },
+    "reach_style": {
+      "accuracy": 0.6382895253040408,
+      "auc": 0.690060422960725,
+      "brier": 0.22269968453602929,
+      "calibration_intercept": -0.08887869661406346,
+      "calibration_slope": 1.0541268512333684,
+      "ece_10_bin": 0.019776937560941742,
+      "fights": 2549,
+      "log_loss": 0.6357448565568277
+    },
+    "striking_vulnerability": {
+      "accuracy": 0.637504903883876,
+      "auc": 0.6915962759726246,
+      "brier": 0.2224336108734949,
+      "calibration_intercept": -0.0910860561581782,
+      "calibration_slope": 1.0582392643481788,
+      "ece_10_bin": 0.028303196969690518,
+      "fights": 2549,
+      "log_loss": 0.6353191066016237
+    },
+    "wrestling_vulnerability": {
+      "accuracy": 0.6371125931737937,
+      "auc": 0.6903403415746963,
+      "brier": 0.22262253518269048,
+      "calibration_intercept": -0.08955891686038209,
+      "calibration_slope": 1.0629415843235182,
+      "ece_10_bin": 0.019990888696597476,
+      "fights": 2549,
+      "log_loss": 0.6355760598640504
+    }
+  },
+  "artifact_directory": "artifacts\\expanded_nonlinear\\f509ee41e01eaec31d6bb2a388f72a2575e0c9f8ddae9ae6b965e7f8c1f72181",
+  "cutoff": "2026-11-21",
+  "decision": "Keep production unchanged. Historical search is development evidence, not an established betting edge.",
+  "frozen_next_choice": "age_exposure",
+  "groups": {
+    "age_experience": [
+      "age_experience_diff"
+    ],
+    "age_exposure": [
+      "age_minutes_diff",
+      "age_absorbed_total_diff"
+    ],
+    "age_weight": [
+      "age_weight_diff",
+      "age_squared_weight_diff"
+    ],
+    "experience_curve": [
+      "experience_first_five_diff",
+      "experience_first_fifteen_diff"
+    ],
+    "form_experience": [
+      "striking_form_reliable_diff",
+      "wrestling_form_reliable_diff"
+    ],
+    "reach_style": [
+      "reach_distance_matchup",
+      "reach_wrestling_matchup"
+    ],
+    "striking_vulnerability": [
+      "career_sig_pace_vs_absorption_matchup",
+      "career_sig_accuracy_vs_defence_matchup",
+      "career_power_vs_knockdown_absorption_matchup"
+    ],
+    "wrestling_vulnerability": [
+      "career_td_pace_vs_absorption_matchup",
+      "career_td_accuracy_vs_defence_matchup",
+      "career_control_vs_control_absorption_matchup"
+    ]
+  },
+  "limitations": [
+    "All historical comparisons are exploratory: the feature ideas were developed after other project research examined these years.",
+    "Current corrected source data and profiles are not archived as-of snapshots.",
+    "Eight candidate comparisons are not eight independent significance tests. Only the earlier-years selection policy is the primary comparison; no production promotion is automatic.",
+    "Career exposure is recorded UFC exposure, not full career or medical damage. Missing strike counts are omitted from cumulative exposure.",
+    "No post-November-21 outcomes are used. The following year's feature choice is frozen for future evaluation, not enabled for betting."
+  ],
+  "per_year": {
+    "age_experience": {
+      "2020": {
+        "accuracy": 0.6171171171171171,
+        "auc": 0.6520089285714286,
+        "brier": 0.23298907232949348,
+        "calibration_intercept": 0.0014317012620822837,
+        "calibration_slope": 0.8360158722125869,
+        "ece_10_bin": 0.054244922014383815,
+        "fights": 444,
+        "log_loss": 0.6591007097566497
+      },
+      "2021": {
+        "accuracy": 0.613682092555332,
+        "auc": 0.6486530347289842,
+        "brier": 0.2327297040658745,
+        "calibration_intercept": 0.07986133805757427,
+        "calibration_slope": 0.8480327294491509,
+        "ece_10_bin": 0.029043520764075615,
+        "fights": 497,
+        "log_loss": 0.6572325213755532
+      },
+      "2022": {
+        "accuracy": 0.6264822134387352,
+        "auc": 0.6709505941213258,
+        "brier": 0.2271483963496844,
+        "calibration_intercept": -0.07817133186226509,
+        "calibration_slope": 1.109124549364139,
+        "ece_10_bin": 0.05387075066712581,
+        "fights": 506,
+        "log_loss": 0.6444628404148128
+      },
+      "2023": {
+        "accuracy": 0.6111111111111112,
+        "auc": 0.6665877525252526,
+        "brier": 0.2283486877074298,
+        "calibration_intercept": -0.12715842022633575,
+        "calibration_slope": 1.026951116478202,
+        "ece_10_bin": 0.03579008627347635,
+        "fights": 504,
+        "log_loss": 0.6469581520456832
+      },
+      "2024": {
+        "accuracy": 0.6510721247563352,
+        "auc": 0.7072387446348665,
+        "brier": 0.21792978892815104,
+        "calibration_intercept": -0.06110601588155958,
+        "calibration_slope": 1.3631727667817644,
+        "ece_10_bin": 0.05284702825429707,
+        "fights": 513,
+        "log_loss": 0.6254838897872406
+      },
+      "2025": {
+        "accuracy": 0.6536964980544747,
+        "auc": 0.7124043343184057,
+        "brier": 0.21654231348423736,
+        "calibration_intercept": -0.03893434632026087,
+        "calibration_slope": 1.0846157357085608,
+        "ece_10_bin": 0.042420149213326395,
+        "fights": 514,
+        "log_loss": 0.622972363183926
+      },
+      "2026": {
+        "accuracy": 0.638671875,
+        "auc": 0.6947848302660363,
+        "brier": 0.22173580339489452,
+        "calibration_intercept": -0.13497505211739375,
+        "calibration_slope": 0.9024423404319357,
+        "ece_10_bin": 0.05031329756424175,
+        "fights": 512,
+        "log_loss": 0.6344124291989257
+      }
+    },
+    "age_exposure": {
+      "2020": {
+        "accuracy": 0.6216216216216216,
+        "auc": 0.6507711038961039,
+        "brier": 0.23335138310553527,
+        "calibration_intercept": 0.0017547929888341754,
+        "calibration_slope": 0.8260145917917026,
+        "ece_10_bin": 0.05951014627596142,
+        "fights": 444,
+        "log_loss": 0.6599322613275788
+      },
+      "2021": {
+        "accuracy": 0.6096579476861167,
+        "auc": 0.650097370983447,
+        "brier": 0.23242570015146002,
+        "calibration_intercept": 0.0807542990409949,
+        "calibration_slope": 0.8610893309627172,
+        "ece_10_bin": 0.024610522318045152,
+        "fights": 497,
+        "log_loss": 0.6566038795312057
+      },
+      "2022": {
+        "accuracy": 0.6264822134387352,
+        "auc": 0.6706066291432144,
+        "brier": 0.22708959934175213,
+        "calibration_intercept": -0.0797119566998749,
+        "calibration_slope": 1.112127365733378,
+        "ece_10_bin": 0.06095232896833084,
+        "fights": 506,
+        "log_loss": 0.6442735639747492
+      },
+      "2023": {
+        "accuracy": 0.6071428571428571,
+        "auc": 0.6676609848484848,
+        "brier": 0.22801207441151033,
+        "calibration_intercept": -0.12683426972812134,
+        "calibration_slope": 1.0341264847143259,
+        "ece_10_bin": 0.03562035999401116,
+        "fights": 504,
+        "log_loss": 0.6462525895120326
+      },
+      "2024": {
+        "accuracy": 0.6491228070175439,
+        "auc": 0.7060515661623694,
+        "brier": 0.2181234070312858,
+        "calibration_intercept": -0.06445738054503794,
+        "calibration_slope": 1.355075228721158,
+        "ece_10_bin": 0.04344719038531267,
+        "fights": 513,
+        "log_loss": 0.6258260161436663
+      },
+      "2025": {
+        "accuracy": 0.6517509727626459,
+        "auc": 0.7127377434265364,
+        "brier": 0.21645463638000545,
+        "calibration_intercept": -0.03815603815472032,
+        "calibration_slope": 1.0852192338718374,
+        "ece_10_bin": 0.046993340435443204,
+        "fights": 514,
+        "log_loss": 0.6227975889182392
+      },
+      "2026": {
+        "accuracy": 0.638671875,
+        "auc": 0.6957792158122601,
+        "brier": 0.22144982965068088,
+        "calibration_intercept": -0.13344157439154447,
+        "calibration_slope": 0.9050622731962327,
+        "ece_10_bin": 0.048454160149723854,
+        "fights": 512,
+        "log_loss": 0.6337674274411641
+      }
+    },
+    "age_weight": {
+      "2020": {
+        "accuracy": 0.6126126126126126,
+        "auc": 0.6557832792207792,
+        "brier": 0.23205874327575868,
+        "calibration_intercept": 0.0018059372148866144,
+        "calibration_slope": 0.8461623216701003,
+        "ece_10_bin": 0.06575172548865396,
+        "fights": 444,
+        "log_loss": 0.6571191315525851
+      },
+      "2021": {
+        "accuracy": 0.6016096579476862,
+        "auc": 0.6500000000000001,
+        "brier": 0.23300993394974645,
+        "calibration_intercept": 0.0798379660634102,
+        "calibration_slope": 0.8289706257749803,
+        "ece_10_bin": 0.022887490255307792,
+        "fights": 497,
+        "log_loss": 0.6581018091647831
+      },
+      "2022": {
+        "accuracy": 0.642292490118577,
+        "auc": 0.673405253283302,
+        "brier": 0.22686887905984884,
+        "calibration_intercept": -0.07688085044762093,
+        "calibration_slope": 1.0878868643598212,
+        "ece_10_bin": 0.0605493934506248,
+        "fights": 506,
+        "log_loss": 0.6440020688249187
+      },
+      "2023": {
+        "accuracy": 0.6111111111111112,
+        "auc": 0.6629419191919192,
+        "brier": 0.22940081317803146,
+        "calibration_intercept": -0.13129030553508234,
+        "calibration_slope": 0.9888978503958253,
+        "ece_10_bin": 0.043479570389670374,
+        "fights": 504,
+        "log_loss": 0.6491708459675386
+      },
+      "2024": {
+        "accuracy": 0.6432748538011696,
+        "auc": 0.706249429241119,
+        "brier": 0.2181782212364165,
+        "calibration_intercept": -0.06787268283152216,
+        "calibration_slope": 1.362162633874265,
+        "ece_10_bin": 0.055350857371127625,
+        "fights": 513,
+        "log_loss": 0.6260614779848575
+      },
+      "2025": {
+        "accuracy": 0.6459143968871596,
+        "auc": 0.7116617413048419,
+        "brier": 0.21693786834681744,
+        "calibration_intercept": -0.03443668316177688,
+        "calibration_slope": 1.089910134257806,
+        "ece_10_bin": 0.04243502780836848,
+        "fights": 514,
+        "log_loss": 0.6239254757247997
+      },
+      "2026": {
+        "accuracy": 0.634765625,
+        "auc": 0.6936986552847767,
+        "brier": 0.22200798528623858,
+        "calibration_intercept": -0.1340366558667337,
+        "calibration_slope": 0.9131733191095768,
+        "ece_10_bin": 0.048662487863947286,
+        "fights": 512,
+        "log_loss": 0.6349004135735163
+      }
+    },
+    "baseline": {
+      "2020": {
+        "accuracy": 0.6148648648648649,
+        "auc": 0.654890422077922,
+        "brier": 0.2320716977280447,
+        "calibration_intercept": 0.0017330145744989672,
+        "calibration_slope": 0.8567203742818411,
+        "ece_10_bin": 0.06609043698697757,
+        "fights": 444,
+        "log_loss": 0.6570542509832983
+      },
+      "2021": {
+        "accuracy": 0.6036217303822937,
+        "auc": 0.6504868549172347,
+        "brier": 0.23288516544895485,
+        "calibration_intercept": 0.0804007453430274,
+        "calibration_slope": 0.8384868486806301,
+        "ece_10_bin": 0.02178319685816244,
+        "fights": 497,
+        "log_loss": 0.6578453177915422
+      },
+      "2022": {
+        "accuracy": 0.6383399209486166,
+        "auc": 0.672983114446529,
+        "brier": 0.2268635257767951,
+        "calibration_intercept": -0.07609150053040724,
+        "calibration_slope": 1.1047429377622937,
+        "ece_10_bin": 0.061687996287759075,
+        "fights": 506,
+        "log_loss": 0.6439320532860601
+      },
+      "2023": {
+        "accuracy": 0.6111111111111112,
+        "auc": 0.6636363636363636,
+        "brier": 0.22905127444008969,
+        "calibration_intercept": -0.12810185734403742,
+        "calibration_slope": 0.9986316706159841,
+        "ece_10_bin": 0.039216408766198974,
+        "fights": 504,
+        "log_loss": 0.6484481399445016
+      },
+      "2024": {
+        "accuracy": 0.6491228070175439,
+        "auc": 0.7064929530303491,
+        "brier": 0.21800272700187243,
+        "calibration_intercept": -0.06209742200692282,
+        "calibration_slope": 1.3587717365324956,
+        "ece_10_bin": 0.057208968360520925,
+        "fights": 513,
+        "log_loss": 0.6256697221736596
+      },
+      "2025": {
+        "accuracy": 0.6536964980544747,
+        "auc": 0.711313177237251,
+        "brier": 0.21690045655595494,
+        "calibration_intercept": -0.036797988453916346,
+        "calibration_slope": 1.0751090924984215,
+        "ece_10_bin": 0.042368119000285524,
+        "fights": 514,
+        "log_loss": 0.6237528806113738
+      },
+      "2026": {
+        "accuracy": 0.640625,
+        "auc": 0.6947236373093457,
+        "brier": 0.2217573636428205,
+        "calibration_intercept": -0.13482729756790776,
+        "calibration_slope": 0.903616432068966,
+        "ece_10_bin": 0.05485184349776083,
+        "fights": 512,
+        "log_loss": 0.6346757262150049
+      }
+    },
+    "experience_curve": {
+      "2020": {
+        "accuracy": 0.6171171171171171,
+        "auc": 0.6549715909090909,
+        "brier": 0.23210786917542361,
+        "calibration_intercept": 0.001721293542205787,
+        "calibration_slope": 0.855249927779388,
+        "ece_10_bin": 0.06626038115121875,
+        "fights": 444,
+        "log_loss": 0.6571495117361129
+      },
+      "2021": {
+        "accuracy": 0.6016096579476862,
+        "auc": 0.650324569944823,
+        "brier": 0.23295983070090157,
+        "calibration_intercept": 0.08060864155567833,
+        "calibration_slope": 0.8356852039745142,
+        "ece_10_bin": 0.024075718981290694,
+        "fights": 497,
+        "log_loss": 0.6579959988430905
+      },
+      "2022": {
+        "accuracy": 0.6403162055335968,
+        "auc": 0.6728111319574734,
+        "brier": 0.22690227970862614,
+        "calibration_intercept": -0.07635508441845273,
+        "calibration_slope": 1.1044722577782402,
+        "ece_10_bin": 0.060544847047957734,
+        "fights": 506,
+        "log_loss": 0.6440148566401195
+      },
+      "2023": {
+        "accuracy": 0.6111111111111112,
+        "auc": 0.663604797979798,
+        "brier": 0.22908382155005058,
+        "calibration_intercept": -0.12792629543129086,
+        "calibration_slope": 0.9990542877740892,
+        "ece_10_bin": 0.036905497978094,
+        "fights": 504,
+        "log_loss": 0.6485309182656147
+      },
+      "2024": {
+        "accuracy": 0.6491228070175439,
+        "auc": 0.70678213753006,
+        "brier": 0.21796754380683483,
+        "calibration_intercept": -0.062025792209009355,
+        "calibration_slope": 1.3618613043434207,
+        "ece_10_bin": 0.05807801961197097,
+        "fights": 513,
+        "log_loss": 0.6256052223440178
+      },
+      "2025": {
+        "accuracy": 0.6517509727626459,
+        "auc": 0.7115253466696977,
+        "brier": 0.21686577353440573,
+        "calibration_intercept": -0.0367439712615275,
+        "calibration_slope": 1.076938256361777,
+        "ece_10_bin": 0.045187323336442084,
+        "fights": 514,
+        "log_loss": 0.6236771510709345
+      },
+      "2026": {
+        "accuracy": 0.64453125,
+        "auc": 0.6948766197010724,
+        "brier": 0.22178677405666455,
+        "calibration_intercept": -0.13535348004399186,
+        "calibration_slope": 0.9032869079930846,
+        "ece_10_bin": 0.057586768949133414,
+        "fights": 512,
+        "log_loss": 0.6347330493243484
+      }
+    },
+    "form_experience": {
+      "2020": {
+        "accuracy": 0.6171171171171171,
+        "auc": 0.6548498376623376,
+        "brier": 0.23207733801093697,
+        "calibration_intercept": 0.0018406999953804112,
+        "calibration_slope": 0.8581107200299235,
+        "ece_10_bin": 0.06865059785627167,
+        "fights": 444,
+        "log_loss": 0.6570355784655187
+      },
+      "2021": {
+        "accuracy": 0.6056338028169014,
+        "auc": 0.6503245699448231,
+        "brier": 0.23286759038222368,
+        "calibration_intercept": 0.07999344242578259,
+        "calibration_slope": 0.8425005499867178,
+        "ece_10_bin": 0.022524373716756037,
+        "fights": 497,
+        "log_loss": 0.6577889873946041
+      },
+      "2022": {
+        "accuracy": 0.642292490118577,
+        "auc": 0.6728736710444028,
+        "brier": 0.22688607774279387,
+        "calibration_intercept": -0.07610882349823404,
+        "calibration_slope": 1.107154970930142,
+        "ece_10_bin": 0.06570343438605263,
+        "fights": 506,
+        "log_loss": 0.6439933401505425
+      },
+      "2023": {
+        "accuracy": 0.6091269841269841,
+        "auc": 0.6629261363636364,
+        "brier": 0.22918435819454946,
+        "calibration_intercept": -0.12773895050344924,
+        "calibration_slope": 0.9950673110140085,
+        "ece_10_bin": 0.040094389217074214,
+        "fights": 504,
+        "log_loss": 0.648741754848047
+      },
+      "2024": {
+        "accuracy": 0.6491228070175439,
+        "auc": 0.7054884173997749,
+        "brier": 0.21825053687384888,
+        "calibration_intercept": -0.06131261683170252,
+        "calibration_slope": 1.3543749461266792,
+        "ece_10_bin": 0.05555487553644704,
+        "fights": 513,
+        "log_loss": 0.6261714759944658
+      },
+      "2025": {
+        "accuracy": 0.6575875486381323,
+        "auc": 0.710312949912859,
+        "brier": 0.217160970796428,
+        "calibration_intercept": -0.03650793952678054,
+        "calibration_slope": 1.0787300953053747,
+        "ece_10_bin": 0.045758443818206235,
+        "fights": 514,
+        "log_loss": 0.6243415061091628
+      },
+      "2026": {
+        "accuracy": 0.640625,
+        "auc": 0.6946318478743096,
+        "brier": 0.22177105380538908,
+        "calibration_intercept": -0.13547969747558236,
+        "calibration_slope": 0.9069576817859415,
+        "ece_10_bin": 0.05187193812802459,
+        "fights": 512,
+        "log_loss": 0.6346269879881659
+      }
+    },
+    "reach_style": {
+      "2020": {
+        "accuracy": 0.6171171171171171,
+        "auc": 0.6556006493506494,
+        "brier": 0.23196309921051753,
+        "calibration_intercept": 0.0006552932687534607,
+        "calibration_slope": 0.8617916764179754,
+        "ece_10_bin": 0.06587853326152242,
+        "fights": 444,
+        "log_loss": 0.656782877646191
+      },
+      "2021": {
+        "accuracy": 0.6056338028169014,
+        "auc": 0.6507627393703342,
+        "brier": 0.23268725475950472,
+        "calibration_intercept": 0.08080057174013672,
+        "calibration_slope": 0.8449109639021036,
+        "ece_10_bin": 0.02239652260794888,
+        "fights": 497,
+        "log_loss": 0.6573760371064887
+      },
+      "2022": {
+        "accuracy": 0.6324110671936759,
+        "auc": 0.6728111319574734,
+        "brier": 0.226988215133653,
+        "calibration_intercept": -0.07499413701642536,
+        "calibration_slope": 1.0982895500535803,
+        "ece_10_bin": 0.059318074492995136,
+        "fights": 506,
+        "log_loss": 0.6442048876628053
+      },
+      "2023": {
+        "accuracy": 0.6190476190476191,
+        "auc": 0.663241792929293,
+        "brier": 0.22914552746347183,
+        "calibration_intercept": -0.1265219682284037,
+        "calibration_slope": 0.9949562091930839,
+        "ece_10_bin": 0.03454093334748574,
+        "fights": 504,
+        "log_loss": 0.6486770548900586
+      },
+      "2024": {
+        "accuracy": 0.645224171539961,
+        "auc": 0.7087455480807281,
+        "brier": 0.21766767079159832,
+        "calibration_intercept": -0.061830289861223305,
+        "calibration_slope": 1.3689558396018555,
+        "ece_10_bin": 0.04920385101227986,
+        "fights": 513,
+        "log_loss": 0.6250516012564988
+      },
+      "2025": {
+        "accuracy": 0.6556420233463035,
+        "auc": 0.7091005531560203,
+        "brier": 0.21744429361282397,
+        "calibration_intercept": -0.038723927145748925,
+        "calibration_slope": 1.0619958278479882,
+        "ece_10_bin": 0.04166315016252381,
+        "fights": 514,
+        "log_loss": 0.6249633638902651
+      },
+      "2026": {
+        "accuracy": 0.638671875,
+        "auc": 0.6923524102375817,
+        "brier": 0.22243404521491958,
+        "calibration_intercept": -0.13224150442174493,
+        "calibration_slope": 0.8894815111456935,
+        "ece_10_bin": 0.0475748287194848,
+        "fights": 512,
+        "log_loss": 0.6361915821429779
+      }
+    },
+    "striking_vulnerability": {
+      "2020": {
+        "accuracy": 0.6328828828828829,
+        "auc": 0.6562702922077922,
+        "brier": 0.23256700433194732,
+        "calibration_intercept": -0.0008501289956856541,
+        "calibration_slope": 0.8099881521432829,
+        "ece_10_bin": 0.06838692318035083,
+        "fights": 444,
+        "log_loss": 0.6589982919539342
+      },
+      "2021": {
+        "accuracy": 0.5975855130784709,
+        "auc": 0.6494482310938008,
+        "brier": 0.2329141969304806,
+        "calibration_intercept": 0.08104754221599204,
+        "calibration_slope": 0.8229834366693309,
+        "ece_10_bin": 0.029304582344749495,
+        "fights": 497,
+        "log_loss": 0.658206094819632
+      },
+      "2022": {
+        "accuracy": 0.6383399209486166,
+        "auc": 0.6775953721075673,
+        "brier": 0.2261992845683543,
+        "calibration_intercept": -0.07761938938196457,
+        "calibration_slope": 1.1118641863846281,
+        "ece_10_bin": 0.05456320524170834,
+        "fights": 506,
+        "log_loss": 0.6425714601133963
+      },
+      "2023": {
+        "accuracy": 0.6170634920634921,
+        "auc": 0.6667140151515152,
+        "brier": 0.22857078901462605,
+        "calibration_intercept": -0.12246546987962173,
+        "calibration_slope": 0.9966281944083745,
+        "ece_10_bin": 0.027985040474621796,
+        "fights": 504,
+        "log_loss": 0.64770385602164
+      },
+      "2024": {
+        "accuracy": 0.6491228070175439,
+        "auc": 0.70863900642294,
+        "brier": 0.21774934919872685,
+        "calibration_intercept": -0.06707327527670191,
+        "calibration_slope": 1.3691244729066854,
+        "ece_10_bin": 0.05401174967382592,
+        "fights": 513,
+        "log_loss": 0.6251547171170384
+      },
+      "2025": {
+        "accuracy": 0.6498054474708171,
+        "auc": 0.709903766007426,
+        "brier": 0.2174157183239629,
+        "calibration_intercept": -0.04476232399391798,
+        "calibration_slope": 1.0667862568144155,
+        "ece_10_bin": 0.058228745914550316,
+        "fights": 514,
+        "log_loss": 0.6252518234558571
+      },
+      "2026": {
+        "accuracy": 0.6328125,
+        "auc": 0.6940046200682302,
+        "brier": 0.22240168575022617,
+        "calibration_intercept": -0.13469996761644148,
+        "calibration_slope": 0.8907158239956606,
+        "ece_10_bin": 0.04608537779665998,
+        "fights": 512,
+        "log_loss": 0.636251354175591
+      }
+    },
+    "wrestling_vulnerability": {
+      "2020": {
+        "accuracy": 0.6148648648648649,
+        "auc": 0.6538352272727274,
+        "brier": 0.2323881032819635,
+        "calibration_intercept": 6.244157215069823e-05,
+        "calibration_slope": 0.8548545779740859,
+        "ece_10_bin": 0.06741248513954405,
+        "fights": 444,
+        "log_loss": 0.6576854977131261
+      },
+      "2021": {
+        "accuracy": 0.6096579476861167,
+        "auc": 0.6507302823758521,
+        "brier": 0.23284037928650309,
+        "calibration_intercept": 0.08048335317841467,
+        "calibration_slope": 0.8379344733635818,
+        "ece_10_bin": 0.021580762701273834,
+        "fights": 497,
+        "log_loss": 0.6578120178043917
+      },
+      "2022": {
+        "accuracy": 0.6383399209486166,
+        "auc": 0.6729049405878674,
+        "brier": 0.22690076693643105,
+        "calibration_intercept": -0.07553219369896585,
+        "calibration_slope": 1.1063959992307533,
+        "ece_10_bin": 0.06066499779526208,
+        "fights": 506,
+        "log_loss": 0.6441078928410718
+      },
+      "2023": {
+        "accuracy": 0.6071428571428571,
+        "auc": 0.6606060606060606,
+        "brier": 0.229777565038267,
+        "calibration_intercept": -0.1291453765280643,
+        "calibration_slope": 0.9828177126954041,
+        "ece_10_bin": 0.038593135532967573,
+        "fights": 504,
+        "log_loss": 0.6500971463552647
+      },
+      "2024": {
+        "accuracy": 0.6471734892787524,
+        "auc": 0.7074213874767891,
+        "brier": 0.21802235591195157,
+        "calibration_intercept": -0.06203839097704467,
+        "calibration_slope": 1.3721051762205374,
+        "ece_10_bin": 0.054686654498151514,
+        "fights": 513,
+        "log_loss": 0.6257854632727038
+      },
+      "2025": {
+        "accuracy": 0.6536964980544747,
+        "auc": 0.7113131772372508,
+        "brier": 0.2168663777068268,
+        "calibration_intercept": -0.03638767988414263,
+        "calibration_slope": 1.0816547009357032,
+        "ece_10_bin": 0.046876700343241866,
+        "fights": 514,
+        "log_loss": 0.6236695618358455
+      },
+      "2026": {
+        "accuracy": 0.638671875,
+        "auc": 0.6951672862453532,
+        "brier": 0.22173901290511167,
+        "calibration_intercept": -0.134104130890452,
+        "calibration_slope": 0.9078976883392792,
+        "ece_10_bin": 0.059736262157682025,
+        "fights": 512,
+        "log_loss": 0.6346127414263806
+      }
+    }
+  },
+  "prediction_years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "primary_comparison": {
+    "baseline": {
+      "accuracy": 0.6386818360141232,
+      "auc": 0.690630741722671,
+      "brier": 0.22247814443613537,
+      "calibration_intercept": -0.08956194892697021,
+      "calibration_slope": 1.0610987238265233,
+      "ece_10_bin": 0.019898777350896353,
+      "fights": 2549,
+      "log_loss": 0.6352212637999964
+    },
+    "events": 210,
+    "fights": 2549,
+    "paired_log_loss": {
+      "bootstrap_samples": 4000,
+      "ci_95_lower": -0.0010830912182341627,
+      "ci_95_upper": 0.0005233386856782567,
+      "definition": "candidate_probability minus model_probability paired log loss; negative favors candidate",
+      "event_count": 210,
+      "fight_count": 2549,
+      "method": "nonparametric whole-event block bootstrap",
+      "point_difference": -0.0002597636050821068,
+      "seed": 48
+    },
+    "selected_policy": {
+      "accuracy": 0.6371125931737937,
+      "auc": 0.6909901966829028,
+      "brier": 0.22237535338700057,
+      "calibration_intercept": -0.09064444731690205,
+      "calibration_slope": 1.0633206899031555,
+      "ece_10_bin": 0.020118958476092835,
+      "fights": 2549,
+      "log_loss": 0.6349615001949145
+    }
+  },
+  "production_enabled": false,
+  "selected_by_year": {
+    "2022": "reach_style",
+    "2023": "baseline",
+    "2024": "striking_vulnerability",
+    "2025": "age_experience",
+    "2026": "age_experience"
+  },
+  "selection_rule": "Before each evaluation year, require improvement in log loss and Brier in each of the preceding two years; select lowest combined log loss, ties within 1e-6 favor fewer terms. Otherwise baseline.",
+  "source_sha256": {
+    "src\\content\\data\\processed\\fighter_stats.csv": "b2bfeaa4e76c5401bbbbd01a38a089e5b54895465078f4f56668b53f9bd600dc",
+    "src\\content\\data\\processed\\ufc_fights_point_in_time.csv": "95b641c76008473a4c826dffd23a59677bc052d154730f18f42588a0bc4e76b8",
+    "src\\content\\data\\processed\\ufc_fights_reported_doubled.csv": "29252a4ea11b864f3865f1d46ef7f8d1d149e5404bec9868372d6083c6f9d70d",
+    "src\\evaluate_expanded_nonlinear.py": "7a7161141d9cd792fa6c4a30d94c8fe35f5d5c32f3b346406db8ac1fc0ad9b4d",
+    "src\\evaluate_nonlinear_features.py": "233e454c8c898b75d504fd3c65148d460271effae40f716cd2b39a93908fd3b1",
+    "src\\evaluate_style_matchup_challenger.py": "d3abd5d57ab4abc01db518d11b581741834cb39e7a9808378bf59a23b8f725c0",
+    "src\\fight_predictor\\expanded_nonlinear_research.py": "911d7e9354921e05ec2a361b0b60681a027715301263e1fda3fb7cef04cc612b",
+    "src\\fight_predictor\\point_in_time.py": "0b73dbcce2abb2207288ff943bc162a8e8edc6bd0a2400583f5a8a23b6c550fa",
+    "src\\fight_predictor\\style_matchup.py": "26970b44dbbfd4b4660bee2d22f211ee240f0392a03efcc664093aacf63cf831"
+  },
+  "version": 1
+}

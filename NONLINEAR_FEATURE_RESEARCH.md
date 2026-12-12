@@ -1,5 +1,77 @@
 # Nonlinear winner-feature experiment
 
+## Expanded search started December 12, 2026
+
+Completed: the historical selection procedure scored 0.634962 log loss
+against 0.635221 for the baseline across 2,549 fights on 210 cards. The
+candidate-minus-baseline difference was -0.000260, with a whole-card 95%
+interval of -0.001083 to +0.000523. This is not a convincing improvement.
+Brier improved slightly (0.222478 to 0.222375), while winner accuracy and
+ten-bin calibration error were slightly worse.
+
+The fixed-family comparisons below are exploratory, not independent final
+tests. Lower scores are better:
+
+| Family | 2022–26 log loss | Brier |
+| --- | ---: | ---: |
+| Baseline | 0.635221 | 0.222478 |
+| Age and accumulated exposure | 0.634511 | 0.222190 |
+| Age and experience | 0.634784 | 0.222305 |
+| Experience saturation | 0.635237 | 0.222484 |
+| Striking versus vulnerability | 0.635319 | 0.222434 |
+| Recent form and experience | 0.635501 | 0.222614 |
+| Age and weight class | 0.635537 | 0.222642 |
+| Wrestling versus vulnerability | 0.635576 | 0.222623 |
+| Reach and matchup style | 0.635745 | 0.222700 |
+
+The earlier-years selection rule chose reach/style for 2022, baseline for
+2023, striking/vulnerability for 2024, and age/experience for 2025 and 2026.
+Using 2025–26 results through the fixed cutoff, its next frozen choice is
+age/exposure. That makes it a candidate for a genuinely later evaluation,
+not an approved production model. The simple reach/style and age/weight
+formulas tested here did not improve overall probability accuracy; that
+does not rule out every possible representation of those ideas.
+
+`src/evaluate_expanded_nonlinear.py` compares eight fixed families, including
+the earlier age/experience candidate. The other seven are:
+
+| Family | Question |
+| --- | --- |
+| Age and weight class | Does the age curve differ with the division's weight limit? |
+| Age and accumulated exposure | Does age matter differently after more recorded cage minutes or absorbed strikes? |
+| Experience saturation | Do early UFC appearances contribute differently from later appearances? |
+| Recent form and experience | Are recent-versus-career striking and wrestling changes more informative for established fighters? |
+| Reach and matchup style | Does reach advantage matter differently when the two fighters tend toward distance striking or takedowns? |
+| Striking versus vulnerability | Do striking pace, accuracy, and knockdown strengths exploit the opponent's corresponding weaknesses? |
+| Wrestling versus vulnerability | Do takedown pace, accuracy, and control strengths exploit the opponent's corresponding weaknesses? |
+
+The existing 30-feature style experiment already found a small, uncertain
+improvement (log-loss change -0.00042, interval -0.00336 to +0.00247 over
+1,857 fights). The two vulnerability groups therefore test smaller portions
+of existing research rather than claiming a newly discovered idea.
+
+This expanded experiment fixes its data cutoff at November 21, 2026. Each
+candidate generates predictions for 2020–26 with training and model settings
+based only on earlier fights. For each evaluated year from 2022 onward, the
+selection rule examines only the preceding two years: a family must improve
+both probability-error scores in each year. It chooses the qualifying family
+with the lowest combined log loss, or keeps the baseline if none qualifies.
+This evaluates the historical *selection procedure*, rather than selecting
+the best full-period result and presenting that as an unbiased test.
+
+These years have still informed previous project research, so this remains
+exploratory. Newly collected outcomes after November 21 are excluded. The
+next choice is saved without enabling it in live betting. Source hashes,
+per-fight predictions, and the protocol are stored under
+`artifacts/expanded_nonlinear/<source hash>/`; the compact report is
+`src/content/data/model_research/expanded_nonlinear_comparison.json`.
+
+Run with the same single-thread environment settings below, using
+`.venv/Scripts/python.exe src/evaluate_expanded_nonlinear.py`. Tests:
+`.venv/Scripts/python.exe -m unittest discover -s tests -p test_expanded_nonlinear.py`.
+
+## Initial experiment
+
 The live winner model already uses 82 pre-fight differences, including age,
 age squared, reach, logged fight counts, logged time since the last fight,
 ratings, and career/recent striking and wrestling rates. This experiment asks
