@@ -41,6 +41,7 @@ class UFCStatsClient:
     _CHALLENGE_MARKER = "Checking your browser"
     _NONCE_PATTERN = re.compile(r'var\s+nonce\s*=\s*"([^"]+)"')
     _TARGET_PATTERN = re.compile(r"target\s*=\s*new\s+Array\((\d+)\s*\+\s*1\)")
+    _LITERAL_TARGET_PATTERN = re.compile(r'''\btarget\s*=\s*(["'])(0+)\1''')
 
     def __init__(
         self,
@@ -127,11 +128,13 @@ class UFCStatsClient:
     def _solve_challenge(self, response: requests.Response) -> None:
         nonce_match = self._NONCE_PATTERN.search(response.text)
         target_match = self._TARGET_PATTERN.search(response.text)
-        if nonce_match is None or target_match is None:
+        literal_target_match = self._LITERAL_TARGET_PATTERN.search(response.text)
+        if nonce_match is None or (target_match is None and literal_target_match is None):
             raise UFCStatsError("Unrecognized UFCStats browser challenge format")
 
         nonce = nonce_match.group(1)
-        zero_count = int(target_match.group(1))
+        zero_count = (int(target_match.group(1)) if target_match is not None
+                      else len(literal_target_match.group(2)))
         if zero_count < 1 or zero_count > 8:
             raise UFCStatsError(
                 f"Refusing unexpected UFCStats proof-of-work difficulty {zero_count}"

@@ -155,6 +155,29 @@ class CrossPlatformReproductionTests(unittest.TestCase):
 
 
 class UFCStatsClientTests(unittest.TestCase):
+    def test_literal_target_browser_check(self):
+        import hashlib
+        for target in ('"00"', "'00'"):
+            with self.subTest(target=target):
+                challenge = make_response(
+                    '<p>Checking your browser</p><script>var nonce="fixture", '
+                    f'target={target};</script>')
+                page = make_response('<table class="expected-table"></table>')
+                session = FakeSession([challenge, page])
+                client = UFCStatsClient(session=session, min_request_interval=0)
+                self.assertIs(client.get('http://ufcstats.test/events', expected_text='expected-table'), page)
+                data = session.post_calls[0][1]['data']
+                self.assertTrue(hashlib.sha256(f"fixture:{data['n']}".encode()).hexdigest().startswith('00'))
+
+    def test_literal_target_rejects_unknown_or_excessive_difficulty(self):
+        for target in ('"000000000"', '"ab"', '""'):
+            session = FakeSession([make_response(
+                '<p>Checking your browser</p><script>var nonce="fixture", '
+                f'target={target};</script>')])
+            with self.subTest(target=target), self.assertRaises(UFCStatsError):
+                UFCStatsClient(session=session, min_request_interval=0).get('http://ufcstats.test/events')
+            self.assertEqual(session.post_calls, [])
+
     def test_solves_browser_check_and_retries_original_page(self):
         challenge = make_response(
             '<title>Loading…</title><p>Checking your browser…</p>'
