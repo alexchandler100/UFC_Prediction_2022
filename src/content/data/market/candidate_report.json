@@ -1,22 +1,20 @@
 {
   "captured_at_utc": "2026-11-14T18:25:24.558118Z",
   "execution_enabled": false,
-  "generated_at_utc": "2026-12-12T20:28:32.177618+00:00",
+  "generated_at_utc": "2026-12-13T15:47:41.974306+00:00",
   "inputs": {
-    "board": "1ca3ec14f38683289a00d353c9aa1f7fe7f0a1ac78b181c454acc55986ff3eb0",
+    "board": "e3527f90bf12c98e3a980d0a1dac1b67b5dda61b51a1e7c15d049c0277c3c759",
     "calibration": "2e84f775d3cfec880299d798214205805caf46ee008050a12d335215a16a1a7c",
-    "forecasts": "575d89947e4ca90c142e2895f4efc2981ade4743e586ee365a5c4a5f80e9ef79",
+    "forecasts": "51bd250b2efd49f6e0dc67b757c14aaece1bcce43fde7a0f658067641e7414e2",
     "opportunities": "77002044b8e00fd0715257503a89e80ef380d8201ae9a45080ebbbe2d06f176c"
   },
   "paper_only": true,
   "reason_counts_now": {
-    "below_threshold": 74,
-    "expired": 80,
-    "no_calibration": 6,
-    "no_consensus": 6,
-    "no_prices": 56,
-    "uncertainty": 74,
-    "zero_stake": 74
+    "below_threshold": 52,
+    "expired": 52,
+    "no_prices": 47,
+    "uncertainty": 52,
+    "zero_stake": 52
   },
   "reason_labels": {
     "below_threshold": "Adjusted expected return below 5%",
@@ -36,1595 +34,17 @@
   "retrospective_diagnostic_only": true,
   "rows": [
     {
-      "adjusted_ev": -0.038008847653846045,
-      "adjusted_probability": 0.5847397200535446,
-      "book": "Bally Bet",
-      "consensus_books": [
-        "BetAnything",
-        "BetOnline.ag",
-        "betPARX",
-        "BetRivers",
-        "Betwhale",
-        "DraftKings",
-        "FanDuel",
-        "Hard Rock Bet"
-      ],
-      "conservative_ev": -0.057962155381802494,
-      "conservative_probability": 0.5726112388855711,
-      "event_date": "2026-12-12",
-      "event_id": "fa2fca260beeb9c0",
-      "event_start_utc": "2026-12-13T04:00:00.000000Z",
-      "event_title": "UFC 335: Oliveira vs. Lopes",
-      "fighter_name": "Charles Oliveira",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
-      "funded_in_saved_board": false,
-      "line": null,
-      "market": "Moneyline",
-      "matchup_id": "matchup_a39dc3880934774d6f938890ee338d85b496feb3d35db65688962bafa4f7691c",
-      "model_ev": -0.2792088243201405,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.43812796953089506,
-      "moneyline": -155.0,
-      "opponent_name": "Diego Lopes",
-      "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
-      "quote_updated_at_utc": "2026-11-14T18:24:42.000000Z",
-      "raw_market_ev": -0.05538342401492269,
-      "raw_market_probability": 0.5741787030497529,
-      "reasons_at_capture": [
-        "below_threshold",
-        "uncertainty",
-        "zero_stake"
-      ],
-      "reasons_now": [
-        "below_threshold",
-        "uncertainty",
-        "zero_stake",
-        "expired"
-      ],
-      "row_id": "28d3af6b106157ec3bdb12dff5c05d1e4bcd3370c13aafbc3e0045c07d984e44",
-      "selection": "Charles Oliveira",
-      "side": "fighter"
-    },
-    {
-      "adjusted_ev": -0.07396957571940432,
-      "adjusted_probability": 0.4152602799464555,
-      "book": "Bally Bet",
-      "consensus_books": [
-        "BetAnything",
-        "BetOnline.ag",
-        "betPARX",
-        "BetRivers",
-        "Betwhale",
-        "DraftKings",
-        "FanDuel",
-        "Hard Rock Bet"
-      ],
-      "conservative_ev": -0.10137403288174007,
-      "conservative_probability": 0.4029712857032556,
-      "event_date": "2026-12-12",
-      "event_id": "fa2fca260beeb9c0",
-      "event_start_utc": "2026-12-13T04:00:00.000000Z",
-      "event_title": "UFC 335: Oliveira vs. Lopes",
-      "fighter_name": "Charles Oliveira",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
-      "funded_in_saved_board": false,
-      "line": null,
-      "market": "Moneyline",
-      "matchup_id": "matchup_a39dc3880934774d6f938890ee338d85b496feb3d35db65688962bafa4f7691c",
-      "model_ev": 0.25297462794610404,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.5618720304691049,
-      "moneyline": 123.0,
-      "opponent_name": "Diego Lopes",
-      "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
-      "quote_updated_at_utc": "2026-11-14T18:24:42.000000Z",
-      "raw_market_ev": -0.05041850780094903,
-      "raw_market_probability": 0.42582129695024706,
-      "reasons_at_capture": [
-        "below_threshold",
-        "uncertainty",
-        "zero_stake"
-      ],
-      "reasons_now": [
-        "below_threshold",
-        "uncertainty",
-        "zero_stake",
-        "expired"
-      ],
-      "row_id": "9f65b364b48d25dd94c0fa3d08f84fcb8c6d7c5952ac0a5ba50b6dfedaa57797",
-      "selection": "Diego Lopes",
-      "side": "opponent"
-    },
-    {
-      "adjusted_ev": -0.008269201362738232,
-      "adjusted_probability": 0.5869427175608284,
-      "book": "BetAnything",
-      "consensus_books": [
-        "Bally Bet",
-        "BetOnline.ag",
-        "betPARX",
-        "BetRivers",
-        "Betwhale",
-        "DraftKings",
-        "FanDuel",
-        "Hard Rock Bet"
-      ],
-      "conservative_ev": -0.029274979564327452,
-      "conservative_probability": 0.574510726380296,
-      "event_date": "2026-12-12",
-      "event_id": "fa2fca260beeb9c0",
-      "event_start_utc": "2026-12-13T04:00:00.000000Z",
-      "event_title": "UFC 335: Oliveira vs. Lopes",
-      "fighter_name": "Charles Oliveira",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
-      "funded_in_saved_board": false,
-      "line": null,
-      "market": "Moneyline",
-      "matchup_id": "matchup_a39dc3880934774d6f938890ee338d85b496feb3d35db65688962bafa4f7691c",
-      "model_ev": -0.2597148101029704,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.43812796953089506,
-      "moneyline": -145.0,
-      "opponent_name": "Diego Lopes",
-      "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
-      "quote_updated_at_utc": "2026-11-14T18:25:17.000000Z",
-      "raw_market_ev": -0.026559362407448717,
-      "raw_market_probability": 0.5761179283711018,
-      "reasons_at_capture": [
-        "below_threshold",
-        "uncertainty",
-        "zero_stake"
-      ],
-      "reasons_now": [
-        "below_threshold",
-        "uncertainty",
-        "zero_stake",
-        "expired"
-      ],
-      "row_id": "fa82c010eceeeccafd0008674cf66410910ee9e0c6a48a2e12d4763c8b74059b",
-      "selection": "Charles Oliveira",
-      "side": "fighter"
-    },
-    {
-      "adjusted_ev": -0.11192684275578102,
-      "adjusted_probability": 0.4130572824391716,
-      "book": "BetAnything",
-      "consensus_books": [
-        "Bally Bet",
-        "BetOnline.ag",
-        "betPARX",
-        "BetRivers",
-        "Betwhale",
-        "DraftKings",
-        "FanDuel",
-        "Hard Rock Bet"
-      ],
-      "conservative_ev": -0.13900463811773411,
-      "conservative_probability": 0.4004629590150074,
-      "event_date": "2026-12-12",
-      "event_id": "fa2fca260beeb9c0",
-      "event_start_utc": "2026-12-13T04:00:00.000000Z",
-      "event_title": "UFC 335: Oliveira vs. Lopes",
-      "fighter_name": "Charles Oliveira",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
-      "funded_in_saved_board": false,
-      "line": null,
-      "market": "Moneyline",
-      "matchup_id": "matchup_a39dc3880934774d6f938890ee338d85b496feb3d35db65688962bafa4f7691c",
-      "model_ev": 0.20802486550857568,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.5618720304691049,
-      "moneyline": 115.0,
-      "opponent_name": "Diego Lopes",
-      "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
-      "quote_updated_at_utc": "2026-11-14T18:25:17.000000Z",
-      "raw_market_ev": -0.08865354599786879,
-      "raw_market_probability": 0.42388207162889824,
-      "reasons_at_capture": [
-        "below_threshold",
-        "uncertainty",
-        "zero_stake"
-      ],
-      "reasons_now": [
-        "below_threshold",
-        "uncertainty",
-        "zero_stake",
-        "expired"
-      ],
-      "row_id": "e3caefad9f51df049504294bd2fa336ca35af30f47180ff8430eac2a3962ef41",
-      "selection": "Diego Lopes",
-      "side": "opponent"
-    },
-    {
-      "adjusted_ev": -0.01987418350045289,
-      "adjusted_probability": 0.5849137937174717,
-      "book": "BetOnline.ag",
-      "consensus_books": [
-        "Bally Bet",
-        "BetAnything",
-        "betPARX",
-        "BetRivers",
-        "Betwhale",
-        "DraftKings",
-        "FanDuel",
-        "Hard Rock Bet"
-      ],
-      "conservative_ev": -0.040237826089959294,
-      "conservative_probability": 0.5727612973334114,
-      "event_date": "2026-12-12",
-      "event_id": "fa2fca260beeb9c0",
-      "event_start_utc": "2026-12-13T04:00:00.000000Z",
-      "event_title": "UFC 335: Oliveira vs. Lopes",
-      "fighter_name": "Charles Oliveira",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
-      "funded_in_saved_board": false,
-      "line": null,
-      "market": "Moneyline",
-      "matchup_id": "matchup_a39dc3880934774d6f938890ee338d85b496feb3d35db65688962bafa4f7691c",
-      "model_ev": -0.2658396186239056,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.43812796953089506,
-      "moneyline": -148.0,
-      "opponent_name": "Diego Lopes",
-      "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
-      "quote_updated_at_utc": "2026-11-14T18:24:35.000000Z",
-      "raw_market_ev": -0.03760599821138977,
-      "raw_market_probability": 0.5743319042932029,
-      "reasons_at_capture": [
-        "below_threshold",
-        "uncertainty",
-        "zero_stake"
-      ],
-      "reasons_now": [
-        "below_threshold",
-        "uncertainty",
-        "zero_stake",
-        "expired"
-      ],
-      "row_id": "783ec2b4c03fd5a68ea8d08feb92989dcc9785bb8646fde329010a03ffd9c577",
-      "selection": "Charles Oliveira",
-      "side": "fighter"
-    },
-    {
-      "adjusted_ev": -0.06190517380148597,
-      "adjusted_probability": 0.41508620628252835,
-      "book": "BetOnline.ag",
-      "consensus_books": [
-        "Bally Bet",
-        "BetAnything",
-        "betPARX",
-        "BetRivers",
-        "Betwhale",
-        "DraftKings",
-        "FanDuel",
-        "Hard Rock Bet"
-      ],
-      "conservative_ev": -0.08973291455872578,
-      "conservative_probability": 0.4027730466554311,
-      "event_date": "2026-12-12",
-      "event_id": "fa2fca260beeb9c0",
-      "event_start_utc": "2026-12-13T04:00:00.000000Z",
-      "event_title": "UFC 335: Oliveira vs. Lopes",
-      "fighter_name": "Charles Oliveira",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
-      "funded_in_saved_board": false,
-      "line": null,
-      "market": "Moneyline",
-      "matchup_id": "matchup_a39dc3880934774d6f938890ee338d85b496feb3d35db65688962bafa4f7691c",
-      "model_ev": 0.269830788860177,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.5618720304691049,
-      "moneyline": 126.0,
-      "opponent_name": "Diego Lopes",
-      "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
-      "quote_updated_at_utc": "2026-11-14T18:24:35.000000Z",
-      "raw_market_ev": -0.03799010370263867,
-      "raw_market_probability": 0.4256680957067971,
-      "reasons_at_capture": [
-        "below_threshold",
-        "uncertainty",
-        "zero_stake"
-      ],
-      "reasons_now": [
-        "below_threshold",
-        "uncertainty",
-        "zero_stake",
-        "expired"
-      ],
-      "row_id": "c9af297304f8a8e7474cd4e54c76da79fcc5212f47664b57213a262db578e00f",
-      "selection": "Diego Lopes",
-      "side": "opponent"
-    },
-    {
-      "adjusted_ev": -0.038008847653846045,
-      "adjusted_probability": 0.5847397200535446,
-      "book": "betPARX",
-      "consensus_books": [
-        "Bally Bet",
-        "BetAnything",
-        "BetOnline.ag",
-        "BetRivers",
-        "Betwhale",
-        "DraftKings",
-        "FanDuel",
-        "Hard Rock Bet"
-      ],
-      "conservative_ev": -0.057962155381802494,
-      "conservative_probability": 0.5726112388855711,
-      "event_date": "2026-12-12",
-      "event_id": "fa2fca260beeb9c0",
-      "event_start_utc": "2026-12-13T04:00:00.000000Z",
-      "event_title": "UFC 335: Oliveira vs. Lopes",
-      "fighter_name": "Charles Oliveira",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
-      "funded_in_saved_board": false,
-      "line": null,
-      "market": "Moneyline",
-      "matchup_id": "matchup_a39dc3880934774d6f938890ee338d85b496feb3d35db65688962bafa4f7691c",
-      "model_ev": -0.2792088243201405,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.43812796953089506,
-      "moneyline": -155.0,
-      "opponent_name": "Diego Lopes",
-      "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
-      "quote_updated_at_utc": "2026-11-14T18:24:14.000000Z",
-      "raw_market_ev": -0.05538342401492269,
-      "raw_market_probability": 0.5741787030497529,
-      "reasons_at_capture": [
-        "below_threshold",
-        "uncertainty",
-        "zero_stake"
-      ],
-      "reasons_now": [
-        "below_threshold",
-        "uncertainty",
-        "zero_stake",
-        "expired"
-      ],
-      "row_id": "69e5b0940dfd1c6cc69e2a3b6f06d0c4f07d69116a980ec1d4561d43d26170ff",
-      "selection": "Charles Oliveira",
-      "side": "fighter"
-    },
-    {
-      "adjusted_ev": -0.07396957571940432,
-      "adjusted_probability": 0.4152602799464555,
-      "book": "betPARX",
-      "consensus_books": [
-        "Bally Bet",
-        "BetAnything",
-        "BetOnline.ag",
-        "BetRivers",
-        "Betwhale",
-        "DraftKings",
-        "FanDuel",
-        "Hard Rock Bet"
-      ],
-      "conservative_ev": -0.10137403288174007,
-      "conservative_probability": 0.4029712857032556,
-      "event_date": "2026-12-12",
-      "event_id": "fa2fca260beeb9c0",
-      "event_start_utc": "2026-12-13T04:00:00.000000Z",
-      "event_title": "UFC 335: Oliveira vs. Lopes",
-      "fighter_name": "Charles Oliveira",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
-      "funded_in_saved_board": false,
-      "line": null,
-      "market": "Moneyline",
-      "matchup_id": "matchup_a39dc3880934774d6f938890ee338d85b496feb3d35db65688962bafa4f7691c",
-      "model_ev": 0.25297462794610404,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.5618720304691049,
-      "moneyline": 123.0,
-      "opponent_name": "Diego Lopes",
-      "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
-      "quote_updated_at_utc": "2026-11-14T18:24:14.000000Z",
-      "raw_market_ev": -0.05041850780094903,
-      "raw_market_probability": 0.42582129695024706,
-      "reasons_at_capture": [
-        "below_threshold",
-        "uncertainty",
-        "zero_stake"
-      ],
-      "reasons_now": [
-        "below_threshold",
-        "uncertainty",
-        "zero_stake",
-        "expired"
-      ],
-      "row_id": "79a9364041bb3cbedca3c1f2fe1de5c37d7637730566221f3a0465861682f993",
-      "selection": "Diego Lopes",
-      "side": "opponent"
-    },
-    {
-      "adjusted_ev": -0.038008847653846045,
-      "adjusted_probability": 0.5847397200535446,
-      "book": "BetRivers",
-      "consensus_books": [
-        "Bally Bet",
-        "BetAnything",
-        "BetOnline.ag",
-        "betPARX",
-        "Betwhale",
-        "DraftKings",
-        "FanDuel",
-        "Hard Rock Bet"
-      ],
-      "conservative_ev": -0.057962155381802494,
-      "conservative_probability": 0.5726112388855711,
-      "event_date": "2026-12-12",
-      "event_id": "fa2fca260beeb9c0",
-      "event_start_utc": "2026-12-13T04:00:00.000000Z",
-      "event_title": "UFC 335: Oliveira vs. Lopes",
-      "fighter_name": "Charles Oliveira",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
-      "funded_in_saved_board": false,
-      "line": null,
-      "market": "Moneyline",
-      "matchup_id": "matchup_a39dc3880934774d6f938890ee338d85b496feb3d35db65688962bafa4f7691c",
-      "model_ev": -0.2792088243201405,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.43812796953089506,
-      "moneyline": -155.0,
-      "opponent_name": "Diego Lopes",
-      "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
-      "quote_updated_at_utc": "2026-11-14T18:24:44.000000Z",
-      "raw_market_ev": -0.05538342401492269,
-      "raw_market_probability": 0.5741787030497529,
-      "reasons_at_capture": [
-        "below_threshold",
-        "uncertainty",
-        "zero_stake"
-      ],
-      "reasons_now": [
-        "below_threshold",
-        "uncertainty",
-        "zero_stake",
-        "expired"
-      ],
-      "row_id": "9aacd8a563f458b4bffe6965a538a1d6b1a92cefef7298d92a9df99fef4f63ae",
-      "selection": "Charles Oliveira",
-      "side": "fighter"
-    },
-    {
-      "adjusted_ev": -0.07396957571940432,
-      "adjusted_probability": 0.4152602799464555,
-      "book": "BetRivers",
-      "consensus_books": [
-        "Bally Bet",
-        "BetAnything",
-        "BetOnline.ag",
-        "betPARX",
-        "Betwhale",
-        "DraftKings",
-        "FanDuel",
-        "Hard Rock Bet"
-      ],
-      "conservative_ev": -0.10137403288174007,
-      "conservative_probability": 0.4029712857032556,
-      "event_date": "2026-12-12",
-      "event_id": "fa2fca260beeb9c0",
-      "event_start_utc": "2026-12-13T04:00:00.000000Z",
-      "event_title": "UFC 335: Oliveira vs. Lopes",
-      "fighter_name": "Charles Oliveira",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
-      "funded_in_saved_board": false,
-      "line": null,
-      "market": "Moneyline",
-      "matchup_id": "matchup_a39dc3880934774d6f938890ee338d85b496feb3d35db65688962bafa4f7691c",
-      "model_ev": 0.25297462794610404,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.5618720304691049,
-      "moneyline": 123.0,
-      "opponent_name": "Diego Lopes",
-      "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
-      "quote_updated_at_utc": "2026-11-14T18:24:44.000000Z",
-      "raw_market_ev": -0.05041850780094903,
-      "raw_market_probability": 0.42582129695024706,
-      "reasons_at_capture": [
-        "below_threshold",
-        "uncertainty",
-        "zero_stake"
-      ],
-      "reasons_now": [
-        "below_threshold",
-        "uncertainty",
-        "zero_stake",
-        "expired"
-      ],
-      "row_id": "ec5c94e260f53a40878d91fee4685657d36c4f9e8c56eab94bfcc47ad1b1c525",
-      "selection": "Diego Lopes",
-      "side": "opponent"
-    },
-    {
-      "adjusted_ev": -0.052134175269205496,
-      "adjusted_probability": 0.5846988420753177,
-      "book": "Betwhale",
-      "consensus_books": [
-        "Bally Bet",
-        "BetAnything",
-        "BetOnline.ag",
-        "betPARX",
-        "BetRivers",
-        "DraftKings",
-        "FanDuel",
-        "Hard Rock Bet"
-      ],
-      "conservative_ev": -0.07178673089927179,
-      "conservative_probability": 0.5725760012460431,
-      "event_date": "2026-12-12",
-      "event_id": "fa2fca260beeb9c0",
-      "event_start_utc": "2026-12-13T04:00:00.000000Z",
-      "event_title": "UFC 335: Oliveira vs. Lopes",
-      "fighter_name": "Charles Oliveira",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
-      "funded_in_saved_board": false,
-      "line": null,
-      "market": "Moneyline",
-      "matchup_id": "matchup_a39dc3880934774d6f938890ee338d85b496feb3d35db65688962bafa4f7691c",
-      "model_ev": -0.28974285684743106,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.43812796953089506,
-      "moneyline": -161.0,
-      "opponent_name": "Diego Lopes",
-      "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
-      "quote_updated_at_utc": "2026-11-14T18:25:15.000000Z",
-      "raw_market_ev": -0.06924688305191284,
-      "raw_market_probability": 0.5741427273128048,
-      "reasons_at_capture": [
-        "below_threshold",
-        "uncertainty",
-        "zero_stake"
-      ],
-      "reasons_now": [
-        "below_threshold",
-        "uncertainty",
-        "zero_stake",
-        "expired"
-      ],
-      "row_id": "87d5e888fce6950bba2d8c95178d7cc0dbc4c558714f3e8da37ecaf4e948cd0b",
-      "selection": "Charles Oliveira",
-      "side": "fighter"
-    },
-    {
-      "adjusted_ev": -0.08633745256569902,
-      "adjusted_probability": 0.41530115792468225,
-      "book": "Betwhale",
-      "consensus_books": [
-        "Bally Bet",
-        "BetAnything",
-        "BetOnline.ag",
-        "betPARX",
-        "BetRivers",
-        "DraftKings",
-        "FanDuel",
-        "Hard Rock Bet"
-      ],
-      "conservative_ev": -0.11336075322587247,
-      "conservative_probability": 0.4030178394427852,
-      "event_date": "2026-12-12",
-      "event_id": "fa2fca260beeb9c0",
-      "event_start_utc": "2026-12-13T04:00:00.000000Z",
-      "event_title": "UFC 335: Oliveira vs. Lopes",
-      "fighter_name": "Charles Oliveira",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
-      "funded_in_saved_board": false,
-      "line": null,
-      "market": "Moneyline",
-      "matchup_id": "matchup_a39dc3880934774d6f938890ee338d85b496feb3d35db65688962bafa4f7691c",
-      "model_ev": 0.23611846703203088,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.5618720304691049,
-      "moneyline": 120.0,
-      "opponent_name": "Diego Lopes",
-      "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
-      "quote_updated_at_utc": "2026-11-14T18:25:15.000000Z",
-      "raw_market_ev": -0.06311400008817047,
-      "raw_market_probability": 0.4258572726871952,
-      "reasons_at_capture": [
-        "below_threshold",
-        "uncertainty",
-        "zero_stake"
-      ],
-      "reasons_now": [
-        "below_threshold",
-        "uncertainty",
-        "zero_stake",
-        "expired"
-      ],
-      "row_id": "392cac42be2ed23510b4b307b06ccdf95ac7de2dcc5fab952071da67db5fbd8c",
-      "selection": "Diego Lopes",
-      "side": "opponent"
-    },
-    {
-      "adjusted_ev": -0.01935664269026427,
-      "adjusted_probability": 0.5852226487171004,
-      "book": "DraftKings",
-      "consensus_books": [
-        "Bally Bet",
-        "BetAnything",
-        "BetOnline.ag",
-        "betPARX",
-        "BetRivers",
-        "Betwhale",
-        "FanDuel",
-        "Hard Rock Bet"
-      ],
-      "conservative_ev": -0.0397916621692358,
-      "conservative_probability": 0.5730275564473916,
-      "event_date": "2026-12-12",
-      "event_id": "fa2fca260beeb9c0",
-      "event_start_utc": "2026-12-13T04:00:00.000000Z",
-      "event_title": "UFC 335: Oliveira vs. Lopes",
-      "fighter_name": "Charles Oliveira",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
-      "funded_in_saved_board": false,
-      "line": null,
-      "market": "Moneyline",
-      "matchup_id": "matchup_a39dc3880934774d6f938890ee338d85b496feb3d35db65688962bafa4f7691c",
-      "model_ev": -0.2658396186239056,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.43812796953089506,
-      "moneyline": -148.0,
-      "opponent_name": "Diego Lopes",
-      "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
-      "quote_updated_at_utc": "2026-11-14T18:24:57.000000Z",
-      "raw_market_ev": -0.037150492398396184,
-      "raw_market_probability": 0.5746037384074087,
-      "reasons_at_capture": [
-        "below_threshold",
-        "uncertainty",
-        "zero_stake"
-      ],
-      "reasons_now": [
-        "below_threshold",
-        "uncertainty",
-        "zero_stake",
-        "expired"
-      ],
-      "row_id": "7a966514f05c858040a6058ac983202a5e3a1f28d5b254fd97c1e97f36584fd1",
-      "selection": "Charles Oliveira",
-      "side": "fighter"
-    },
-    {
-      "adjusted_ev": -0.07089873312630468,
-      "adjusted_probability": 0.41477735128289966,
-      "book": "DraftKings",
-      "consensus_books": [
-        "Bally Bet",
-        "BetAnything",
-        "BetOnline.ag",
-        "betPARX",
-        "BetRivers",
-        "Betwhale",
-        "FanDuel",
-        "Hard Rock Bet"
-      ],
-      "conservative_ev": -0.09857621626154567,
-      "conservative_probability": 0.40242133202609565,
-      "event_date": "2026-12-12",
-      "event_id": "fa2fca260beeb9c0",
-      "event_start_utc": "2026-12-13T04:00:00.000000Z",
-      "event_title": "UFC 335: Oliveira vs. Lopes",
-      "fighter_name": "Charles Oliveira",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
-      "funded_in_saved_board": false,
-      "line": null,
-      "market": "Moneyline",
-      "matchup_id": "matchup_a39dc3880934774d6f938890ee338d85b496feb3d35db65688962bafa4f7691c",
-      "model_ev": 0.25859334825079516,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.5618720304691049,
-      "moneyline": 124.0,
-      "opponent_name": "Diego Lopes",
-      "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
-      "quote_updated_at_utc": "2026-11-14T18:24:57.000000Z",
-      "raw_market_ev": -0.047112374032595494,
-      "raw_market_probability": 0.42539626159259125,
-      "reasons_at_capture": [
-        "below_threshold",
-        "uncertainty",
-        "zero_stake"
-      ],
-      "reasons_now": [
-        "below_threshold",
-        "uncertainty",
-        "zero_stake",
-        "expired"
-      ],
-      "row_id": "8f73377fd392ec343b3e01c74c23efd585a97077d23471e9a44ee446cf57e83a",
-      "selection": "Diego Lopes",
-      "side": "opponent"
-    },
-    {
-      "adjusted_ev": -0.056014968792045594,
-      "adjusted_probability": 0.5836854009759107,
-      "book": "FanDuel",
-      "consensus_books": [
-        "Bally Bet",
-        "BetAnything",
-        "BetOnline.ag",
-        "betPARX",
-        "BetRivers",
-        "Betwhale",
-        "DraftKings",
-        "Hard Rock Bet"
-      ],
-      "conservative_ev": -0.07539473420594534,
-      "conservative_probability": 0.571702492590217,
-      "event_date": "2026-12-12",
-      "event_id": "fa2fca260beeb9c0",
-      "event_start_utc": "2026-12-13T04:00:00.000000Z",
-      "event_title": "UFC 335: Oliveira vs. Lopes",
-      "fighter_name": "Charles Oliveira",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
-      "funded_in_saved_board": false,
-      "line": null,
-      "market": "Moneyline",
-      "matchup_id": "matchup_a39dc3880934774d6f938890ee338d85b496feb3d35db65688962bafa4f7691c",
-      "model_ev": -0.291422666561145,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.43812796953089506,
-      "moneyline": -162.0,
-      "opponent_name": "Diego Lopes",
-      "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
-      "quote_updated_at_utc": "2026-11-14T18:25:20.000000Z",
-      "raw_market_ev": -0.07289050135229391,
-      "raw_market_probability": 0.5732509113775892,
-      "reasons_at_capture": [
-        "below_threshold",
-        "uncertainty",
-        "zero_stake"
-      ],
-      "reasons_now": [
-        "below_threshold",
-        "uncertainty",
-        "zero_stake",
-        "expired"
-      ],
-      "row_id": "ccf5b4600991c0672e2e358d149a566b39998b3f033ff8c5d87650e08a5db026",
-      "selection": "Charles Oliveira",
-      "side": "fighter"
-    },
-    {
-      "adjusted_ev": -0.05912900620555839,
-      "adjusted_probability": 0.41631459902408924,
-      "book": "FanDuel",
-      "consensus_books": [
-        "Bally Bet",
-        "BetAnything",
-        "BetOnline.ag",
-        "betPARX",
-        "BetRivers",
-        "Betwhale",
-        "DraftKings",
-        "Hard Rock Bet"
-      ],
-      "conservative_ev": -0.08657103058598248,
-      "conservative_probability": 0.4041721103601848,
-      "event_date": "2026-12-12",
-      "event_id": "fa2fca260beeb9c0",
-      "event_start_utc": "2026-12-13T04:00:00.000000Z",
-      "event_title": "UFC 335: Oliveira vs. Lopes",
-      "fighter_name": "Charles Oliveira",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
-      "funded_in_saved_board": false,
-      "line": null,
-      "market": "Moneyline",
-      "matchup_id": "matchup_a39dc3880934774d6f938890ee338d85b496feb3d35db65688962bafa4f7691c",
-      "model_ev": 0.269830788860177,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.5618720304691049,
-      "moneyline": 126.0,
-      "opponent_name": "Diego Lopes",
-      "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
-      "quote_updated_at_utc": "2026-11-14T18:25:20.000000Z",
-      "raw_market_ev": -0.0355470597133517,
-      "raw_market_probability": 0.4267490886224108,
-      "reasons_at_capture": [
-        "below_threshold",
-        "uncertainty",
-        "zero_stake"
-      ],
-      "reasons_now": [
-        "below_threshold",
-        "uncertainty",
-        "zero_stake",
-        "expired"
-      ],
-      "row_id": "ebe72bc2cf5b5c914a22f3353a796a2c575c10721c3f26ecde2f8c783d57bfcb",
-      "selection": "Diego Lopes",
-      "side": "opponent"
-    },
-    {
-      "adjusted_ev": -0.03851821675215461,
-      "adjusted_probability": 0.584430103542808,
-      "book": "Hard Rock Bet",
-      "consensus_books": [
-        "Bally Bet",
-        "BetAnything",
-        "BetOnline.ag",
-        "betPARX",
-        "BetRivers",
-        "Betwhale",
-        "DraftKings",
-        "FanDuel"
-      ],
-      "conservative_ev": -0.05840122920247626,
-      "conservative_probability": 0.5723443508769263,
-      "event_date": "2026-12-12",
-      "event_id": "fa2fca260beeb9c0",
-      "event_start_utc": "2026-12-13T04:00:00.000000Z",
-      "event_title": "UFC 335: Oliveira vs. Lopes",
-      "fighter_name": "Charles Oliveira",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
-      "funded_in_saved_board": false,
-      "line": null,
-      "market": "Moneyline",
-      "matchup_id": "matchup_a39dc3880934774d6f938890ee338d85b496feb3d35db65688962bafa4f7691c",
-      "model_ev": -0.2792088243201405,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.43812796953089506,
-      "moneyline": -155.0,
-      "opponent_name": "Diego Lopes",
-      "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
-      "quote_updated_at_utc": "2026-11-14T18:23:43.000000Z",
-      "raw_market_ev": -0.055831696150750565,
-      "raw_market_probability": 0.5739062239083673,
-      "reasons_at_capture": [
-        "below_threshold",
-        "uncertainty",
-        "zero_stake"
-      ],
-      "reasons_now": [
-        "below_threshold",
-        "uncertainty",
-        "zero_stake",
-        "expired"
-      ],
-      "row_id": "5c02cd77403048c5eed63a16751d97635cf3a34a1d610bfcc0cc9ab0e0cc156b",
-      "selection": "Charles Oliveira",
-      "side": "fighter"
-    },
-    {
-      "adjusted_ev": -0.06496773297131786,
-      "adjusted_probability": 0.41556989645719206,
-      "book": "Hard Rock Bet",
-      "consensus_books": [
-        "Bally Bet",
-        "BetAnything",
-        "BetOnline.ag",
-        "betPARX",
-        "BetRivers",
-        "Betwhale",
-        "DraftKings",
-        "FanDuel"
-      ],
-      "conservative_ev": -0.0925212238510763,
-      "conservative_probability": 0.40332390051063277,
-      "event_date": "2026-12-12",
-      "event_id": "fa2fca260beeb9c0",
-      "event_start_utc": "2026-12-13T04:00:00.000000Z",
-      "event_title": "UFC 335: Oliveira vs. Lopes",
-      "fighter_name": "Charles Oliveira",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
-      "funded_in_saved_board": false,
-      "line": null,
-      "market": "Moneyline",
-      "matchup_id": "matchup_a39dc3880934774d6f938890ee338d85b496feb3d35db65688962bafa4f7691c",
-      "model_ev": 0.26421206855548607,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.5618720304691049,
-      "moneyline": 125.0,
-      "opponent_name": "Diego Lopes",
-      "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
-      "quote_updated_at_utc": "2026-11-14T18:23:43.000000Z",
-      "raw_market_ev": -0.041289003793826495,
-      "raw_market_probability": 0.4260937760916327,
-      "reasons_at_capture": [
-        "below_threshold",
-        "uncertainty",
-        "zero_stake"
-      ],
-      "reasons_now": [
-        "below_threshold",
-        "uncertainty",
-        "zero_stake",
-        "expired"
-      ],
-      "row_id": "cba51622972572b3389bdfa24640232c83cd252ae6b971a9a2ace9669ddc5358",
-      "selection": "Diego Lopes",
-      "side": "opponent"
-    },
-    {
-      "adjusted_ev": null,
-      "adjusted_probability": null,
-      "book": "BetAnything",
-      "consensus_books": [
-        "FanDuel",
-        "Hard Rock Bet"
-      ],
-      "conservative_ev": null,
-      "conservative_probability": null,
-      "event_date": "2026-12-12",
-      "event_id": "fa2fca260beeb9c0",
-      "event_start_utc": "2026-12-13T03:30:00.000000Z",
-      "event_title": "UFC 335: Oliveira vs. Lopes",
-      "fighter_name": "Alex Pereira",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
-      "funded_in_saved_board": false,
-      "line": null,
-      "market": "Moneyline",
-      "matchup_id": "matchup_3c59b086efd6f80871152b4d7c633d5c1dbd191c5b8da2bc0dc2d94356a3082f",
-      "model_ev": 0.3579570430073804,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.5124366200027851,
-      "moneyline": 165.0,
-      "opponent_name": "Sergei Pavlovich",
-      "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
-      "quote_updated_at_utc": "2026-11-14T18:25:17.000000Z",
-      "raw_market_ev": null,
-      "raw_market_probability": null,
-      "reasons_at_capture": [
-        "no_consensus",
-        "no_calibration"
-      ],
-      "reasons_now": [
-        "no_consensus",
-        "no_calibration",
-        "expired"
-      ],
-      "row_id": "c751596958bd83a598f6a805a625974190a6b97abaabd5bac569b6cae39c016f",
-      "selection": "Alex Pereira",
-      "side": "fighter"
-    },
-    {
-      "adjusted_ev": null,
-      "adjusted_probability": null,
-      "book": "BetAnything",
-      "consensus_books": [
-        "FanDuel",
-        "Hard Rock Bet"
-      ],
-      "conservative_ev": null,
-      "conservative_probability": null,
-      "event_date": "2026-12-12",
-      "event_id": "fa2fca260beeb9c0",
-      "event_start_utc": "2026-12-13T03:30:00.000000Z",
-      "event_title": "UFC 335: Oliveira vs. Lopes",
-      "fighter_name": "Alex Pereira",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
-      "funded_in_saved_board": false,
-      "line": null,
-      "market": "Moneyline",
-      "matchup_id": "matchup_3c59b086efd6f80871152b4d7c633d5c1dbd191c5b8da2bc0dc2d94356a3082f",
-      "model_ev": -0.26240411744011083,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.4875633799972149,
-      "moneyline": -195.0,
-      "opponent_name": "Sergei Pavlovich",
-      "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
-      "quote_updated_at_utc": "2026-11-14T18:25:17.000000Z",
-      "raw_market_ev": null,
-      "raw_market_probability": null,
-      "reasons_at_capture": [
-        "no_consensus",
-        "no_calibration"
-      ],
-      "reasons_now": [
-        "no_consensus",
-        "no_calibration",
-        "expired"
-      ],
-      "row_id": "77cdb6bed03e7f06b4992b2f857f7417203af9f2f1c3e359044fd31b0414f277",
-      "selection": "Sergei Pavlovich",
-      "side": "opponent"
-    },
-    {
-      "adjusted_ev": 0.0020723479448119253,
-      "adjusted_probability": 0.3467378366591045,
-      "book": "BetOnline.ag",
-      "consensus_books": [
-        "BetAnything",
-        "FanDuel",
-        "Hard Rock Bet"
-      ],
-      "conservative_ev": -0.05901615659058135,
-      "conservative_probability": 0.3255999458164079,
-      "event_date": "2026-12-12",
-      "event_id": "fa2fca260beeb9c0",
-      "event_start_utc": "2026-12-13T03:30:00.000000Z",
-      "event_title": "UFC 335: Oliveira vs. Lopes",
-      "fighter_name": "Alex Pereira",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
-      "funded_in_saved_board": false,
-      "line": null,
-      "market": "Moneyline",
-      "matchup_id": "matchup_3c59b086efd6f80871152b4d7c633d5c1dbd191c5b8da2bc0dc2d94356a3082f",
-      "model_ev": 0.4809418318080487,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.5124366200027851,
-      "moneyline": 189.0,
-      "opponent_name": "Sergei Pavlovich",
-      "quote_first_observed_at_utc": "2026-10-27T17:29:21.702927Z",
-      "quote_updated_at_utc": "2026-10-27T17:28:45.000000Z",
-      "raw_market_ev": 0.05486669294735269,
-      "raw_market_probability": 0.3650057761063505,
-      "reasons_at_capture": [
-        "below_threshold",
-        "uncertainty",
-        "zero_stake",
-        "expired"
-      ],
-      "reasons_now": [
-        "below_threshold",
-        "uncertainty",
-        "zero_stake",
-        "expired"
-      ],
-      "row_id": "b3614b6499708bc22460eb0f14969f4790f94c058f6cd67fba33a1075849fa76",
-      "selection": "Alex Pereira",
-      "side": "fighter"
-    },
-    {
-      "adjusted_ev": -0.05639909739648419,
-      "adjusted_probability": 0.6532621633408956,
-      "book": "BetOnline.ag",
-      "consensus_books": [
-        "BetAnything",
-        "FanDuel",
-        "Hard Rock Bet"
-      ],
-      "conservative_ev": -0.08676629603940056,
-      "conservative_probability": 0.6322387181265688,
-      "event_date": "2026-12-12",
-      "event_id": "fa2fca260beeb9c0",
-      "event_start_utc": "2026-12-13T03:30:00.000000Z",
-      "event_title": "UFC 335: Oliveira vs. Lopes",
-      "fighter_name": "Alex Pereira",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
-      "funded_in_saved_board": false,
-      "line": null,
-      "market": "Moneyline",
-      "matchup_id": "matchup_3c59b086efd6f80871152b4d7c633d5c1dbd191c5b8da2bc0dc2d94356a3082f",
-      "model_ev": -0.29574178444846744,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.4875633799972149,
-      "moneyline": -225.0,
-      "opponent_name": "Sergei Pavlovich",
-      "quote_first_observed_at_utc": "2026-10-27T17:29:21.702927Z",
-      "quote_updated_at_utc": "2026-10-27T17:28:45.000000Z",
-      "raw_market_ev": -0.08278612104250638,
-      "raw_market_probability": 0.6349942238936495,
-      "reasons_at_capture": [
-        "below_threshold",
-        "uncertainty",
-        "zero_stake",
-        "expired"
-      ],
-      "reasons_now": [
-        "below_threshold",
-        "uncertainty",
-        "zero_stake",
-        "expired"
-      ],
-      "row_id": "8d6476066c2c61b5b6c53b6c227e12f3d436f000783b745d340a87b715d1eafb",
-      "selection": "Sergei Pavlovich",
-      "side": "opponent"
-    },
-    {
-      "adjusted_ev": -0.08461211121996415,
-      "adjusted_probability": 0.3467378366591045,
-      "book": "DraftKings",
-      "consensus_books": [
-        "BetAnything",
-        "FanDuel",
-        "Hard Rock Bet"
-      ],
-      "conservative_ev": -0.1404161430446833,
-      "conservative_probability": 0.3255999458164079,
-      "event_date": "2026-12-12",
-      "event_id": "fa2fca260beeb9c0",
-      "event_start_utc": "2026-12-13T03:30:00.000000Z",
-      "event_title": "UFC 335: Oliveira vs. Lopes",
-      "fighter_name": "Alex Pereira",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
-      "funded_in_saved_board": false,
-      "line": null,
-      "market": "Moneyline",
-      "matchup_id": "matchup_3c59b086efd6f80871152b4d7c633d5c1dbd191c5b8da2bc0dc2d94356a3082f",
-      "model_ev": 0.35283267680735264,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.5124366200027851,
-      "moneyline": 164.0,
-      "opponent_name": "Sergei Pavlovich",
-      "quote_first_observed_at_utc": "2026-11-07T21:24:49.789138Z",
-      "quote_updated_at_utc": "2026-11-07T21:24:17.000000Z",
-      "raw_market_ev": -0.03638475107923478,
-      "raw_market_probability": 0.3650057761063505,
-      "reasons_at_capture": [
-        "below_threshold",
-        "uncertainty",
-        "zero_stake",
-        "expired"
-      ],
-      "reasons_now": [
-        "below_threshold",
-        "uncertainty",
-        "zero_stake",
-        "expired"
-      ],
-      "row_id": "10e0eee2ab211fff877d7e3f2aebefed9afa26b4ddb5ec1c7e32500293aa0b6f",
-      "selection": "Alex Pereira",
-      "side": "fighter"
-    },
-    {
-      "adjusted_ev": -0.01680745113339943,
-      "adjusted_probability": 0.6532621633408956,
-      "book": "DraftKings",
-      "consensus_books": [
-        "BetAnything",
-        "FanDuel",
-        "Hard Rock Bet"
-      ],
-      "conservative_ev": -0.04844879797112356,
-      "conservative_probability": 0.6322387181265688,
-      "event_date": "2026-12-12",
-      "event_id": "fa2fca260beeb9c0",
-      "event_start_utc": "2026-12-13T03:30:00.000000Z",
-      "event_title": "UFC 335: Oliveira vs. Lopes",
-      "fighter_name": "Alex Pereira",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
-      "funded_in_saved_board": false,
-      "line": null,
-      "market": "Moneyline",
-      "matchup_id": "matchup_3c59b086efd6f80871152b4d7c633d5c1dbd191c5b8da2bc0dc2d94356a3082f",
-      "model_ev": -0.2661924886910604,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.4875633799972149,
-      "moneyline": -198.0,
-      "opponent_name": "Sergei Pavlovich",
-      "quote_first_observed_at_utc": "2026-11-07T21:24:49.789138Z",
-      "quote_updated_at_utc": "2026-11-07T21:24:17.000000Z",
-      "raw_market_ev": -0.04430162262470927,
-      "raw_market_probability": 0.6349942238936495,
-      "reasons_at_capture": [
-        "below_threshold",
-        "uncertainty",
-        "zero_stake",
-        "expired"
-      ],
-      "reasons_now": [
-        "below_threshold",
-        "uncertainty",
-        "zero_stake",
-        "expired"
-      ],
-      "row_id": "67c3a33567212d6f4bb72b11a8d54fbddd28b998c6eb0f4d9835acab152a8e17",
-      "selection": "Sergei Pavlovich",
-      "side": "opponent"
-    },
-    {
-      "adjusted_ev": null,
-      "adjusted_probability": null,
-      "book": "FanDuel",
-      "consensus_books": [
-        "BetAnything",
-        "Hard Rock Bet"
-      ],
-      "conservative_ev": null,
-      "conservative_probability": null,
-      "event_date": "2026-12-12",
-      "event_id": "fa2fca260beeb9c0",
-      "event_start_utc": "2026-12-13T03:30:00.000000Z",
-      "event_title": "UFC 335: Oliveira vs. Lopes",
-      "fighter_name": "Alex Pereira",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
-      "funded_in_saved_board": false,
-      "line": null,
-      "market": "Moneyline",
-      "matchup_id": "matchup_3c59b086efd6f80871152b4d7c633d5c1dbd191c5b8da2bc0dc2d94356a3082f",
-      "model_ev": 0.3220864796071856,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.5124366200027851,
-      "moneyline": 158.0,
-      "opponent_name": "Sergei Pavlovich",
-      "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
-      "quote_updated_at_utc": "2026-11-14T18:25:20.000000Z",
-      "raw_market_ev": null,
-      "raw_market_probability": null,
-      "reasons_at_capture": [
-        "no_consensus",
-        "no_calibration"
-      ],
-      "reasons_now": [
-        "no_consensus",
-        "no_calibration",
-        "expired"
-      ],
-      "row_id": "9571c1787172240afa4974e99293cda67e508e239fd21a3e8e7bf60574b5b6e4",
-      "selection": "Alex Pereira",
-      "side": "fighter"
-    },
-    {
-      "adjusted_ev": null,
-      "adjusted_probability": null,
-      "book": "FanDuel",
-      "consensus_books": [
-        "BetAnything",
-        "Hard Rock Bet"
-      ],
-      "conservative_ev": null,
-      "conservative_probability": null,
-      "event_date": "2026-12-12",
-      "event_id": "fa2fca260beeb9c0",
-      "event_start_utc": "2026-12-13T03:30:00.000000Z",
-      "event_title": "UFC 335: Oliveira vs. Lopes",
-      "fighter_name": "Alex Pereira",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
-      "funded_in_saved_board": false,
-      "line": null,
-      "market": "Moneyline",
-      "matchup_id": "matchup_3c59b086efd6f80871152b4d7c633d5c1dbd191c5b8da2bc0dc2d94356a3082f",
-      "model_ev": -0.2746008248821925,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.4875633799972149,
-      "moneyline": -205.0,
-      "opponent_name": "Sergei Pavlovich",
-      "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
-      "quote_updated_at_utc": "2026-11-14T18:25:20.000000Z",
-      "raw_market_ev": null,
-      "raw_market_probability": null,
-      "reasons_at_capture": [
-        "no_consensus",
-        "no_calibration"
-      ],
-      "reasons_now": [
-        "no_consensus",
-        "no_calibration",
-        "expired"
-      ],
-      "row_id": "0063a6941bf3d9bfd94f640bf7444f632557d163e6a5f6aab6302e7e3b4e3ee5",
-      "selection": "Sergei Pavlovich",
-      "side": "opponent"
-    },
-    {
-      "adjusted_ev": null,
-      "adjusted_probability": null,
-      "book": "Hard Rock Bet",
-      "consensus_books": [
-        "BetAnything",
-        "FanDuel"
-      ],
-      "conservative_ev": null,
-      "conservative_probability": null,
-      "event_date": "2026-12-12",
-      "event_id": "fa2fca260beeb9c0",
-      "event_start_utc": "2026-12-13T03:30:00.000000Z",
-      "event_title": "UFC 335: Oliveira vs. Lopes",
-      "fighter_name": "Alex Pereira",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
-      "funded_in_saved_board": false,
-      "line": null,
-      "market": "Moneyline",
-      "matchup_id": "matchup_3c59b086efd6f80871152b4d7c633d5c1dbd191c5b8da2bc0dc2d94356a3082f",
-      "model_ev": 0.33233521200724137,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.5124366200027851,
-      "moneyline": 160.0,
-      "opponent_name": "Sergei Pavlovich",
-      "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
-      "quote_updated_at_utc": "2026-11-14T18:23:43.000000Z",
-      "raw_market_ev": null,
-      "raw_market_probability": null,
-      "reasons_at_capture": [
-        "no_consensus",
-        "no_calibration"
-      ],
-      "reasons_now": [
-        "no_consensus",
-        "no_calibration",
-        "expired"
-      ],
-      "row_id": "50027f46bea2c398a407be4e6de62d4b83139a46c2822dd67782322892411db9",
-      "selection": "Alex Pereira",
-      "side": "fighter"
-    },
-    {
-      "adjusted_ev": null,
-      "adjusted_probability": null,
-      "book": "Hard Rock Bet",
-      "consensus_books": [
-        "BetAnything",
-        "FanDuel"
-      ],
-      "conservative_ev": null,
-      "conservative_probability": null,
-      "event_date": "2026-12-12",
-      "event_id": "fa2fca260beeb9c0",
-      "event_start_utc": "2026-12-13T03:30:00.000000Z",
-      "event_title": "UFC 335: Oliveira vs. Lopes",
-      "fighter_name": "Alex Pereira",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
-      "funded_in_saved_board": false,
-      "line": null,
-      "market": "Moneyline",
-      "matchup_id": "matchup_3c59b086efd6f80871152b4d7c633d5c1dbd191c5b8da2bc0dc2d94356a3082f",
-      "model_ev": -0.2686549300041776,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.4875633799972149,
-      "moneyline": -200.0,
-      "opponent_name": "Sergei Pavlovich",
-      "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
-      "quote_updated_at_utc": "2026-11-14T18:23:43.000000Z",
-      "raw_market_ev": null,
-      "raw_market_probability": null,
-      "reasons_at_capture": [
-        "no_consensus",
-        "no_calibration"
-      ],
-      "reasons_now": [
-        "no_consensus",
-        "no_calibration",
-        "expired"
-      ],
-      "row_id": "549ccda15adccb765d6137c00229623fd9c876c435d62653abef8131e0993352",
-      "selection": "Sergei Pavlovich",
-      "side": "opponent"
-    },
-    {
-      "book": null,
-      "event_date": "2026-12-12",
-      "event_id": "fa2fca260beeb9c0",
-      "event_title": "UFC 335: Oliveira vs. Lopes",
-      "fighter_name": "Brandon Moreno",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
-      "funded_in_saved_board": false,
-      "market": "Moneyline",
-      "matchup_id": "matchup_5783bd43573352bd81117ee37250164b7162dda0ba25bb235b650111ad2e745d",
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.6488357261554338,
-      "opponent_name": "Charles Johnson",
-      "reasons_at_capture": [
-        "no_prices"
-      ],
-      "reasons_now": [
-        "no_prices"
-      ],
-      "row_id": "4bd804a9045bb22c272152560689c53f9e78bb409c9dad53a035b6f0b8bac83a",
-      "selection": null
-    },
-    {
-      "book": null,
-      "event_date": "2026-12-12",
-      "event_id": "fa2fca260beeb9c0",
-      "event_title": "UFC 335: Oliveira vs. Lopes",
-      "fighter_name": "King Green",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
-      "funded_in_saved_board": false,
-      "market": "Moneyline",
-      "matchup_id": "matchup_57dc57e548e0c6319f4b5a7d5fb7aae475d3f882e887a2f929a31fc01bd957bc",
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.5424170119061672,
-      "opponent_name": "Jared Gordon",
-      "reasons_at_capture": [
-        "no_prices"
-      ],
-      "reasons_now": [
-        "no_prices"
-      ],
-      "row_id": "eed07c3ff83b9f5f35ace5c2f4d1bfd2fe09678ddf9398b7462f749397b945a8",
-      "selection": null
-    },
-    {
-      "book": null,
-      "event_date": "2026-12-12",
-      "event_id": "fa2fca260beeb9c0",
-      "event_title": "UFC 335: Oliveira vs. Lopes",
-      "fighter_name": "Damian Pinas",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
-      "funded_in_saved_board": false,
-      "market": "Moneyline",
-      "matchup_id": "matchup_47ad71306ba5500cea94f8b94f45e068202398cf4b697cc5b6e2682f15608a54",
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.9836087384152812,
-      "opponent_name": "Chris Ewert",
-      "reasons_at_capture": [
-        "no_prices"
-      ],
-      "reasons_now": [
-        "no_prices"
-      ],
-      "row_id": "62358eccd8b7ec27f16f472d8a451d5cac3882661e926d7f609a684d5444a328",
-      "selection": null
-    },
-    {
-      "book": null,
-      "event_date": "2026-12-12",
-      "event_id": "fa2fca260beeb9c0",
-      "event_title": "UFC 335: Oliveira vs. Lopes",
-      "fighter_name": "Kyler Phillips",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
-      "funded_in_saved_board": false,
-      "market": "Moneyline",
-      "matchup_id": "matchup_2f74cb92219d94c2920b63107ab316c053c68e944c5940bc3ea3043489d4efd7",
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.3743836670569046,
-      "opponent_name": "Ethyn Ewing",
-      "reasons_at_capture": [
-        "no_prices"
-      ],
-      "reasons_now": [
-        "no_prices"
-      ],
-      "row_id": "c851728dad48dec3c98ee08e32e5946bf01fb607fe224e8119a594a75cbd10de",
-      "selection": null
-    },
-    {
-      "book": null,
-      "event_date": "2026-12-12",
-      "event_id": "fa2fca260beeb9c0",
-      "event_title": "UFC 335: Oliveira vs. Lopes",
-      "fighter_name": "Chase Hooper",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
-      "funded_in_saved_board": false,
-      "market": "Moneyline",
-      "matchup_id": "matchup_b91bc75ad835ca3952ae96afc99ae1ed873d08812dbe6d37e57856a28ec151ec",
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.34680452938161144,
-      "opponent_name": "Chris Padilla",
-      "reasons_at_capture": [
-        "no_prices"
-      ],
-      "reasons_now": [
-        "no_prices"
-      ],
-      "row_id": "40c4a413957b6b5263cd6474b3a81ad04c3f491679ffd430430db0ac11e5f791",
-      "selection": null
-    },
-    {
-      "book": null,
-      "event_date": "2026-12-12",
-      "event_id": "fa2fca260beeb9c0",
-      "event_title": "UFC 335: Oliveira vs. Lopes",
-      "fighter_name": "Chris Gutierrez",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
-      "funded_in_saved_board": false,
-      "market": "Moneyline",
-      "matchup_id": "matchup_257caa20efff66b1b40d23d02fd9f7682cf0ad2a4f13995e4f2a936eb66f9bc9",
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.2531550231954425,
-      "opponent_name": "Cody Haddon",
-      "reasons_at_capture": [
-        "no_prices"
-      ],
-      "reasons_now": [
-        "no_prices"
-      ],
-      "row_id": "c0bbca16b99986fe531d27792b1460d761a9028ce8a191f1c3fe97e6970653a6",
-      "selection": null
-    },
-    {
-      "book": null,
-      "event_date": "2026-12-12",
-      "event_id": "fa2fca260beeb9c0",
-      "event_title": "UFC 335: Oliveira vs. Lopes",
-      "fighter_name": "Quentin Pasley",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
-      "funded_in_saved_board": false,
-      "market": "Moneyline",
-      "matchup_id": "matchup_9f9741ddda25a0ae28ab9aab4062cc4f607a1a84ec6022114c536b4dc91ce26c",
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.0634351961558681,
-      "opponent_name": "Junior Tafa",
-      "reasons_at_capture": [
-        "no_prices"
-      ],
-      "reasons_now": [
-        "no_prices"
-      ],
-      "row_id": "aa2c1232cae7aae25d427f4c548ad5fee50b8d26fd1917ede69703dca834c9ce",
-      "selection": null
-    },
-    {
-      "book": null,
-      "event_date": "2026-12-12",
-      "event_id": "fa2fca260beeb9c0",
-      "event_title": "UFC 335: Oliveira vs. Lopes",
-      "fighter_name": "Jacqueline Cavalcanti",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
-      "funded_in_saved_board": false,
-      "market": "Moneyline",
-      "matchup_id": "matchup_0dde6f81040a85eb8ac7c3b7334217357be0be6eabe3336689e0c881b99ea4f5",
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.6752919820233452,
-      "opponent_name": "Michelle Montague",
-      "reasons_at_capture": [
-        "no_prices"
-      ],
-      "reasons_now": [
-        "no_prices"
-      ],
-      "row_id": "9c8ea385146548ce087d3f20802878ab7384f74fe3b5f2f0b5f6f58f7ee38306",
-      "selection": null
-    },
-    {
-      "book": null,
-      "event_date": "2026-12-12",
-      "event_id": "fa2fca260beeb9c0",
-      "event_title": "UFC 335: Oliveira vs. Lopes",
-      "fighter_name": "Malcolm Wellmaker",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
-      "funded_in_saved_board": false,
-      "market": "Moneyline",
-      "matchup_id": "matchup_9b8ad7d795eae9979041ec725edef5aba0580b0923e2788fabded6730bd0b84c",
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.4671865821524619,
-      "opponent_name": "John Yannis",
-      "reasons_at_capture": [
-        "no_prices"
-      ],
-      "reasons_now": [
-        "no_prices"
-      ],
-      "row_id": "058e4145f4e9a3bafce9262c526d94eb8886699f274c0d2d797145518e85d836",
-      "selection": null
-    },
-    {
-      "book": null,
-      "event_date": "2026-12-12",
-      "event_id": "fa2fca260beeb9c0",
-      "event_title": "UFC 335: Oliveira vs. Lopes",
-      "fighter_name": "Angela Hill",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
-      "funded_in_saved_board": false,
-      "market": "Moneyline",
-      "matchup_id": "matchup_a2833a3e8393127a63ccaeaebf28003af18767203de160485f658c9c3039599d",
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.16082504417387408,
-      "opponent_name": "Shanelle Dyer",
-      "reasons_at_capture": [
-        "no_prices"
-      ],
-      "reasons_now": [
-        "no_prices"
-      ],
-      "row_id": "ed2fd92ccdf0a2ecfa764d48ace17e17c2ef1409f3dfa42c2cd22fa6c7c7be6e",
-      "selection": null
-    },
-    {
-      "book": null,
-      "event_date": "2026-12-12",
-      "event_id": "fa2fca260beeb9c0",
-      "event_title": "UFC 335: Oliveira vs. Lopes",
-      "fighter_name": "Roque Conceicao",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
-      "funded_in_saved_board": false,
-      "market": "Moneyline",
-      "matchup_id": "matchup_76cba6e0e35b08e8d5030c254d066c26be8c6694425de378cb6cc4cbc899ccc0",
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.06628770977299803,
-      "opponent_name": "Nilson Rojas",
-      "reasons_at_capture": [
-        "no_prices"
-      ],
-      "reasons_now": [
-        "no_prices"
-      ],
-      "row_id": "3f1819fca1394565283d9b96080bdf68c1bafa835a85778eedd34b06650d679a",
-      "selection": null
-    },
-    {
       "book": null,
       "event_date": "2027-01-16",
       "event_id": "6bbb8dc6e128779e",
       "event_title": "UFC Fight Night: Rodriguez vs. Garcia",
       "fighter_name": "Yair Rodriguez",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "market": "Moneyline",
       "matchup_id": "matchup_3659eaaad9e0158ebe78d37a7e95e50fd539c4bdc36bb4108da5c1ddb3fd1937",
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.39940665001445935,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.398645371281271,
       "opponent_name": "Steve Garcia",
       "reasons_at_capture": [
         "no_prices"
@@ -1632,7 +52,7 @@
       "reasons_now": [
         "no_prices"
       ],
-      "row_id": "2db683b5cc8dc862d11e6614b19f9e021159f5da7550e06a3d1e6c2279f4ac31",
+      "row_id": "b216703bd1cfa8842d1339dde7d0b358dcbf3d30f5f28624359acf99fbbb5ffb",
       "selection": null
     },
     {
@@ -1641,12 +61,12 @@
       "event_id": "6bbb8dc6e128779e",
       "event_title": "UFC Fight Night: Rodriguez vs. Garcia",
       "fighter_name": "Daniel Rodriguez",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "market": "Moneyline",
       "matchup_id": "matchup_77f00fb8b39fbc770314f7aee1a1a78f26cbd113f2b917fabf7b734b857c5c0b",
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.30775491234775915,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.30742539615524733,
       "opponent_name": "Roberto Soldic",
       "reasons_at_capture": [
         "no_prices"
@@ -1654,7 +74,7 @@
       "reasons_now": [
         "no_prices"
       ],
-      "row_id": "79f897bec83d482901b0e5bbd3eb1070368e3eb5c76b1793feef2b31075e5e37",
+      "row_id": "b25b321965471404b9301dc33e1b2ecb325567dfb3a7ac1a46709f54ece39ba7",
       "selection": null
     },
     {
@@ -1663,12 +83,12 @@
       "event_id": "6bbb8dc6e128779e",
       "event_title": "UFC Fight Night: Rodriguez vs. Garcia",
       "fighter_name": "Chidi Njokuani",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "market": "Moneyline",
       "matchup_id": "matchup_2cf21067db836dab2fcad48a3a72222de3d4229cbcd8f54ed78f4570a91515ae",
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.37323985190161624,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.37101398820610193,
       "opponent_name": "Ignacio Bahamondes",
       "reasons_at_capture": [
         "no_prices"
@@ -1676,7 +96,7 @@
       "reasons_now": [
         "no_prices"
       ],
-      "row_id": "88bacb37888ac514eac0ef05796f9111660f7763e35624c7cdc24778efbde5a7",
+      "row_id": "d0b24f56e30eebe530dab36aef846a04213b7f2128a2c7ebaa71d48a52a816b2",
       "selection": null
     },
     {
@@ -1685,12 +105,12 @@
       "event_id": "6bbb8dc6e128779e",
       "event_title": "UFC Fight Night: Rodriguez vs. Garcia",
       "fighter_name": "Geoff Neal",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "market": "Moneyline",
       "matchup_id": "matchup_36c148e40d4e477978bf905af4bf1c4c35966e609cec1cacb2d0ab195e379896",
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.5433868732751019,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.5363725249855343,
       "opponent_name": "Chris Curtis",
       "reasons_at_capture": [
         "no_prices"
@@ -1698,7 +118,7 @@
       "reasons_now": [
         "no_prices"
       ],
-      "row_id": "2215c3000d406021093ee76c7e4f3e8d0b11eea6895c29f833fd0bd00004545a",
+      "row_id": "d799964c457c486154595795473adc14bd2b55ceb4fefd9b808e353fec61444b",
       "selection": null
     },
     {
@@ -1707,12 +127,12 @@
       "event_id": "6bbb8dc6e128779e",
       "event_title": "UFC Fight Night: Rodriguez vs. Garcia",
       "fighter_name": "Ryan Spann",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "market": "Moneyline",
       "matchup_id": "matchup_dd716c0e34384b94ce2bebc11d16cac760b62b54f37e2d98e268b6c53750e1e2",
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.47370067248344455,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.47294962810328606,
       "opponent_name": "Louie Sutherland",
       "reasons_at_capture": [
         "no_prices"
@@ -1720,7 +140,7 @@
       "reasons_now": [
         "no_prices"
       ],
-      "row_id": "c82802e96bc0a7c0afb40c82de3c39911b6987bf68fd2bbb56d98a1ccef35f5c",
+      "row_id": "3a28abb1157dbce329beda22efb3e652c5c40221cd4dd6ac5adde4d0f195229b",
       "selection": null
     },
     {
@@ -1729,12 +149,12 @@
       "event_id": "6bbb8dc6e128779e",
       "event_title": "UFC Fight Night: Rodriguez vs. Garcia",
       "fighter_name": "Kennedy Nzechukwu",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "market": "Moneyline",
       "matchup_id": "matchup_569439a276f22d92f5662edb14f249ff58f8f04e14463f2d6071b5450ab3e8dd",
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.7130817574463045,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.7165074649026104,
       "opponent_name": "Elisha Ellison",
       "reasons_at_capture": [
         "no_prices"
@@ -1742,7 +162,7 @@
       "reasons_now": [
         "no_prices"
       ],
-      "row_id": "4240e89431dd9c6095636f4e0c6418d0f85ceb2a4a2e9feb3c05e67f204267d7",
+      "row_id": "dac27287adb2a48478a7bbac25997ffa14ea89bb80c00a06bc9cee33a5c4b8d3",
       "selection": null
     },
     {
@@ -1751,12 +171,12 @@
       "event_id": "6bbb8dc6e128779e",
       "event_title": "UFC Fight Night: Rodriguez vs. Garcia",
       "fighter_name": "Gilbert Urbina",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "market": "Moneyline",
       "matchup_id": "matchup_e56cb781427c6bed5897a1c01cd724bc3ffcc9b70f1d7e7e40c2de96285665a9",
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.5676294404371687,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.5738517049897264,
       "opponent_name": "Robert Valentin",
       "reasons_at_capture": [
         "no_prices"
@@ -1764,7 +184,7 @@
       "reasons_now": [
         "no_prices"
       ],
-      "row_id": "b1a169669fc06f6010ebb607054e136f5030cfaac282d1dd3eedd86c8ffed6fd",
+      "row_id": "c21c1d63a8442111113e80cba68cafdb1014a0180afc7c5191aba58c66f9481a",
       "selection": null
     },
     {
@@ -1773,12 +193,12 @@
       "event_id": "6bbb8dc6e128779e",
       "event_title": "UFC Fight Night: Rodriguez vs. Garcia",
       "fighter_name": "Alden Coria",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "market": "Moneyline",
       "matchup_id": "matchup_20eef4ee8701dd8636d15b302c9fd971823775f1fb1cf7ebd6fd21ba46b9c616",
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.612574390410058,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.6097356395937881,
       "opponent_name": "Michael Aljarouj",
       "reasons_at_capture": [
         "no_prices"
@@ -1786,7 +206,7 @@
       "reasons_now": [
         "no_prices"
       ],
-      "row_id": "4a6925f276a7335a8f7ac763a6b814ed2cd8f6e4b6f0cd322c55914590b26908",
+      "row_id": "5556786773d77c51ead5a60a417d3d30f5ea014714acf970ba255d7c43eadae7",
       "selection": null
     },
     {
@@ -1795,12 +215,12 @@
       "event_id": "6bbb8dc6e128779e",
       "event_title": "UFC Fight Night: Rodriguez vs. Garcia",
       "fighter_name": "Diego Ferreira",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "market": "Moneyline",
       "matchup_id": "matchup_7d9d241c618c1f3295df1827ba041d34ae6f65294ddc92655d35df6b46c5214a",
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.24305247152204396,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.23616952555584128,
       "opponent_name": "MarQuel Mederos",
       "reasons_at_capture": [
         "no_prices"
@@ -1808,7 +228,7 @@
       "reasons_now": [
         "no_prices"
       ],
-      "row_id": "ef09a94b91beb9c41aa3c9d8d4e87b9be07f97e2abde3a62b772a6165a63c3a0",
+      "row_id": "b12e43ecb12a981e32780d9e137e43054d82393b79a2abc0dc2776ed4a7da1b3",
       "selection": null
     },
     {
@@ -1817,12 +237,12 @@
       "event_id": "6bbb8dc6e128779e",
       "event_title": "UFC Fight Night: Rodriguez vs. Garcia",
       "fighter_name": "Magomed Zaynukov",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "market": "Moneyline",
       "matchup_id": "matchup_c31887fa27905532509824eef02e983b7842ea8d7d33b6a22b55229ac08922f9",
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.973535789485106,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.9744453342318127,
       "opponent_name": "Piero Guaylupo",
       "reasons_at_capture": [
         "no_prices"
@@ -1830,7 +250,7 @@
       "reasons_now": [
         "no_prices"
       ],
-      "row_id": "688618c5fc131654702aebee61c56df638b5d8c6c0668963d5197e5331cf59d5",
+      "row_id": "f3b10a81edeccd2aea0a397a0f4b26977ead6df54a16df07371faa06b990b186",
       "selection": null
     },
     {
@@ -1839,12 +259,12 @@
       "event_id": "6bbb8dc6e128779e",
       "event_title": "UFC Fight Night: Rodriguez vs. Garcia",
       "fighter_name": "John Garza",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "market": "Moneyline",
       "matchup_id": "matchup_c787c2fe30404def9673b3a9c62757950c52321b7107eda6fc02d21d9c3edf56",
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.900382756596513,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.9012328247501755,
       "opponent_name": "Toshiomi Kazama",
       "reasons_at_capture": [
         "no_prices"
@@ -1852,7 +272,7 @@
       "reasons_now": [
         "no_prices"
       ],
-      "row_id": "8aae61b09da31c7a12204ed453fcda2fecd74f8fcc01bde817aaf85e393a74ef",
+      "row_id": "48b5f8735488539f7d873a9c97836821b1d1a1efc64f30dfcdf3128eec8b103e",
       "selection": null
     },
     {
@@ -1861,12 +281,12 @@
       "event_id": "6bbb8dc6e128779e",
       "event_title": "UFC Fight Night: Rodriguez vs. Garcia",
       "fighter_name": "Steven Asplund",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "market": "Moneyline",
       "matchup_id": "matchup_e585f86ca80b5dc74bf0d3d3739940c2743eb72c085db1179add95af6be6ae33",
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.7501233199319497,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.7532407942108242,
       "opponent_name": "Gokhan Saricam",
       "reasons_at_capture": [
         "no_prices"
@@ -1874,7 +294,7 @@
       "reasons_now": [
         "no_prices"
       ],
-      "row_id": "a75cdf6e57fd60bc4c7a85d801bf2903eb6a18e93cfb7d5e8f9cf380cdcf943c",
+      "row_id": "9fe8744aa73af862601820ca61c96b6bc39a2ab09fc80715f4cc61f3dec91d44",
       "selection": null
     },
     {
@@ -1883,12 +303,12 @@
       "event_id": "6bbb8dc6e128779e",
       "event_title": "UFC Fight Night: Rodriguez vs. Garcia",
       "fighter_name": "Sam Hughes",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "market": "Moneyline",
       "matchup_id": "matchup_052079450ed901b43000f577a3a365383ac47f01afacd7fed5746f5365b56a3d",
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.8576814669631442,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.8600406031783641,
       "opponent_name": "Karolina Kowalkiewicz",
       "reasons_at_capture": [
         "no_prices"
@@ -1896,7 +316,7 @@
       "reasons_now": [
         "no_prices"
       ],
-      "row_id": "991b8858f44d8e299bcf3b08326b3423dc939d49153905a2a1058babb2874d2d",
+      "row_id": "2d0aaa79e1b25f123ff3bee58dff06d907cd3a1bed41d8ecb56f173659e4280e",
       "selection": null
     },
     {
@@ -1905,12 +325,12 @@
       "event_id": "16044bd8762cf794",
       "event_title": "UFC Fight Night: Bonfim vs. Brady",
       "fighter_name": "Gabriel Bonfim",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "market": "Moneyline",
       "matchup_id": "matchup_76736c104df82752a699d14a0a75400961eb97f0543809185de87b7e8a8b7e61",
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.5257051429442346,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.5231983784704339,
       "opponent_name": "Sean Brady",
       "reasons_at_capture": [
         "no_prices"
@@ -1918,7 +338,7 @@
       "reasons_now": [
         "no_prices"
       ],
-      "row_id": "02c804cfdbcad85c8f5ee7371a878e083d1185fdf95a1a55cf9dc91507a850f7",
+      "row_id": "40b96f8a2fef48870bcc8e7634a41f80bd98059a784e13f8e06bea241e426ea4",
       "selection": null
     },
     {
@@ -1927,12 +347,12 @@
       "event_id": "16044bd8762cf794",
       "event_title": "UFC Fight Night: Bonfim vs. Brady",
       "fighter_name": "Pat Sabatini",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "market": "Moneyline",
       "matchup_id": "matchup_931f5b024cbe4eac13d4d86d370b9c5e472289a74967364a8cca700b60945ddf",
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.47483768143477284,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.4781290499597484,
       "opponent_name": "Vinicius Oliveira",
       "reasons_at_capture": [
         "no_prices"
@@ -1940,7 +360,7 @@
       "reasons_now": [
         "no_prices"
       ],
-      "row_id": "2f31e7e644241744e90958ed6638d009d5b2b1fbdd38558c4f5ad34f4a0ea10f",
+      "row_id": "1d9c80bb971831228a734b480d7f277dcc69741e22cb8aa42eb24d0a741f661e",
       "selection": null
     },
     {
@@ -1949,12 +369,12 @@
       "event_id": "16044bd8762cf794",
       "event_title": "UFC Fight Night: Bonfim vs. Brady",
       "fighter_name": "Neil Magny",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "market": "Moneyline",
       "matchup_id": "matchup_0b3f6a3aa6157f02d45890bf0b66b11ffe977df8809721869ddcf339fe8212af",
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.16084736208812367,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.1551904378842494,
       "opponent_name": "Daniil Donchenko",
       "reasons_at_capture": [
         "no_prices"
@@ -1962,7 +382,7 @@
       "reasons_now": [
         "no_prices"
       ],
-      "row_id": "ad2555f6977dabd5082a27db1c102fc5488134bcc5147873e462e56f1bf67292",
+      "row_id": "91d85ab040f06f01c0d9de1f247ed48bf289dea7a696158bac8ea10e7f1f8c4f",
       "selection": null
     },
     {
@@ -1971,12 +391,12 @@
       "event_id": "16044bd8762cf794",
       "event_title": "UFC Fight Night: Bonfim vs. Brady",
       "fighter_name": "Azamat Bekoev",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "market": "Moneyline",
       "matchup_id": "matchup_9269f8102a00e884b24573bd44e5af571f5db0dcb2b7525f0aceb1bc0d9b0015",
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.6144153011062575,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.61639547351095,
       "opponent_name": "Eric McConico",
       "reasons_at_capture": [
         "no_prices"
@@ -1984,7 +404,7 @@
       "reasons_now": [
         "no_prices"
       ],
-      "row_id": "4026d4fbc2334ac11b9458ec53818ed0c44101494c00e4e0dc7f305eb82d6526",
+      "row_id": "2a649e274c4a920c6fd984fca36cfa06f4564d70c1e91bd0364a3bbf4808841e",
       "selection": null
     },
     {
@@ -1993,12 +413,12 @@
       "event_id": "16044bd8762cf794",
       "event_title": "UFC Fight Night: Bonfim vs. Brady",
       "fighter_name": "Yadier del Valle",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "market": "Moneyline",
       "matchup_id": "matchup_cac76d1aef13b031b03ad102d61f4dda1320b4225c68883671db39487e1c32f3",
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.3846883908328451,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.3867168667723416,
       "opponent_name": "Ezra Elliott",
       "reasons_at_capture": [
         "no_prices"
@@ -2006,7 +426,7 @@
       "reasons_now": [
         "no_prices"
       ],
-      "row_id": "1d08ba88a91cefa8b4b7ab29797c6eea8131eb8408c9f7c165dab3d0c7da7eb2",
+      "row_id": "29eaee498abc0f6f246ee8df4e996449e4915d603181b19b6c933f7478f4b92e",
       "selection": null
     },
     {
@@ -2015,12 +435,12 @@
       "event_id": "16044bd8762cf794",
       "event_title": "UFC Fight Night: Bonfim vs. Brady",
       "fighter_name": "Trent Miller",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "market": "Moneyline",
       "matchup_id": "matchup_1cbcdb3622c7eafeb60b73097c743a9d61ce211aba49d1fc8944dd1ac266c105",
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.06758851552692806,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.06658422081919414,
       "opponent_name": "Nick Klein",
       "reasons_at_capture": [
         "no_prices"
@@ -2028,7 +448,7 @@
       "reasons_now": [
         "no_prices"
       ],
-      "row_id": "337dafff6a41f2de5d8271823ac1e51d0f905584650f6df567557d82d9c7760e",
+      "row_id": "a5508ca12162b255ae9d9c55f73f814c01118d65fb70ef8b47c68bc53571fbc5",
       "selection": null
     },
     {
@@ -2037,12 +457,12 @@
       "event_id": "16044bd8762cf794",
       "event_title": "UFC Fight Night: Bonfim vs. Brady",
       "fighter_name": "Ramon Taveras",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "market": "Moneyline",
       "matchup_id": "matchup_422f895000772c87109ebfb8a9a025b9659de809dc66ae35af6d8888b8dfd5f4",
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.9111299727786891,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.9135985749438666,
       "opponent_name": "Roman Gabriel Puga",
       "reasons_at_capture": [
         "no_prices"
@@ -2050,7 +470,7 @@
       "reasons_now": [
         "no_prices"
       ],
-      "row_id": "d69a10245b61caf83ee1d60d9b045da4fda1e4e64173a51548edd71843cbe400",
+      "row_id": "e26185b6ccfdc48e6b6b32e31a12412be45c60ef309e90d653ffcc7258a3271a",
       "selection": null
     },
     {
@@ -2059,12 +479,12 @@
       "event_id": "16044bd8762cf794",
       "event_title": "UFC Fight Night: Bonfim vs. Brady",
       "fighter_name": "Jamall Emmers",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "market": "Moneyline",
       "matchup_id": "matchup_8cb4f1d1500f1df380510f44229718f12a1d519df6416e809116c70b5b96f749",
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.9641030450038982,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.9653639995989155,
       "opponent_name": "Ramiro Jimenez",
       "reasons_at_capture": [
         "no_prices"
@@ -2072,7 +492,7 @@
       "reasons_now": [
         "no_prices"
       ],
-      "row_id": "2ee7bd917dd002d7331016f69e3b727e0288a2bbf75428f989bee803ae7398de",
+      "row_id": "50d11d68b71869be84bedea324b9bc467aa60b3b7c5be0900e30acd97e92a712",
       "selection": null
     },
     {
@@ -2081,12 +501,12 @@
       "event_id": "16044bd8762cf794",
       "event_title": "UFC Fight Night: Bonfim vs. Brady",
       "fighter_name": "Anna Melisano",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "market": "Moneyline",
       "matchup_id": "matchup_ff87d2d4c8cddd1cbca5559abfad113762b139b50ea3b720ba4aa01f732c9526",
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.5255421865693428,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.5234276434445342,
       "opponent_name": "Marina Spasic",
       "reasons_at_capture": [
         "no_prices"
@@ -2094,7 +514,7 @@
       "reasons_now": [
         "no_prices"
       ],
-      "row_id": "467d13907b95f592c6be29066be58feede5f87b548b05adc397ad3102b505588",
+      "row_id": "7be446b8ce84bc5d4774f311c186b13d2c1e20ee8d326744d8e16855728d7d5d",
       "selection": null
     },
     {
@@ -2103,12 +523,12 @@
       "event_id": "16044bd8762cf794",
       "event_title": "UFC Fight Night: Bonfim vs. Brady",
       "fighter_name": "Ty Miller",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "market": "Moneyline",
       "matchup_id": "matchup_0aebe6f8da72149434671029784a422aa586486fd85195646a0799ca2698f31d",
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.9859747078413669,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.9865992289092342,
       "opponent_name": "Christopher Alvidrez",
       "reasons_at_capture": [
         "no_prices"
@@ -2116,7 +536,7 @@
       "reasons_now": [
         "no_prices"
       ],
-      "row_id": "9acb02ed9c6e94d6e9e211f7d216864d8cfb8fefa20af1113e136ad3364a5e5e",
+      "row_id": "0b0f945a4339e2e040336f41440d3cbfa95b2b839661272db98517eb4e92f3c1",
       "selection": null
     },
     {
@@ -2125,12 +545,12 @@
       "event_id": "16044bd8762cf794",
       "event_title": "UFC Fight Night: Bonfim vs. Brady",
       "fighter_name": "Smilla Sundell",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "market": "Moneyline",
       "matchup_id": "matchup_5cce41db905628a9de15fd974f5ad8a4266d3c9badbfc372d709c5831ab59d23",
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.07467364289317857,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.07267681914506978,
       "opponent_name": "Melissa Mullins",
       "reasons_at_capture": [
         "no_prices"
@@ -2138,7 +558,7 @@
       "reasons_now": [
         "no_prices"
       ],
-      "row_id": "8ae59cbb4dd3e8e671021382c191c8cdebdd32733fc9cf42e1b4934c91a6f2e7",
+      "row_id": "dfb418d16cd3117a8e6659f999b8e42d0fdfb53776e1794ba6c6dcc2a1228fbe",
       "selection": null
     },
     {
@@ -2162,14 +582,14 @@
       "event_start_utc": "2027-01-31T05:00:00.000000Z",
       "event_title": "UFC 336: Van vs. Kape",
       "fighter_name": "Joshua Van",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "line": null,
       "market": "Moneyline",
       "matchup_id": "matchup_ebfcd1e62188fc8037b9556126bb907220227fee2f25496a0ecf5aa24bed9a71",
-      "model_ev": 0.23367943137310143,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.6754534443264493,
+      "model_ev": 0.23162667207213272,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.6743295353879099,
       "moneyline": -121.0,
       "opponent_name": "Manel Kape",
       "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
@@ -2187,7 +607,7 @@
         "zero_stake",
         "expired"
       ],
-      "row_id": "920e88057c41a384c8d0bc556a129ccb77fcb651117012ca35cdbe4f2c28f480",
+      "row_id": "6ff664274de236fc336bc339e2fae21878264db3da91294bfab1ce0f9dce9876",
       "selection": "Joshua Van",
       "side": "fighter"
     },
@@ -2212,14 +632,14 @@
       "event_start_utc": "2027-01-31T05:00:00.000000Z",
       "event_title": "UFC 336: Van vs. Kape",
       "fighter_name": "Joshua Van",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "line": null,
       "market": "Moneyline",
       "matchup_id": "matchup_ebfcd1e62188fc8037b9556126bb907220227fee2f25496a0ecf5aa24bed9a71",
-      "model_ev": -0.3603597009540699,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.32454655567355073,
+      "model_ev": -0.3581446182887932,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.32567046461209015,
       "moneyline": -103.0,
       "opponent_name": "Manel Kape",
       "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
@@ -2237,7 +657,7 @@
         "zero_stake",
         "expired"
       ],
-      "row_id": "7b6af16590afb00d52ffc454526bc6d4bbceb622a33f69bf492467bd7274843f",
+      "row_id": "02bd7e8ff38626fcf7862a8ca17e21e3a6fdb5b5cd7205e94119b09e11dbbd2e",
       "selection": "Manel Kape",
       "side": "opponent"
     },
@@ -2262,14 +682,14 @@
       "event_start_utc": "2027-01-31T05:00:00.000000Z",
       "event_title": "UFC 336: Van vs. Kape",
       "fighter_name": "Joshua Van",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "line": null,
       "market": "Moneyline",
       "matchup_id": "matchup_ebfcd1e62188fc8037b9556126bb907220227fee2f25496a0ecf5aa24bed9a71",
-      "model_ev": 0.2158161997876087,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.6754534443264493,
+      "model_ev": 0.21379316369823775,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.6743295353879099,
       "moneyline": -125.0,
       "opponent_name": "Manel Kape",
       "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
@@ -2287,7 +707,7 @@
         "zero_stake",
         "expired"
       ],
-      "row_id": "96840582f06dceff26a86116d106ed7973a2f361c344eac692560cb2749557a5",
+      "row_id": "c87b5201df66f05b7259eefd7b5509bfb9fa6a19ae9e4ff8d9428905c21b9834",
       "selection": "Joshua Van",
       "side": "fighter"
     },
@@ -2312,14 +732,14 @@
       "event_start_utc": "2027-01-31T05:00:00.000000Z",
       "event_title": "UFC 336: Van vs. Kape",
       "fighter_name": "Joshua Van",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "line": null,
       "market": "Moneyline",
       "matchup_id": "matchup_ebfcd1e62188fc8037b9556126bb907220227fee2f25496a0ecf5aa24bed9a71",
-      "model_ev": -0.3663614865421153,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.32454655567355073,
+      "model_ev": -0.3641671881383002,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.32567046461209015,
       "moneyline": -105.0,
       "opponent_name": "Manel Kape",
       "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
@@ -2337,7 +757,7 @@
         "zero_stake",
         "expired"
       ],
-      "row_id": "62736b11e58c8f4f4262541309c755d5a2ccd5af9df00f7aaa1ea358198bf058",
+      "row_id": "bf432979e4d19a74123b456dd2a320fcb97b5d40c5654e2ccccc5077feea1f72",
       "selection": "Manel Kape",
       "side": "opponent"
     },
@@ -2362,14 +782,14 @@
       "event_start_utc": "2027-01-31T05:00:00.000000Z",
       "event_title": "UFC 336: Van vs. Kape",
       "fighter_name": "Joshua Van",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "line": null,
       "market": "Moneyline",
       "matchup_id": "matchup_ebfcd1e62188fc8037b9556126bb907220227fee2f25496a0ecf5aa24bed9a71",
-      "model_ev": 0.2158161997876087,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.6754534443264493,
+      "model_ev": 0.21379316369823775,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.6743295353879099,
       "moneyline": -125.0,
       "opponent_name": "Manel Kape",
       "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
@@ -2387,7 +807,7 @@
         "zero_stake",
         "expired"
       ],
-      "row_id": "1d688b1be50159ef45a349925ec114920d19813f0097bdd208b87e9c057d4ef0",
+      "row_id": "39a1c5c065c13af3669307d4a95829b998a8a0c2f5af527222af18bcea919b85",
       "selection": "Joshua Van",
       "side": "fighter"
     },
@@ -2412,14 +832,14 @@
       "event_start_utc": "2027-01-31T05:00:00.000000Z",
       "event_title": "UFC 336: Van vs. Kape",
       "fighter_name": "Joshua Van",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "line": null,
       "market": "Moneyline",
       "matchup_id": "matchup_ebfcd1e62188fc8037b9556126bb907220227fee2f25496a0ecf5aa24bed9a71",
-      "model_ev": -0.3281886297557499,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.32454655567355073,
+      "model_ev": -0.3258621382529733,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.32567046461209015,
       "moneyline": 107.0,
       "opponent_name": "Manel Kape",
       "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
@@ -2437,7 +857,7 @@
         "zero_stake",
         "expired"
       ],
-      "row_id": "8fa2ee566e51ccfe98fb3b458cbc0b7d7d2eba5461d9c42dfb478f537833d95f",
+      "row_id": "f0e3a557cf78d4d682b4d511225216cf0504838890c57bee244f23517a0f92cd",
       "selection": "Manel Kape",
       "side": "opponent"
     },
@@ -2462,14 +882,14 @@
       "event_start_utc": "2027-01-31T05:00:00.000000Z",
       "event_title": "UFC 336: Van vs. Kape",
       "fighter_name": "Joshua Van",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "line": null,
       "market": "Moneyline",
       "matchup_id": "matchup_ebfcd1e62188fc8037b9556126bb907220227fee2f25496a0ecf5aa24bed9a71",
-      "model_ev": 0.23367943137310143,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.6754534443264493,
+      "model_ev": 0.23162667207213272,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.6743295353879099,
       "moneyline": -121.0,
       "opponent_name": "Manel Kape",
       "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
@@ -2487,7 +907,7 @@
         "zero_stake",
         "expired"
       ],
-      "row_id": "fa7f47a22a0cc4915a36e43280b9b9184c888395c39f4d3737aaa75aedb22a19",
+      "row_id": "bd9da5e0a0629dfccaa5b9baa5ae0e102e3a140e1d7776f1366669c25fd4e8a5",
       "selection": "Joshua Van",
       "side": "fighter"
     },
@@ -2512,14 +932,14 @@
       "event_start_utc": "2027-01-31T05:00:00.000000Z",
       "event_title": "UFC 336: Van vs. Kape",
       "fighter_name": "Joshua Van",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "line": null,
       "market": "Moneyline",
       "matchup_id": "matchup_ebfcd1e62188fc8037b9556126bb907220227fee2f25496a0ecf5aa24bed9a71",
-      "model_ev": -0.3603597009540699,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.32454655567355073,
+      "model_ev": -0.3581446182887932,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.32567046461209015,
       "moneyline": -103.0,
       "opponent_name": "Manel Kape",
       "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
@@ -2537,7 +957,7 @@
         "zero_stake",
         "expired"
       ],
-      "row_id": "627264c24b4d9ee555c016f6111db3b3468e43839be8e066011ac370e4a80314",
+      "row_id": "ea05045d8f541ea52b3c7d6cee335f1dc82334d3377abffede67d7a0375e35c5",
       "selection": "Manel Kape",
       "side": "opponent"
     },
@@ -2562,14 +982,14 @@
       "event_start_utc": "2027-01-31T05:00:00.000000Z",
       "event_title": "UFC 336: Van vs. Kape",
       "fighter_name": "Joshua Van",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "line": null,
       "market": "Moneyline",
       "matchup_id": "matchup_ebfcd1e62188fc8037b9556126bb907220227fee2f25496a0ecf5aa24bed9a71",
-      "model_ev": 0.23367943137310143,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.6754534443264493,
+      "model_ev": 0.23162667207213272,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.6743295353879099,
       "moneyline": -121.0,
       "opponent_name": "Manel Kape",
       "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
@@ -2587,7 +1007,7 @@
         "zero_stake",
         "expired"
       ],
-      "row_id": "1986fd593fe586e659494f9e84eb385652571acacd6236dddfea88975d8771bf",
+      "row_id": "f4aabd7d69fc1ef64c1c0931ff63e733fdde9624b932d8e2b374a7de6c4a59f6",
       "selection": "Joshua Van",
       "side": "fighter"
     },
@@ -2612,14 +1032,14 @@
       "event_start_utc": "2027-01-31T05:00:00.000000Z",
       "event_title": "UFC 336: Van vs. Kape",
       "fighter_name": "Joshua Van",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "line": null,
       "market": "Moneyline",
       "matchup_id": "matchup_ebfcd1e62188fc8037b9556126bb907220227fee2f25496a0ecf5aa24bed9a71",
-      "model_ev": -0.3603597009540699,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.32454655567355073,
+      "model_ev": -0.3581446182887932,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.32567046461209015,
       "moneyline": -103.0,
       "opponent_name": "Manel Kape",
       "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
@@ -2637,7 +1057,7 @@
         "zero_stake",
         "expired"
       ],
-      "row_id": "8c172bd0357772bf6f8650b1ec3f28d8a6f0e0efdb5fd515223aeca9264766e3",
+      "row_id": "1bfff11622def98308d6806ce85ff389810bd18d2dfeaf6f5a03a8c3cf88d269",
       "selection": "Manel Kape",
       "side": "opponent"
     },
@@ -2662,14 +1082,14 @@
       "event_start_utc": "2027-01-31T05:00:00.000000Z",
       "event_title": "UFC 336: Van vs. Kape",
       "fighter_name": "Joshua Van",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "line": null,
       "market": "Moneyline",
       "matchup_id": "matchup_ebfcd1e62188fc8037b9556126bb907220227fee2f25496a0ecf5aa24bed9a71",
-      "model_ev": 0.1684851555136384,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.6754534443264493,
+      "model_ev": 0.16654087508711402,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.6743295353879099,
       "moneyline": -137.0,
       "opponent_name": "Manel Kape",
       "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
@@ -2687,7 +1107,7 @@
         "zero_stake",
         "expired"
       ],
-      "row_id": "2de4112e082ced3ef6eabde6190516bb2b9c575690ac37b7e55e2734d62c7dcb",
+      "row_id": "3a1a995a46294a2598e4d996f12370ce1b9b16bbc9dcb48093aaaee2321188f7",
       "selection": "Joshua Van",
       "side": "fighter"
     },
@@ -2712,14 +1132,14 @@
       "event_start_utc": "2027-01-31T05:00:00.000000Z",
       "event_title": "UFC 336: Van vs. Kape",
       "fighter_name": "Joshua Van",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "line": null,
       "market": "Moneyline",
       "matchup_id": "matchup_ebfcd1e62188fc8037b9556126bb907220227fee2f25496a0ecf5aa24bed9a71",
-      "model_ev": -0.34441595753942755,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.32454655567355073,
+      "model_ev": -0.34214566148357795,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.32567046461209015,
       "moneyline": 102.0,
       "opponent_name": "Manel Kape",
       "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
@@ -2737,7 +1157,7 @@
         "zero_stake",
         "expired"
       ],
-      "row_id": "6f73a72481b861aeac5b95f04f85d79d036afef32c96035753d41e36db512538",
+      "row_id": "1c68d8763037fb5f4ac9a26c9adf73a7f924e4c9e6bc3d722675d539f6593ac4",
       "selection": "Manel Kape",
       "side": "opponent"
     },
@@ -2762,14 +1182,14 @@
       "event_start_utc": "2027-01-31T05:00:00.000000Z",
       "event_title": "UFC 336: Van vs. Kape",
       "fighter_name": "Joshua Van",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "line": null,
       "market": "Moneyline",
       "matchup_id": "matchup_ebfcd1e62188fc8037b9556126bb907220227fee2f25496a0ecf5aa24bed9a71",
-      "model_ev": 0.2158161997876087,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.6754534443264493,
+      "model_ev": 0.21379316369823775,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.6743295353879099,
       "moneyline": -125.0,
       "opponent_name": "Manel Kape",
       "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
@@ -2787,7 +1207,7 @@
         "zero_stake",
         "expired"
       ],
-      "row_id": "fe4527f4c1668425b34e29cedc908bbe7239fabeec40dd36ab19943d9852ebed",
+      "row_id": "b3ec3b713f20677fd3179d387d7bc16c0909738db4094537bbb0695b2e8c0629",
       "selection": "Joshua Van",
       "side": "fighter"
     },
@@ -2812,14 +1232,14 @@
       "event_start_utc": "2027-01-31T05:00:00.000000Z",
       "event_title": "UFC 336: Van vs. Kape",
       "fighter_name": "Joshua Van",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "line": null,
       "market": "Moneyline",
       "matchup_id": "matchup_ebfcd1e62188fc8037b9556126bb907220227fee2f25496a0ecf5aa24bed9a71",
-      "model_ev": -0.334679560869221,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.32454655567355073,
+      "model_ev": -0.33237554754521526,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.32567046461209015,
       "moneyline": 105.0,
       "opponent_name": "Manel Kape",
       "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
@@ -2837,7 +1257,7 @@
         "zero_stake",
         "expired"
       ],
-      "row_id": "6dc2fe138e9537e1606dbff6f24265daac7114c6fc54688f4f04480998560607",
+      "row_id": "4c48540455cbc105dce33e1a31afcecce5036d4c1ee9ac7eb8f960789f874439",
       "selection": "Manel Kape",
       "side": "opponent"
     },
@@ -2862,14 +1282,14 @@
       "event_start_utc": "2027-01-31T05:00:00.000000Z",
       "event_title": "UFC 336: Van vs. Kape",
       "fighter_name": "Joshua Van",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "line": null,
       "market": "Moneyline",
       "matchup_id": "matchup_ebfcd1e62188fc8037b9556126bb907220227fee2f25496a0ecf5aa24bed9a71",
-      "model_ev": 0.1649124619543112,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.6754534443264493,
+      "model_ev": 0.1629741262487141,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.6743295353879099,
       "moneyline": -138.0,
       "opponent_name": "Manel Kape",
       "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
@@ -2887,7 +1307,7 @@
         "zero_stake",
         "expired"
       ],
-      "row_id": "637804f189ac47caeafd349186bffed4af69850f4eb2015b7bdabe3fc84639e8",
+      "row_id": "261f1e9603d6c82c93a32d47cdcb28861a22ce01ee4f52d469a205e0c7d523dd",
       "selection": "Joshua Van",
       "side": "fighter"
     },
@@ -2912,14 +1332,14 @@
       "event_start_utc": "2027-01-31T05:00:00.000000Z",
       "event_title": "UFC 336: Van vs. Kape",
       "fighter_name": "Joshua Van",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "line": null,
       "market": "Moneyline",
       "matchup_id": "matchup_ebfcd1e62188fc8037b9556126bb907220227fee2f25496a0ecf5aa24bed9a71",
-      "model_ev": -0.3249431641990145,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.32454655567355073,
+      "model_ev": -0.32260543360685245,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.32567046461209015,
       "moneyline": 108.0,
       "opponent_name": "Manel Kape",
       "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
@@ -2937,7 +1357,7 @@
         "zero_stake",
         "expired"
       ],
-      "row_id": "7f6c8534e13a1aae7952d03f506560478dbb4a10290e84202ff11fe80a9dc8df",
+      "row_id": "aadc0a06c6839536a62946c51e0be0a1c9b61268d93cf277c342b2ee6984aa6a",
       "selection": "Manel Kape",
       "side": "opponent"
     },
@@ -2962,14 +1382,14 @@
       "event_start_utc": "2027-01-31T05:00:00.000000Z",
       "event_title": "UFC 336: Van vs. Kape",
       "fighter_name": "Joshua Van",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "line": null,
       "market": "Moneyline",
       "matchup_id": "matchup_ebfcd1e62188fc8037b9556126bb907220227fee2f25496a0ecf5aa24bed9a71",
-      "model_ev": 0.23833131459849044,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.6754534443264493,
+      "model_ev": 0.23627081487783475,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.6743295353879099,
       "moneyline": -120.0,
       "opponent_name": "Manel Kape",
       "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
@@ -2987,7 +1407,7 @@
         "zero_stake",
         "expired"
       ],
-      "row_id": "4ed22fef05de23c3facf894755caf218018c79f97aaa89775eb488f04c6530e4",
+      "row_id": "a205bbf1110e71a6d059df0164eb8c86d044479afd1bc236d267e0dbc7a99198",
       "selection": "Joshua Van",
       "side": "fighter"
     },
@@ -3012,14 +1432,14 @@
       "event_start_utc": "2027-01-31T05:00:00.000000Z",
       "event_title": "UFC 336: Van vs. Kape",
       "fighter_name": "Joshua Van",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "line": null,
       "market": "Moneyline",
       "matchup_id": "matchup_ebfcd1e62188fc8037b9556126bb907220227fee2f25496a0ecf5aa24bed9a71",
-      "model_ev": -0.35090688865289854,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.32454655567355073,
+      "model_ev": -0.3486590707758197,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.32567046461209015,
       "moneyline": 100.0,
       "opponent_name": "Manel Kape",
       "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
@@ -3037,7 +1457,7 @@
         "zero_stake",
         "expired"
       ],
-      "row_id": "32c2f86d603860681089a6cee41f5db1766aa7056d5e7ce7a5531648b07ac2e0",
+      "row_id": "e6f927fb4468b1220eb5a4fef4cbb53b72f8fdea9573fcd8e891c1398fd83830",
       "selection": "Manel Kape",
       "side": "opponent"
     },
@@ -3062,14 +1482,14 @@
       "event_start_utc": "2027-01-31T04:30:00.000000Z",
       "event_title": "UFC 336: Van vs. Kape",
       "fighter_name": "Carlos Prates",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "line": null,
       "market": "Moneyline",
       "matchup_id": "matchup_5cd55b76e344e30db2189270012f440d2e3e0cc778dc77d9e79cbf8ac4258de9",
-      "model_ev": -0.4914825057695237,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.31806150388198334,
+      "model_ev": -0.4932412019650255,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.3169614954001526,
       "moneyline": -167.0,
       "opponent_name": "Michael Morales",
       "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
@@ -3087,7 +1507,7 @@
         "zero_stake",
         "expired"
       ],
-      "row_id": "938be3719099a700b5b69c854eef48cd1db93025cae45dfdf553318f6afaec9e",
+      "row_id": "24f2a16ab91542b7ceee0e3710d6388e6f202144b6729693d7fa6dd535e9ad2d",
       "selection": "Carlos Prates",
       "side": "fighter"
     },
@@ -3112,14 +1532,14 @@
       "event_start_utc": "2027-01-31T04:30:00.000000Z",
       "event_title": "UFC 336: Van vs. Kape",
       "fighter_name": "Carlos Prates",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "line": null,
       "market": "Moneyline",
       "matchup_id": "matchup_5cd55b76e344e30db2189270012f440d2e3e0cc778dc77d9e79cbf8ac4258de9",
-      "model_ev": 0.6025554658773391,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.6819384961180166,
+      "model_ev": 0.6051404858096414,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.6830385045998474,
       "moneyline": 135.0,
       "opponent_name": "Michael Morales",
       "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
@@ -3137,7 +1557,7 @@
         "zero_stake",
         "expired"
       ],
-      "row_id": "83a23abae14a2c8f59b968e75eeebfc0898ddf25075df758a5e3d32e7b837bd0",
+      "row_id": "4ec07b7d0db99b5e235283cae24a27df1827e4fc9f30cd4f30574e054ede6db1",
       "selection": "Michael Morales",
       "side": "opponent"
     },
@@ -3162,14 +1582,14 @@
       "event_start_utc": "2027-01-31T04:30:00.000000Z",
       "event_title": "UFC 336: Van vs. Kape",
       "fighter_name": "Carlos Prates",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "line": null,
       "market": "Moneyline",
       "matchup_id": "matchup_5cd55b76e344e30db2189270012f440d2e3e0cc778dc77d9e79cbf8ac4258de9",
-      "model_ev": -0.489173948310754,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.31806150388198334,
+      "model_ev": -0.49094062859975496,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.3169614954001526,
       "moneyline": -165.0,
       "opponent_name": "Michael Morales",
       "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
@@ -3187,7 +1607,7 @@
         "zero_stake",
         "expired"
       ],
-      "row_id": "1a3c1f5304f09b659455c2ecd8c2c491f1af735719e3addd0a8de571e30a6e61",
+      "row_id": "29663108a8cfec444deafe8305713f1da0234dcf657946a5945c88fdac86e22c",
       "selection": "Carlos Prates",
       "side": "fighter"
     },
@@ -3212,14 +1632,14 @@
       "event_start_utc": "2027-01-31T04:30:00.000000Z",
       "event_title": "UFC 336: Van vs. Kape",
       "fighter_name": "Carlos Prates",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "line": null,
       "market": "Moneyline",
       "matchup_id": "matchup_5cd55b76e344e30db2189270012f440d2e3e0cc778dc77d9e79cbf8ac4258de9",
-      "model_ev": 0.6025554658773391,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.6819384961180166,
+      "model_ev": 0.6051404858096414,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.6830385045998474,
       "moneyline": 135.0,
       "opponent_name": "Michael Morales",
       "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
@@ -3237,7 +1657,7 @@
         "zero_stake",
         "expired"
       ],
-      "row_id": "0432af44b5e768aab627d237e2391416dd2fbe22208049bc78854794a45d80ad",
+      "row_id": "61b51f4c655170e300df6c4d4f0648396604595f3d76eae50b2c812e8bacc6b9",
       "selection": "Michael Morales",
       "side": "opponent"
     },
@@ -3262,14 +1682,14 @@
       "event_start_utc": "2027-01-31T04:30:00.000000Z",
       "event_title": "UFC 336: Van vs. Kape",
       "fighter_name": "Carlos Prates",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "line": null,
       "market": "Moneyline",
       "matchup_id": "matchup_5cd55b76e344e30db2189270012f440d2e3e0cc778dc77d9e79cbf8ac4258de9",
-      "model_ev": -0.489173948310754,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.31806150388198334,
+      "model_ev": -0.49094062859975496,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.3169614954001526,
       "moneyline": -165.0,
       "opponent_name": "Michael Morales",
       "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
@@ -3287,7 +1707,7 @@
         "zero_stake",
         "expired"
       ],
-      "row_id": "d841be440a4538590886b0fdf95938b44ed033f4589b230e8bd6fa7057231617",
+      "row_id": "851b65f1750eb3df930ba878ff9072d1d0fcca635374aa5aed8c33b30a05511f",
       "selection": "Carlos Prates",
       "side": "fighter"
     },
@@ -3312,14 +1732,14 @@
       "event_start_utc": "2027-01-31T04:30:00.000000Z",
       "event_title": "UFC 336: Van vs. Kape",
       "fighter_name": "Carlos Prates",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "line": null,
       "market": "Moneyline",
       "matchup_id": "matchup_5cd55b76e344e30db2189270012f440d2e3e0cc778dc77d9e79cbf8ac4258de9",
-      "model_ev": 0.6366523906832398,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.6819384961180166,
+      "model_ev": 0.6392924110396336,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.6830385045998474,
       "moneyline": 140.0,
       "opponent_name": "Michael Morales",
       "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
@@ -3337,7 +1757,7 @@
         "zero_stake",
         "expired"
       ],
-      "row_id": "e28a752c3bb333370e1e0b4219b9f4c92f622a8d0b1cbcffd40483b8267c3748",
+      "row_id": "af086b6399a3f6093ba8f22ca6f303a21e448a52fa4250d44fa858dc58accf49",
       "selection": "Michael Morales",
       "side": "opponent"
     },
@@ -3362,14 +1782,14 @@
       "event_start_utc": "2027-01-31T04:30:00.000000Z",
       "event_title": "UFC 336: Van vs. Kape",
       "fighter_name": "Carlos Prates",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "line": null,
       "market": "Moneyline",
       "matchup_id": "matchup_5cd55b76e344e30db2189270012f440d2e3e0cc778dc77d9e79cbf8ac4258de9",
-      "model_ev": -0.4914825057695237,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.31806150388198334,
+      "model_ev": -0.4932412019650255,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.3169614954001526,
       "moneyline": -167.0,
       "opponent_name": "Michael Morales",
       "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
@@ -3387,7 +1807,7 @@
         "zero_stake",
         "expired"
       ],
-      "row_id": "5e0e75178d0248bb697d1f99cc2b51cfccd549686688568f4eb57aa3cbff42d9",
+      "row_id": "358784edd530576c6212a4fb70d45687755dba16d0d9dcc09b50b8585fa0187f",
       "selection": "Carlos Prates",
       "side": "fighter"
     },
@@ -3412,14 +1832,14 @@
       "event_start_utc": "2027-01-31T04:30:00.000000Z",
       "event_title": "UFC 336: Van vs. Kape",
       "fighter_name": "Carlos Prates",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "line": null,
       "market": "Moneyline",
       "matchup_id": "matchup_5cd55b76e344e30db2189270012f440d2e3e0cc778dc77d9e79cbf8ac4258de9",
-      "model_ev": 0.6025554658773391,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.6819384961180166,
+      "model_ev": 0.6051404858096414,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.6830385045998474,
       "moneyline": 135.0,
       "opponent_name": "Michael Morales",
       "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
@@ -3437,7 +1857,7 @@
         "zero_stake",
         "expired"
       ],
-      "row_id": "9791ac57934b697fbbc496a346879d77774708aff5b5d00d0b62cb30b86bd777",
+      "row_id": "c2091e771f8179eb4e6718810b4f64772cc12990f393b3f7d66e2bad3db6d73a",
       "selection": "Michael Morales",
       "side": "opponent"
     },
@@ -3462,14 +1882,14 @@
       "event_start_utc": "2027-01-31T04:30:00.000000Z",
       "event_title": "UFC 336: Van vs. Kape",
       "fighter_name": "Carlos Prates",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "line": null,
       "market": "Moneyline",
       "matchup_id": "matchup_5cd55b76e344e30db2189270012f440d2e3e0cc778dc77d9e79cbf8ac4258de9",
-      "model_ev": -0.4914825057695237,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.31806150388198334,
+      "model_ev": -0.4932412019650255,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.3169614954001526,
       "moneyline": -167.0,
       "opponent_name": "Michael Morales",
       "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
@@ -3487,7 +1907,7 @@
         "zero_stake",
         "expired"
       ],
-      "row_id": "fe12b12a541c63f17510278a54ab69da64c5fd9b70ca4070d1149ac85ab1706f",
+      "row_id": "f318031a13b6fb45c70ef2c76dae3f37781cf6a7897efae63f4396f27cc9a457",
       "selection": "Carlos Prates",
       "side": "fighter"
     },
@@ -3512,14 +1932,14 @@
       "event_start_utc": "2027-01-31T04:30:00.000000Z",
       "event_title": "UFC 336: Van vs. Kape",
       "fighter_name": "Carlos Prates",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "line": null,
       "market": "Moneyline",
       "matchup_id": "matchup_5cd55b76e344e30db2189270012f440d2e3e0cc778dc77d9e79cbf8ac4258de9",
-      "model_ev": 0.6025554658773391,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.6819384961180166,
+      "model_ev": 0.6051404858096414,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.6830385045998474,
       "moneyline": 135.0,
       "opponent_name": "Michael Morales",
       "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
@@ -3537,7 +1957,7 @@
         "zero_stake",
         "expired"
       ],
-      "row_id": "adfd42c265deac59eb9097b3f1e31f45e5812d31c01f8545b119c6150a1ebcac",
+      "row_id": "8626f52481084b603a40e447f430dbc7df89ccf217597959564d5d7b26533871",
       "selection": "Michael Morales",
       "side": "opponent"
     },
@@ -3562,14 +1982,14 @@
       "event_start_utc": "2027-01-31T04:30:00.000000Z",
       "event_title": "UFC 336: Van vs. Kape",
       "fighter_name": "Carlos Prates",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "line": null,
       "market": "Moneyline",
       "matchup_id": "matchup_5cd55b76e344e30db2189270012f440d2e3e0cc778dc77d9e79cbf8ac4258de9",
-      "model_ev": -0.5071794280509928,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.31806150388198334,
+      "model_ev": -0.5088838367975657,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.3169614954001526,
       "moneyline": -182.0,
       "opponent_name": "Michael Morales",
       "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
@@ -3587,7 +2007,7 @@
         "zero_stake",
         "expired"
       ],
-      "row_id": "78501f2dfdf3ddcd9f83f39ed6832ab034eeed82ec91dbcedaa183004c2ab400",
+      "row_id": "a5681c85a5074f2e570ac53f4341737450d78727c93654e0cd724d9d06beeb4d",
       "selection": "Carlos Prates",
       "side": "fighter"
     },
@@ -3612,14 +2032,14 @@
       "event_start_utc": "2027-01-31T04:30:00.000000Z",
       "event_title": "UFC 336: Van vs. Kape",
       "fighter_name": "Carlos Prates",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "line": null,
       "market": "Moneyline",
       "matchup_id": "matchup_5cd55b76e344e30db2189270012f440d2e3e0cc778dc77d9e79cbf8ac4258de9",
-      "model_ev": 0.6025554658773391,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.6819384961180166,
+      "model_ev": 0.6051404858096414,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.6830385045998474,
       "moneyline": 135.0,
       "opponent_name": "Michael Morales",
       "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
@@ -3637,7 +2057,7 @@
         "zero_stake",
         "expired"
       ],
-      "row_id": "372009bdf912229a216978db6bd613245984c355c579577d6f468e0b19be1094",
+      "row_id": "f85eb2f5fa88cd1c6286d27b53b14736df7add07ce76c4864121ef80d9034b18",
       "selection": "Michael Morales",
       "side": "opponent"
     },
@@ -3662,14 +2082,14 @@
       "event_start_utc": "2027-01-31T04:30:00.000000Z",
       "event_title": "UFC 336: Van vs. Kape",
       "fighter_name": "Carlos Prates",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "line": null,
       "market": "Moneyline",
       "matchup_id": "matchup_5cd55b76e344e30db2189270012f440d2e3e0cc778dc77d9e79cbf8ac4258de9",
-      "model_ev": -0.5001890653283119,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.31806150388198334,
+      "model_ev": -0.5019176500854745,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.3169614954001526,
       "moneyline": -175.0,
       "opponent_name": "Michael Morales",
       "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
@@ -3687,13 +2107,13 @@
         "zero_stake",
         "expired"
       ],
-      "row_id": "7d8bc10076e93dac05e1eaf7cb10965ae8b55073bd28a4421b7879b533de209b",
+      "row_id": "ee6dc6335c4183c4fa67775cba1a6d1af1c02ff6f94d8d01fb2cc9e21272b25c",
       "selection": "Carlos Prates",
       "side": "fighter"
     },
     {
-      "adjusted_ev": -0.049331423219093895,
-      "adjusted_probability": 0.3880279905228188,
+      "adjusted_ev": -0.049331423219093784,
+      "adjusted_probability": 0.38802799052281883,
       "book": "DraftKings",
       "consensus_books": [
         "Bally Bet",
@@ -3712,14 +2132,14 @@
       "event_start_utc": "2027-01-31T04:30:00.000000Z",
       "event_title": "UFC 336: Van vs. Kape",
       "fighter_name": "Carlos Prates",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "line": null,
       "market": "Moneyline",
       "matchup_id": "matchup_5cd55b76e344e30db2189270012f440d2e3e0cc778dc77d9e79cbf8ac4258de9",
-      "model_ev": 0.6707493154891409,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.6819384961180166,
+      "model_ev": 0.6734443362696263,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.6830385045998474,
       "moneyline": 145.0,
       "opponent_name": "Michael Morales",
       "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
@@ -3737,7 +2157,7 @@
         "zero_stake",
         "expired"
       ],
-      "row_id": "6fd0b44be42dd6bfb9a3ad81950b0fda3a49bc8d4b3de016f38ca9b7d5a10033",
+      "row_id": "51f91ed9a19cf8e0f70c91565115a8e8cec4056b3e49baedc15cba81becb4acf",
       "selection": "Michael Morales",
       "side": "opponent"
     },
@@ -3762,14 +2182,14 @@
       "event_start_utc": "2027-01-31T04:30:00.000000Z",
       "event_title": "UFC 336: Van vs. Kape",
       "fighter_name": "Carlos Prates",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "line": null,
       "market": "Moneyline",
       "matchup_id": "matchup_5cd55b76e344e30db2189270012f440d2e3e0cc778dc77d9e79cbf8ac4258de9",
-      "model_ev": -0.5090789831386779,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.31806150388198334,
+      "model_ev": -0.5107768223171558,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.3169614954001526,
       "moneyline": -184.0,
       "opponent_name": "Michael Morales",
       "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
@@ -3787,7 +2207,7 @@
         "zero_stake",
         "expired"
       ],
-      "row_id": "49cedaf9cedfa4ae6a90d7f3abd57ef6a6a7c033b17f2c623a1e0faee3520fb3",
+      "row_id": "902a9ce8d55f5a10d7b3af673a0d670c4f12baca2f49a7a5c3c556c241d28055",
       "selection": "Carlos Prates",
       "side": "fighter"
     },
@@ -3812,14 +2232,14 @@
       "event_start_utc": "2027-01-31T04:30:00.000000Z",
       "event_title": "UFC 336: Van vs. Kape",
       "fighter_name": "Carlos Prates",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "line": null,
       "market": "Moneyline",
       "matchup_id": "matchup_5cd55b76e344e30db2189270012f440d2e3e0cc778dc77d9e79cbf8ac4258de9",
-      "model_ev": 0.6502911606056001,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.6819384961180166,
+      "model_ev": 0.6529531811316307,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.6830385045998474,
       "moneyline": 142.0,
       "opponent_name": "Michael Morales",
       "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
@@ -3837,7 +2257,7 @@
         "zero_stake",
         "expired"
       ],
-      "row_id": "a38cc5592b00a19cf9a8e75208c3c0661a5521cc5c62b1badae2fdd929a1f48d",
+      "row_id": "df81443c2c5690caddaf4173e9d42f628990a23b8b9bf793464965792dc42a04",
       "selection": "Michael Morales",
       "side": "opponent"
     },
@@ -3862,14 +2282,14 @@
       "event_start_utc": "2027-01-31T04:30:00.000000Z",
       "event_title": "UFC 336: Van vs. Kape",
       "fighter_name": "Carlos Prates",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "line": null,
       "market": "Moneyline",
       "matchup_id": "matchup_5cd55b76e344e30db2189270012f440d2e3e0cc778dc77d9e79cbf8ac4258de9",
-      "model_ev": -0.489173948310754,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.31806150388198334,
+      "model_ev": -0.49094062859975496,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.3169614954001526,
       "moneyline": -165.0,
       "opponent_name": "Michael Morales",
       "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
@@ -3887,7 +2307,7 @@
         "zero_stake",
         "expired"
       ],
-      "row_id": "8d1359994436b11f7dd5b230dec2a1b12f7de258eedb958c270644303c8b1f3b",
+      "row_id": "bf100e38c2f6166da0536588b7332709ec6f12745b68b235f225cd5d69c6931b",
       "selection": "Carlos Prates",
       "side": "fighter"
     },
@@ -3912,14 +2332,14 @@
       "event_start_utc": "2027-01-31T04:30:00.000000Z",
       "event_title": "UFC 336: Van vs. Kape",
       "fighter_name": "Carlos Prates",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "line": null,
       "market": "Moneyline",
       "matchup_id": "matchup_5cd55b76e344e30db2189270012f440d2e3e0cc778dc77d9e79cbf8ac4258de9",
-      "model_ev": 0.6025554658773391,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.6819384961180166,
+      "model_ev": 0.6051404858096414,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.6830385045998474,
       "moneyline": 135.0,
       "opponent_name": "Michael Morales",
       "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
@@ -3937,7 +2357,7 @@
         "zero_stake",
         "expired"
       ],
-      "row_id": "d7a18a88025902a52e16562690c53bc0d4f09384b5dc3b4e4095205b357ab6b3",
+      "row_id": "3344cc37473728895c51007a525e72d531d13d67cc8c8b275d4976384b73591a",
       "selection": "Michael Morales",
       "side": "opponent"
     },
@@ -3946,13 +2366,35 @@
       "event_date": "2027-01-30",
       "event_id": "64be3dc99eaa42b6",
       "event_title": "UFC 336: Van vs. Kape",
+      "fighter_name": "Gable Steveson",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
+      "funded_in_saved_board": false,
+      "market": "Moneyline",
+      "matchup_id": "matchup_28531fc3282e7410d75274c6fb7a09da43f8d0c8b354649e721bebfa9af8d334",
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.6075349703620148,
+      "opponent_name": "Terrance Chatman",
+      "reasons_at_capture": [
+        "no_prices"
+      ],
+      "reasons_now": [
+        "no_prices"
+      ],
+      "row_id": "e970e36f1a24450d29c11171084691a3663bacb374c5ddf13993f1d0acf49d65",
+      "selection": null
+    },
+    {
+      "book": null,
+      "event_date": "2027-01-30",
+      "event_id": "64be3dc99eaa42b6",
+      "event_title": "UFC 336: Van vs. Kape",
       "fighter_name": "Lance Gibson Jr.",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "market": "Moneyline",
       "matchup_id": "matchup_d23a08ec1d9d68bd78f76ed3fac46383fac96af862387f2cafa48ed4493f3aec",
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.6903560818181393,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.6915774643145844,
       "opponent_name": "Michael Johnson",
       "reasons_at_capture": [
         "no_prices"
@@ -3960,73 +2402,7 @@
       "reasons_now": [
         "no_prices"
       ],
-      "row_id": "edf4dff9dad087e8774464b9945d9ff1f29b765b44106ce349ace6a2918dbca6",
-      "selection": null
-    },
-    {
-      "book": null,
-      "event_date": "2027-01-30",
-      "event_id": "64be3dc99eaa42b6",
-      "event_title": "UFC 336: Van vs. Kape",
-      "fighter_name": "Serhiy Sidey",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
-      "funded_in_saved_board": false,
-      "market": "Moneyline",
-      "matchup_id": "matchup_b63b64020aaf6378a6996af7601bfb868ae64da16cf0dbaec884fa47659031ae",
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.9590437489902367,
-      "opponent_name": "Louis Lee Scott",
-      "reasons_at_capture": [
-        "no_prices"
-      ],
-      "reasons_now": [
-        "no_prices"
-      ],
-      "row_id": "da6e694e261308815754bfdc8c07e885c2197ebd669a039a35b91b64db2fae9b",
-      "selection": null
-    },
-    {
-      "book": null,
-      "event_date": "2027-01-30",
-      "event_id": "64be3dc99eaa42b6",
-      "event_title": "UFC 336: Van vs. Kape",
-      "fighter_name": "Cam Nelson",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
-      "funded_in_saved_board": false,
-      "market": "Moneyline",
-      "matchup_id": "matchup_099dc20a006eaa777c651d5a84d9832e86b7621eb200032937af94720c6907bf",
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.9718015729877234,
-      "opponent_name": "Sean Clancy Jr.",
-      "reasons_at_capture": [
-        "no_prices"
-      ],
-      "reasons_now": [
-        "no_prices"
-      ],
-      "row_id": "13652e27a9bb59826302ae7689f07b72d78d78af5c4d863f638f476bd5353f3f",
-      "selection": null
-    },
-    {
-      "book": null,
-      "event_date": "2027-01-30",
-      "event_id": "64be3dc99eaa42b6",
-      "event_title": "UFC 336: Van vs. Kape",
-      "fighter_name": "Tanner Boser",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
-      "funded_in_saved_board": false,
-      "market": "Moneyline",
-      "matchup_id": "matchup_a474166f14dc2a42472b832b42a1211f99197f86c2170f727afb57233229573f",
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.3417405175120356,
-      "opponent_name": "Jose Montanha",
-      "reasons_at_capture": [
-        "no_prices"
-      ],
-      "reasons_now": [
-        "no_prices"
-      ],
-      "row_id": "23de1b5c182ff037285c87fad75de35d4ef8d36a113b22cb6cfa814d639b0f38",
+      "row_id": "59fb69159d066c8f9891bbd1e58b1d0be6605a508e95cd66500afe66a3e636f2",
       "selection": null
     },
     {
@@ -4035,12 +2411,12 @@
       "event_id": "64be3dc99eaa42b6",
       "event_title": "UFC 336: Van vs. Kape",
       "fighter_name": "Marc-Andre Barriault",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "market": "Moneyline",
       "matchup_id": "matchup_a997d2c0ad404bb071ab96899790f947e6bf7ac047d41daa44c7fbc015e4e95b",
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.33377742428770746,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.33307506019998906,
       "opponent_name": "Tresean Gore",
       "reasons_at_capture": [
         "no_prices"
@@ -4048,7 +2424,7 @@
       "reasons_now": [
         "no_prices"
       ],
-      "row_id": "1c8ce5304600bcff42725f4c8fd6f1574143168f7403180571ebcc346b5a31da",
+      "row_id": "fcaa9f4abbe140cc52e1ad396804828b8152e1752ba92bb3665636973089baa0",
       "selection": null
     },
     {
@@ -4056,21 +2432,65 @@
       "event_date": "2027-01-30",
       "event_id": "64be3dc99eaa42b6",
       "event_title": "UFC 336: Van vs. Kape",
-      "fighter_name": "Gable Steveson",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "fighter_name": "Serhiy Sidey",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "market": "Moneyline",
-      "matchup_id": "matchup_28531fc3282e7410d75274c6fb7a09da43f8d0c8b354649e721bebfa9af8d334",
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.602733864401999,
-      "opponent_name": "Terrance Chatman",
+      "matchup_id": "matchup_b63b64020aaf6378a6996af7601bfb868ae64da16cf0dbaec884fa47659031ae",
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.9603581664141925,
+      "opponent_name": "Louis Lee Scott",
       "reasons_at_capture": [
         "no_prices"
       ],
       "reasons_now": [
         "no_prices"
       ],
-      "row_id": "85b3a48496014a2adb82b5140f8b284fe07f84b38a21dff544fa976b360ee1e9",
+      "row_id": "42c8ce3cc272668577f9bd9fdaafc526aa5fecc05cce86d0d0328f4473bcd4ba",
+      "selection": null
+    },
+    {
+      "book": null,
+      "event_date": "2027-01-30",
+      "event_id": "64be3dc99eaa42b6",
+      "event_title": "UFC 336: Van vs. Kape",
+      "fighter_name": "Cam Nelson",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
+      "funded_in_saved_board": false,
+      "market": "Moneyline",
+      "matchup_id": "matchup_099dc20a006eaa777c651d5a84d9832e86b7621eb200032937af94720c6907bf",
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.9725512426366106,
+      "opponent_name": "Sean Clancy Jr.",
+      "reasons_at_capture": [
+        "no_prices"
+      ],
+      "reasons_now": [
+        "no_prices"
+      ],
+      "row_id": "edd050feec91d7194d88c86497647aa241f780ee24e391c4a0c6744633418f95",
+      "selection": null
+    },
+    {
+      "book": null,
+      "event_date": "2027-01-30",
+      "event_id": "64be3dc99eaa42b6",
+      "event_title": "UFC 336: Van vs. Kape",
+      "fighter_name": "Tanner Boser",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
+      "funded_in_saved_board": false,
+      "market": "Moneyline",
+      "matchup_id": "matchup_a474166f14dc2a42472b832b42a1211f99197f86c2170f727afb57233229573f",
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.33884921859595385,
+      "opponent_name": "Jose Montanha",
+      "reasons_at_capture": [
+        "no_prices"
+      ],
+      "reasons_now": [
+        "no_prices"
+      ],
+      "row_id": "eea03502bd61bfefcb2a1640e798f169632b3523920c121694a801252def3bd1",
       "selection": null
     },
     {
@@ -4079,12 +2499,12 @@
       "event_id": "64be3dc99eaa42b6",
       "event_title": "UFC 336: Van vs. Kape",
       "fighter_name": "Julien Leblanc",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "market": "Moneyline",
       "matchup_id": "matchup_6d4d431cf1b72b887e67c922f0ac874329923b59b8528f6ef5b9f7a3b353969a",
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.5298401907881249,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.5293921361145714,
       "opponent_name": "Vlasto Cepo",
       "reasons_at_capture": [
         "no_prices"
@@ -4092,7 +2512,7 @@
       "reasons_now": [
         "no_prices"
       ],
-      "row_id": "3b73e732d3caf2476083d2049285fc9bd9ec51e9c09eadb592883d95748349bb",
+      "row_id": "5a293665f20ddb60622a439dceea18c39af654d1450d3ae29e8ac380da93827a",
       "selection": null
     },
     {
@@ -4111,14 +2531,14 @@
       "event_start_utc": "2027-02-06T22:00:00.000000Z",
       "event_title": "UFC Fight Night: Salkilld vs. Saint Denis",
       "fighter_name": "Quillan Salkilld",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "line": null,
       "market": "Moneyline",
       "matchup_id": "matchup_91e74c35b23efea324c7cbd364cbc0b7ad5266a38fb02ef535c76c9b545ede72",
-      "model_ev": 0.03425616859359315,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.7469627884287062,
+      "model_ev": 0.03918462264026967,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.750522227462417,
       "moneyline": -260.0,
       "opponent_name": "Benoit Saint Denis",
       "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
@@ -4136,7 +2556,7 @@
         "zero_stake",
         "expired"
       ],
-      "row_id": "d7b155611822d1def9b66260a14eb40350a064185178cefab1f9fed9e8978e36",
+      "row_id": "7c9b9a03b72874c1b60c9677bf06f9f07af79168696a6cab5f9a1240ad8333bf",
       "selection": "Quillan Salkilld",
       "side": "fighter"
     },
@@ -4156,14 +2576,14 @@
       "event_start_utc": "2027-02-06T22:00:00.000000Z",
       "event_title": "UFC Fight Night: Salkilld vs. Saint Denis",
       "fighter_name": "Quillan Salkilld",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "line": null,
       "market": "Moneyline",
       "matchup_id": "matchup_91e74c35b23efea324c7cbd364cbc0b7ad5266a38fb02ef535c76c9b545ede72",
-      "model_ev": -0.2004024114347116,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.2530372115712938,
+      "model_ev": -0.2116502387812378,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.24947777253758296,
       "moneyline": 216.0,
       "opponent_name": "Benoit Saint Denis",
       "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
@@ -4181,7 +2601,7 @@
         "zero_stake",
         "expired"
       ],
-      "row_id": "4aca57a49e986c8282876b12c4f591af6d3adc848d6dcbbbaf1bb0d5e9f879ba",
+      "row_id": "09e8b3beb2081ea8bbc47ec670ed8c52847c7927f1aed05f5f1ec48e66fa5a2c",
       "selection": "Benoit Saint Denis",
       "side": "opponent"
     },
@@ -4201,14 +2621,14 @@
       "event_start_utc": "2027-02-06T22:00:00.000000Z",
       "event_title": "UFC Fight Night: Salkilld vs. Saint Denis",
       "fighter_name": "Quillan Salkilld",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "line": null,
       "market": "Moneyline",
       "matchup_id": "matchup_91e74c35b23efea324c7cbd364cbc0b7ad5266a38fb02ef535c76c9b545ede72",
-      "model_ev": 0.03425616859359315,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.7469627884287062,
+      "model_ev": 0.03918462264026967,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.750522227462417,
       "moneyline": -260.0,
       "opponent_name": "Benoit Saint Denis",
       "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
@@ -4226,13 +2646,13 @@
         "zero_stake",
         "expired"
       ],
-      "row_id": "472a0fd3d53a1441972e1a8404c2a17c1a390ae7088469d47a34e569afe2d327",
+      "row_id": "4a00233ad6007a443442d78844d5f85042e8833cff659c2f224fe08bb0ad582d",
       "selection": "Quillan Salkilld",
       "side": "fighter"
     },
     {
-      "adjusted_ev": -0.11372336570085917,
-      "adjusted_probability": 0.28225370519080917,
+      "adjusted_ev": -0.11372336570085906,
+      "adjusted_probability": 0.2822537051908092,
       "book": "BetUS",
       "consensus_books": [
         "BetOnline.ag",
@@ -4246,14 +2666,14 @@
       "event_start_utc": "2027-02-06T22:00:00.000000Z",
       "event_title": "UFC Fight Night: Salkilld vs. Saint Denis",
       "fighter_name": "Quillan Salkilld",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "line": null,
       "market": "Moneyline",
       "matchup_id": "matchup_91e74c35b23efea324c7cbd364cbc0b7ad5266a38fb02ef535c76c9b545ede72",
-      "model_ev": -0.2054631556661375,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.2530372115712938,
+      "model_ev": -0.21663979423198942,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.24947777253758296,
       "moneyline": 214.0,
       "opponent_name": "Benoit Saint Denis",
       "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
@@ -4271,7 +2691,7 @@
         "zero_stake",
         "expired"
       ],
-      "row_id": "71840e74ed231e2ede4b5ef418df4e7a8bb1343290f25b2718ab838f347573ab",
+      "row_id": "6b4709aef9fb96ab44acfb17f83f8a65d8cb7a7935ec9153a87c24b225e35bae",
       "selection": "Benoit Saint Denis",
       "side": "opponent"
     },
@@ -4291,14 +2711,14 @@
       "event_start_utc": "2027-02-06T22:00:00.000000Z",
       "event_title": "UFC Fight Night: Salkilld vs. Saint Denis",
       "fighter_name": "Quillan Salkilld",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "line": null,
       "market": "Moneyline",
       "matchup_id": "matchup_91e74c35b23efea324c7cbd364cbc0b7ad5266a38fb02ef535c76c9b545ede72",
-      "model_ev": 0.00813858857860339,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.7469627884287062,
+      "model_ev": 0.012942586715010362,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.750522227462417,
       "moneyline": -286.0,
       "opponent_name": "Benoit Saint Denis",
       "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
@@ -4316,7 +2736,7 @@
         "zero_stake",
         "expired"
       ],
-      "row_id": "5cf3d657abdee3129ddcd14a01b95f80c90c81a16965abfefa41e48e2b2f6e4d",
+      "row_id": "3f479d8607135f8befc145f5ff32d2fc569d079c2fe04b7fc696036ad22d004a",
       "selection": "Quillan Salkilld",
       "side": "fighter"
     },
@@ -4336,14 +2756,14 @@
       "event_start_utc": "2027-02-06T22:00:00.000000Z",
       "event_title": "UFC Fight Night: Salkilld vs. Saint Denis",
       "fighter_name": "Quillan Salkilld",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "line": null,
       "market": "Moneyline",
       "matchup_id": "matchup_91e74c35b23efea324c7cbd364cbc0b7ad5266a38fb02ef535c76c9b545ede72",
-      "model_ev": -0.24088836528611868,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.2530372115712938,
+      "model_ev": -0.2515666823872511,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.24947777253758296,
       "moneyline": 200.0,
       "opponent_name": "Benoit Saint Denis",
       "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
@@ -4361,7 +2781,7 @@
         "zero_stake",
         "expired"
       ],
-      "row_id": "24e736b1bfa5f26a36a1d928681caebbc33fa1e1307f604644848c9be59f92b9",
+      "row_id": "b65092a57b8f0a95e045938509088c9877338cfbd9232839c346b6474a4779e7",
       "selection": "Benoit Saint Denis",
       "side": "opponent"
     },
@@ -4381,14 +2801,14 @@
       "event_start_utc": "2027-02-06T22:00:00.000000Z",
       "event_title": "UFC Fight Night: Salkilld vs. Saint Denis",
       "fighter_name": "Quillan Salkilld",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "line": null,
       "market": "Moneyline",
       "matchup_id": "matchup_91e74c35b23efea324c7cbd364cbc0b7ad5266a38fb02ef535c76c9b545ede72",
-      "model_ev": 0.02883553877916145,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.7469627884287062,
+      "model_ev": 0.03373816235389504,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.750522227462417,
       "moneyline": -265.0,
       "opponent_name": "Benoit Saint Denis",
       "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
@@ -4406,7 +2826,7 @@
         "zero_stake",
         "expired"
       ],
-      "row_id": "edfae17336b4dcb3c170e61cef0866ec7121046c738f10e270fedb527dd4fafe",
+      "row_id": "6ea3a54674c8f340bf830150c8ed45f68db0ac7d4e96aadfddadddee446c86da",
       "selection": "Quillan Salkilld",
       "side": "fighter"
     },
@@ -4426,14 +2846,14 @@
       "event_start_utc": "2027-02-06T22:00:00.000000Z",
       "event_title": "UFC Fight Night: Salkilld vs. Saint Denis",
       "fighter_name": "Quillan Salkilld",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "line": null,
       "market": "Moneyline",
       "matchup_id": "matchup_91e74c35b23efea324c7cbd364cbc0b7ad5266a38fb02ef535c76c9b545ede72",
-      "model_ev": -0.20293278355042466,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.2530372115712938,
+      "model_ev": -0.21414501650661366,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.24947777253758296,
       "moneyline": 215.0,
       "opponent_name": "Benoit Saint Denis",
       "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
@@ -4451,7 +2871,7 @@
         "zero_stake",
         "expired"
       ],
-      "row_id": "5860306fe542090494eb59584cf58af4e9f26153eba582009c4368a38e36c121",
+      "row_id": "930749bed58d15cb3bc7258badfa1e8e61cd178b0e48183b5deef379bd235675",
       "selection": "Benoit Saint Denis",
       "side": "opponent"
     },
@@ -4471,14 +2891,14 @@
       "event_start_utc": "2027-02-06T17:00:00.000000Z",
       "event_title": "UFC Fight Night: Salkilld vs. Saint Denis",
       "fighter_name": "Bogdan Guskov",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "line": null,
       "market": "Moneyline",
       "matchup_id": "matchup_270f79458d5bb5bc568b796b5543d5bc280b051c9e9433d7dc980ba0d202e6bd",
-      "model_ev": -0.1642036161167839,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.37990744721964365,
+      "model_ev": -0.16346724723198347,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.3802421603490984,
       "moneyline": 120.0,
       "opponent_name": "Robert Whittaker",
       "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
@@ -4496,7 +2916,7 @@
         "zero_stake",
         "expired"
       ],
-      "row_id": "bb5f9eabf7acd2ea13de2cbedeb360d6896f8ad3669da352679770ccd27e1872",
+      "row_id": "74292d5ebdbcea5ae944d3fd3c38ce298778f0d2a4cdeec1f869906551943a1b",
       "selection": "Bogdan Guskov",
       "side": "fighter"
     },
@@ -4516,14 +2936,14 @@
       "event_start_utc": "2027-02-06T17:00:00.000000Z",
       "event_title": "UFC Fight Night: Salkilld vs. Saint Denis",
       "fighter_name": "Bogdan Guskov",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "line": null,
       "market": "Moneyline",
       "matchup_id": "matchup_270f79458d5bb5bc568b796b5543d5bc280b051c9e9433d7dc980ba0d202e6bd",
-      "model_ev": 0.06301580476632518,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.6200925527803564,
+      "model_ev": 0.062442010830117134,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.6197578396509016,
       "moneyline": -140.0,
       "opponent_name": "Robert Whittaker",
       "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
@@ -4541,7 +2961,7 @@
         "zero_stake",
         "expired"
       ],
-      "row_id": "507720f586c8dbf28c1f501fcefe3794efff584713a6be5e4b894931ac79b652",
+      "row_id": "b0b9a0cd2655f235f9d527efdcea5a71b66d1bfdd4af8aa4957d240d02807911",
       "selection": "Robert Whittaker",
       "side": "opponent"
     },
@@ -4561,14 +2981,14 @@
       "event_start_utc": "2027-02-06T17:00:00.000000Z",
       "event_title": "UFC Fight Night: Salkilld vs. Saint Denis",
       "fighter_name": "Bogdan Guskov",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "line": null,
       "market": "Moneyline",
       "matchup_id": "matchup_270f79458d5bb5bc568b796b5543d5bc280b051c9e9433d7dc980ba0d202e6bd",
-      "model_ev": -0.17180176506117695,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.37990744721964365,
+      "model_ev": -0.17107209043896554,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.3802421603490984,
       "moneyline": 118.0,
       "opponent_name": "Robert Whittaker",
       "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
@@ -4586,7 +3006,7 @@
         "zero_stake",
         "expired"
       ],
-      "row_id": "578912c9b3a89f183154401eb84d7fa788a19f0845d57c8cefc6825d505457d3",
+      "row_id": "46f8582c894ef1268f236d9754c69d31b305591c7d06d2afd9b8c368c21c28e4",
       "selection": "Bogdan Guskov",
       "side": "fighter"
     },
@@ -4606,14 +3026,14 @@
       "event_start_utc": "2027-02-06T17:00:00.000000Z",
       "event_title": "UFC Fight Night: Salkilld vs. Saint Denis",
       "fighter_name": "Bogdan Guskov",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "line": null,
       "market": "Moneyline",
       "matchup_id": "matchup_270f79458d5bb5bc568b796b5543d5bc280b051c9e9433d7dc980ba0d202e6bd",
-      "model_ev": 0.06301580476632518,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.6200925527803564,
+      "model_ev": 0.062442010830117134,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.6197578396509016,
       "moneyline": -140.0,
       "opponent_name": "Robert Whittaker",
       "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
@@ -4631,7 +3051,7 @@
         "zero_stake",
         "expired"
       ],
-      "row_id": "d870be7f46a03cc2762429a304e7a7e41ff0ae27fdfea743fe38fdc2f413d0fc",
+      "row_id": "a2e32c4d985a082b4d48e534939b5e9ce2d400e9ae22ca0b96d7ced660f8d48f",
       "selection": "Robert Whittaker",
       "side": "opponent"
     },
@@ -4651,14 +3071,14 @@
       "event_start_utc": "2027-02-06T17:00:00.000000Z",
       "event_title": "UFC Fight Night: Salkilld vs. Saint Denis",
       "fighter_name": "Bogdan Guskov",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "line": null,
       "market": "Moneyline",
       "matchup_id": "matchup_270f79458d5bb5bc568b796b5543d5bc280b051c9e9433d7dc980ba0d202e6bd",
-      "model_ev": -0.18319898847776617,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.37990744721964365,
+      "model_ev": -0.18247935524943848,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.3802421603490984,
       "moneyline": 115.0,
       "opponent_name": "Robert Whittaker",
       "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
@@ -4676,7 +3096,7 @@
         "zero_stake",
         "expired"
       ],
-      "row_id": "28fe9ce0abc5c120959fc234c84477afc094da95844c4ad11b831b53fe3bdee4",
+      "row_id": "fbee1de0ee32c853fd07d41a35b2fd81d741e7636daee35dc800aebdccc142b7",
       "selection": "Bogdan Guskov",
       "side": "fighter"
     },
@@ -4696,14 +3116,14 @@
       "event_start_utc": "2027-02-06T17:00:00.000000Z",
       "event_title": "UFC Fight Night: Salkilld vs. Saint Denis",
       "fighter_name": "Bogdan Guskov",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "line": null,
       "market": "Moneyline",
       "matchup_id": "matchup_270f79458d5bb5bc568b796b5543d5bc280b051c9e9433d7dc980ba0d202e6bd",
-      "model_ev": 0.02275005458578261,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.6200925527803564,
+      "model_ev": 0.022197995268370185,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.6197578396509016,
       "moneyline": -154.0,
       "opponent_name": "Robert Whittaker",
       "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
@@ -4721,7 +3141,7 @@
         "zero_stake",
         "expired"
       ],
-      "row_id": "1d9ca93ab54b065b160cc477300e5bdf7cd97e1c1552a5c5b061250d8bead3c3",
+      "row_id": "fa066674106c1db76eb3b160af0d49b7d61f13f623f6c42fe789647e4d1a170e",
       "selection": "Robert Whittaker",
       "side": "opponent"
     },
@@ -4741,14 +3161,14 @@
       "event_start_utc": "2027-02-06T17:00:00.000000Z",
       "event_title": "UFC Fight Night: Salkilld vs. Saint Denis",
       "fighter_name": "Bogdan Guskov",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "line": null,
       "market": "Moneyline",
       "matchup_id": "matchup_270f79458d5bb5bc568b796b5543d5bc280b051c9e9433d7dc980ba0d202e6bd",
-      "model_ev": -0.1642036161167839,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.37990744721964365,
+      "model_ev": -0.16346724723198347,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.3802421603490984,
       "moneyline": 120.0,
       "opponent_name": "Robert Whittaker",
       "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
@@ -4766,7 +3186,7 @@
         "zero_stake",
         "expired"
       ],
-      "row_id": "fef19e61edb7b2735a860b0dce929e71d9c9daf54520662ed010109a8fa56f81",
+      "row_id": "aed1ddf0ecbc3fdce9184c2d51bcc9809dc7a1f2778c2e07c3ab0b79217fa9d0",
       "selection": "Bogdan Guskov",
       "side": "fighter"
     },
@@ -4786,14 +3206,14 @@
       "event_start_utc": "2027-02-06T17:00:00.000000Z",
       "event_title": "UFC Fight Night: Salkilld vs. Saint Denis",
       "fighter_name": "Bogdan Guskov",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "line": null,
       "market": "Moneyline",
       "matchup_id": "matchup_270f79458d5bb5bc568b796b5543d5bc280b051c9e9433d7dc980ba0d202e6bd",
-      "model_ev": 0.05677744910455096,
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.6200925527803564,
+      "model_ev": 0.05620702250364906,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.6197578396509016,
       "moneyline": -142.0,
       "opponent_name": "Robert Whittaker",
       "quote_first_observed_at_utc": "2026-11-14T18:25:24.558118Z",
@@ -4811,7 +3231,7 @@
         "zero_stake",
         "expired"
       ],
-      "row_id": "3981c12c76163cf2cf8090eab1e5224ddbbdb062b0600629baffcd3d4f0c490e",
+      "row_id": "9bb138e02ce02c7173ed5f4879c5e0f66adbb647d08bd0c69e4aa5693b87c5f8",
       "selection": "Robert Whittaker",
       "side": "opponent"
     },
@@ -4821,12 +3241,12 @@
       "event_id": "18944a1a6ac1becf",
       "event_title": "UFC Fight Night: Salkilld vs. Saint Denis",
       "fighter_name": "Marwan Rahiki",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "market": "Moneyline",
       "matchup_id": "matchup_6d6526be50f8b65d170d0b0b547235be4fbf7255d973d43ae7fb636e9e170b22",
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.7341986612274456,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.7341322160598284,
       "opponent_name": "JooSang Yoo",
       "reasons_at_capture": [
         "no_prices"
@@ -4834,7 +3254,7 @@
       "reasons_now": [
         "no_prices"
       ],
-      "row_id": "a026aebdc3718a6699d5183e239f0b6f01624b9e33d03cd2ac6ecacb4b3c844e",
+      "row_id": "ad16e9b33f0fa5605707ea6d6413a5783a4aa4c8acb56f0e96576761fbf203c6",
       "selection": null
     },
     {
@@ -4843,12 +3263,12 @@
       "event_id": "18944a1a6ac1becf",
       "event_title": "UFC Fight Night: Salkilld vs. Saint Denis",
       "fighter_name": "Kaan Ofli",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "market": "Moneyline",
       "matchup_id": "matchup_d9a425723b0767cb3fe2f7c631d0553ed62080831aec128df12002c351530f5e",
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.29002670858962165,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.29830562128265753,
       "opponent_name": "Joanderson Brito",
       "reasons_at_capture": [
         "no_prices"
@@ -4856,7 +3276,7 @@
       "reasons_now": [
         "no_prices"
       ],
-      "row_id": "02ed44bee456dcbf14273887c9d4990e9e2ff3e59cbc547dd04f6af929174936",
+      "row_id": "2896d69cfb33c5717751b03a6aa4c27aaf0a693d8f125521835d42d5fa222747",
       "selection": null
     },
     {
@@ -4865,11 +3285,11 @@
       "event_id": "18944a1a6ac1becf",
       "event_title": "UFC Fight Night: Salkilld vs. Saint Denis",
       "fighter_name": "George Mangos",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "market": "Moneyline",
       "matchup_id": "matchup_95df434b3570a84afc2ed4c2af8d6bc3261a0d88366b6acb49a58311292fd681",
-      "model_id": "7af075c3733fb0735413",
+      "model_id": "8528ef8e4ea44203477e",
       "model_probability": 0.5,
       "opponent_name": "Dagiisuren Chagnaadorj",
       "reasons_at_capture": [
@@ -4878,7 +3298,7 @@
       "reasons_now": [
         "no_prices"
       ],
-      "row_id": "ab1e0cf6192496e6fe34a98ee261117f85332843f3a761904666f9f25a1b8c6e",
+      "row_id": "834211825bb23f975479455a23c2da0508f82beb0f9793c72619461790ea8be3",
       "selection": null
     },
     {
@@ -4887,11 +3307,11 @@
       "event_id": "18944a1a6ac1becf",
       "event_title": "UFC Fight Night: Salkilld vs. Saint Denis",
       "fighter_name": "Rabindra Dhant",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "market": "Moneyline",
       "matchup_id": "matchup_107d8cf605b6cb38bc907409c82a1c2f8c93524b8bee6d143224c50226571c06",
-      "model_id": "7af075c3733fb0735413",
+      "model_id": "8528ef8e4ea44203477e",
       "model_probability": 0.5,
       "opponent_name": "Ryo Tajima",
       "reasons_at_capture": [
@@ -4900,7 +3320,7 @@
       "reasons_now": [
         "no_prices"
       ],
-      "row_id": "556f8f1a2a026456b327377a1c697607704c1c149b2f92d27208b3f9d3f119df",
+      "row_id": "065ab65fed7e58af50f4ec7ff448dd0854ad929bf4d769b3f7e4993f1543e98d",
       "selection": null
     },
     {
@@ -4909,11 +3329,11 @@
       "event_id": "18944a1a6ac1becf",
       "event_title": "UFC Fight Night: Salkilld vs. Saint Denis",
       "fighter_name": "Jiniushiyue",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "market": "Moneyline",
       "matchup_id": "matchup_abe9190ded3b47eb562a9995ead8a6372fb63edacb39eb564edaadbae1bf6965",
-      "model_id": "7af075c3733fb0735413",
+      "model_id": "8528ef8e4ea44203477e",
       "model_probability": 0.5,
       "opponent_name": "Takaya Suzuki",
       "reasons_at_capture": [
@@ -4922,7 +3342,7 @@
       "reasons_now": [
         "no_prices"
       ],
-      "row_id": "9075851f5a0ccd6499cbe657bdc3d4b03dc88399329bd1d2afa00df8dc51164a",
+      "row_id": "51b44177f97de5509e3c37113d3fcbf42247aefd6f10027fee5b5a0bc8bd5a27",
       "selection": null
     },
     {
@@ -4931,11 +3351,11 @@
       "event_id": "18944a1a6ac1becf",
       "event_title": "UFC Fight Night: Salkilld vs. Saint Denis",
       "fighter_name": "Meng Bo",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "market": "Moneyline",
       "matchup_id": "matchup_b246bde6da96355f2848295001b02ef3588467b5b856ab912ca6c0038d0fbd9e",
-      "model_id": "7af075c3733fb0735413",
+      "model_id": "8528ef8e4ea44203477e",
       "model_probability": 0.5,
       "opponent_name": "BoHyun Park",
       "reasons_at_capture": [
@@ -4944,7 +3364,7 @@
       "reasons_now": [
         "no_prices"
       ],
-      "row_id": "38df9f4d67efcd03235a5e2991d3e8829e5a8e805f6c075ef50192288326062b",
+      "row_id": "2fdecde4e15afdee969fc7e2aec5fd6dc784550f17d119145cc148692038b7bf",
       "selection": null
     },
     {
@@ -4953,12 +3373,12 @@
       "event_id": "18944a1a6ac1becf",
       "event_title": "UFC Fight Night: Salkilld vs. Saint Denis",
       "fighter_name": "Jonathan Micallef",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "market": "Moneyline",
       "matchup_id": "matchup_d0ec2b4da44023ea7ff3a91a0c8d6a6028ce3b7f37276fbf707abac5215f4726",
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.4065618190085631,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.40640509981542916,
       "opponent_name": "Sam Patterson",
       "reasons_at_capture": [
         "no_prices"
@@ -4966,7 +3386,7 @@
       "reasons_now": [
         "no_prices"
       ],
-      "row_id": "7d867ef1ebdeb22a9d90a4d840db842c8f42281f7194429a0c39be3a157ab9df",
+      "row_id": "697c2ba5db52d0766fb2829e8755dc8212d43e50d39358bb15c3523593ed8898",
       "selection": null
     },
     {
@@ -4975,12 +3395,12 @@
       "event_id": "09f8c233de88998d",
       "event_title": "UFC Fight Night: Pyfer vs. Nickal",
       "fighter_name": "Joe Pyfer",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "market": "Moneyline",
       "matchup_id": "matchup_81b762912dbd18ced52e8ab61774c37a83edeb31bc1b5f7494d924217622fea6",
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.5284958683263205,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.5285767931482769,
       "opponent_name": "Bo Nickal",
       "reasons_at_capture": [
         "no_prices"
@@ -4988,7 +3408,7 @@
       "reasons_now": [
         "no_prices"
       ],
-      "row_id": "f1f2a63e9e127ffa3f452b0412676b9f1c809916d4380a694d5b0f7c2f8cbf8c",
+      "row_id": "285c1d799b5c29fe745ce3c0b0b56910a115a833c3c67b92a27a2cb41680e52c",
       "selection": null
     },
     {
@@ -4997,12 +3417,12 @@
       "event_id": "09f8c233de88998d",
       "event_title": "UFC Fight Night: Pyfer vs. Nickal",
       "fighter_name": "Cody Garbrandt",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "market": "Moneyline",
       "matchup_id": "matchup_3c1995ad9681d0dc7b38a67b38e75a59382c8613095051cd32e5f20a81ab1e25",
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.5804980929181743,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.57665128956676,
       "opponent_name": "Carlos Vera",
       "reasons_at_capture": [
         "no_prices"
@@ -5010,7 +3430,7 @@
       "reasons_now": [
         "no_prices"
       ],
-      "row_id": "b0c21d485d9642313d4737f9672d47e8297dcfc38fafd15f923e3c6aa9578d84",
+      "row_id": "f74fafa5a51ab5c7fd36d7fa67555f96a89629566e41062fe1ca26e46031676a",
       "selection": null
     },
     {
@@ -5019,12 +3439,12 @@
       "event_id": "09f8c233de88998d",
       "event_title": "UFC Fight Night: Pyfer vs. Nickal",
       "fighter_name": "Jovan Leka",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "market": "Moneyline",
       "matchup_id": "matchup_006e20c457a586b4af4c834480f227d70dd69fda1a5f3948ec479d84d6466efe",
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.598170856747176,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.5960094075693145,
       "opponent_name": "Thomas Petersen",
       "reasons_at_capture": [
         "no_prices"
@@ -5032,7 +3452,7 @@
       "reasons_now": [
         "no_prices"
       ],
-      "row_id": "85a882bf4f8fe41283897739c4fa88b2f2a108714a493ba7f753f55687223dc8",
+      "row_id": "7677805d5c9b1c37f5d91ab6b594d9e8ebfdd6cf039f87d773574b22761a929a",
       "selection": null
     },
     {
@@ -5041,12 +3461,12 @@
       "event_id": "09f8c233de88998d",
       "event_title": "UFC Fight Night: Pyfer vs. Nickal",
       "fighter_name": "Taner Trembley",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "market": "Moneyline",
       "matchup_id": "matchup_d7c4e888d2118e67302a17e54932eed02dac2f5e60476677913dfe6d3f0ff079",
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.16354551267493903,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.163775536957176,
       "opponent_name": "Manolo Zecchini",
       "reasons_at_capture": [
         "no_prices"
@@ -5054,7 +3474,7 @@
       "reasons_now": [
         "no_prices"
       ],
-      "row_id": "4e91441f7320d321efa0af5edcfd406913d99b90b74d52a046e483fc72ed2e1d",
+      "row_id": "dc6105a19768d0cb582edd747e3f985b213284c828ca12501b408f21d09d616e",
       "selection": null
     },
     {
@@ -5063,12 +3483,12 @@
       "event_id": "09f8c233de88998d",
       "event_title": "UFC Fight Night: Pyfer vs. Nickal",
       "fighter_name": "Mitch Raposo",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "market": "Moneyline",
       "matchup_id": "matchup_ba4754eb63626891e8fab8385d38cf35d2f16f0c6652967a67911be1323cd295",
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.5320197712165551,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.527461588340681,
       "opponent_name": "Alex Perez",
       "reasons_at_capture": [
         "no_prices"
@@ -5076,7 +3496,7 @@
       "reasons_now": [
         "no_prices"
       ],
-      "row_id": "41cf75fba02858ff71a8b37c2aa5230b29f1dfa428999fcc9b8e635a1ee6ca17",
+      "row_id": "7b5113523e232bc7f03dc16edb6ab4f474a86930a330fbb0162c9d69e90d7de1",
       "selection": null
     },
     {
@@ -5085,12 +3505,12 @@
       "event_id": "09f8c233de88998d",
       "event_title": "UFC Fight Night: Pyfer vs. Nickal",
       "fighter_name": "Sean King III",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "market": "Moneyline",
       "matchup_id": "matchup_b682f0c7aba3891040ba302fe0c861cb5a2f75cbae4a5e86ac020f80f2d2efb9",
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.7015081301650886,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.7006865362792387,
       "opponent_name": "Ollie Schmid",
       "reasons_at_capture": [
         "no_prices"
@@ -5098,7 +3518,7 @@
       "reasons_now": [
         "no_prices"
       ],
-      "row_id": "0542cb1a9fd5b093a3a31b25a762f0b428fc5efbccc574fcc639dabba6afa99c",
+      "row_id": "4036d8565ee4b0a43f4f6fc4e8fe861a1c29f2cafb875911cda3c1abaa336250",
       "selection": null
     },
     {
@@ -5107,12 +3527,12 @@
       "event_id": "09f8c233de88998d",
       "event_title": "UFC Fight Night: Pyfer vs. Nickal",
       "fighter_name": "Cezary Oleksiejczuk",
-      "forecast_issued_at_utc": "2026-12-12T20:22:58.000000Z",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
       "funded_in_saved_board": false,
       "market": "Moneyline",
       "matchup_id": "matchup_c6fbc096aecf87e524ec1e6ee9f004ab4f12fa565b0cd81ec02869193b44d70d",
-      "model_id": "7af075c3733fb0735413",
-      "model_probability": 0.8026646809194722,
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.8030466121871453,
       "opponent_name": "Ryan Loder",
       "reasons_at_capture": [
         "no_prices"
@@ -5120,15 +3540,59 @@
       "reasons_now": [
         "no_prices"
       ],
-      "row_id": "1c7cef45df3d8e236f8a77dcd7db3ee5307b80d21c5ce325d14ae8995afabe21",
+      "row_id": "d4a038d4f19b8d5dcc5c72d025aaedf24d98c3b5168753277b6cdeb302fceb0b",
+      "selection": null
+    },
+    {
+      "book": null,
+      "event_date": "2027-02-20",
+      "event_id": "84c43f0d25f15b0b",
+      "event_title": "UFC 337: Strickland vs. Imavov",
+      "fighter_name": "Sean Strickland",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
+      "funded_in_saved_board": false,
+      "market": "Moneyline",
+      "matchup_id": "matchup_515ee6010cbd617f2efa25a062b1c88cb7f208feb926d9910a094879b9507640",
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.3500172336995275,
+      "opponent_name": "Nassourdine Imavov",
+      "reasons_at_capture": [
+        "no_prices"
+      ],
+      "reasons_now": [
+        "no_prices"
+      ],
+      "row_id": "657d069f33dd8ff8838f8f036507fdb6dcdb1ce9297c4de17c08d7e3524747d6",
+      "selection": null
+    },
+    {
+      "book": null,
+      "event_date": "2027-02-20",
+      "event_id": "84c43f0d25f15b0b",
+      "event_title": "UFC 337: Strickland vs. Imavov",
+      "fighter_name": "Jorge Masvidal",
+      "forecast_issued_at_utc": "2026-12-13T15:43:44.000000Z",
+      "funded_in_saved_board": false,
+      "market": "Moneyline",
+      "matchup_id": "matchup_4c66ede8692d857d5975c798d73b8537f0db7adfca5d0499d1ee574e85c33cd1",
+      "model_id": "8528ef8e4ea44203477e",
+      "model_probability": 0.5432963328484858,
+      "opponent_name": "Mike Perry",
+      "reasons_at_capture": [
+        "no_prices"
+      ],
+      "reasons_now": [
+        "no_prices"
+      ],
+      "row_id": "f97b3d62e3f180e4e80025bcefa2bf6b73efae7d8f4863fb6de62dfce5a7b519",
       "selection": null
     }
   ],
   "schema_version": 1,
   "summary": {
     "adjusted_above_5pct": 0,
-    "model_above_5pct": 35,
-    "raw_market_above_5pct": 1
+    "model_above_5pct": 21,
+    "raw_market_above_5pct": 0
   },
   "totals_coverage": {
     "forecast_count": 14,

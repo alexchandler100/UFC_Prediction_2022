@@ -1,6 +1,6 @@
 {
   "additional_event_results": {
-    "approved_ufcstats_identity_links": 655,
+    "approved_ufcstats_identity_links": 680,
     "note": "Separate revision-pinned secondary-source research ledger. Unlinked identities do not merge into production history.",
     "production_enabled": false,
     "promotions": [
@@ -23,13 +23,13 @@
         "unresolved_participant_occurrences": 268
       },
       {
-        "bouts": 265,
-        "events": 26,
+        "bouts": 335,
+        "events": 33,
         "first_event_date": "2025-04-03",
-        "last_event_date": "2026-12-11",
+        "last_event_date": "2026-12-12",
         "promotion": "PFL",
         "status": "collected_research_only",
-        "unresolved_participant_occurrences": 394
+        "unresolved_participant_occurrences": 482
       },
       {
         "bouts": 467,
@@ -122,19 +122,19 @@
         "unresolved_participant_occurrences": 830
       },
       {
-        "bouts": 512,
-        "events": 41,
+        "bouts": 538,
+        "events": 43,
         "first_event_date": "2026-01-24",
-        "last_event_date": "2026-11-21",
+        "last_event_date": "2026-12-12",
         "promotion": "UFC",
         "status": "collected_research_only",
-        "unresolved_participant_occurrences": 406
+        "unresolved_participant_occurrences": 432
       }
     ],
-    "records": 7311
+    "records": 7407
   },
   "coverage_note": "A dataset being stored does not mean production uses it. Winner, outcome and simulation models have different contracts. Historical results, post-fight stats, and later market prices must not enter earlier forecasts.",
-  "data_through": "2026-12-05",
+  "data_through": "2026-12-12",
   "evaluation_rule": "Use all valid chronological coverage; select settings on earlier fights, test on later untouched cards, and compare probability quality and price-matched returns with the market. No automatic promotion.",
   "external_history_enabled": false,
   "external_history_records_available": 10448,
@@ -225,8 +225,8 @@
   "feature_count": 82,
   "layoff_contract": "For this point-in-time feature contract: log(1+days) per fighter, capped at five years, then fighter minus opponent. No recorded history uses two years plus has_history. This is time since the latest replayed source fight, not necessarily the latest MMA fight anywhere.",
   "layoff_feature_present": true,
-  "model_id": "7af075c3733fb0735413",
-  "model_sha256": "35895b685e9aeee61986b063bb426866882d2f831d2c6c8d0f69035e217a6fdd",
+  "model_id": "8528ef8e4ea44203477e",
+  "model_sha256": "cc0d92309fbc63533a861d72b0e645ef55bbef5eb1f4f5661cb08a692affd9f6",
   "model_version": "point-in-time-elo-logistic-v2",
   "next_feature_candidates": [
     {
@@ -397,8 +397,8 @@
       "sha256": "bd993561ef4af4ada404e09e1bf3058cfca99a6426eb98431852d35502fe52b8"
     }
   ],
-  "training_fights": 4971,
-  "training_window_start": "2016-12-09",
+  "training_fights": 4959,
+  "training_window_start": "2016-12-17",
   "uncertainty_scope": {
     "production_winner": "zero-intercept L2 logistic with symmetric logit calibration",
     "published_bayesian_winner": {

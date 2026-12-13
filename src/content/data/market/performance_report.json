@@ -82,21 +82,21 @@
     }
   },
   "bayesian_moneyline_challenger": {
-    "dataset_sha256": "35403eeecf8dcd7171f4b0ec50077f463b134f7e5c8396372a5f1fe05cfcd4ff",
+    "dataset_sha256": "8b588bfa8c7a383de05b75ed41ebd746c48515bf6dabe599ff233dc5f3d8590d",
     "execution_enabled": false,
     "forecast_metrics": {
-      "accuracy": 0.6031746031746031,
-      "brier_score": 0.25058313123775267,
-      "count": 189,
-      "expected_calibration_error": 0.13614781711322754,
-      "log_loss": 0.7152156612855498,
-      "positive_rate": 0.5238095238095238,
-      "roc_auc": 0.6300785634118967
+      "accuracy": 0.6069651741293532,
+      "brier_score": 0.2508164595800266,
+      "count": 201,
+      "expected_calibration_error": 0.12005718952189054,
+      "log_loss": 0.7152404167939517,
+      "positive_rate": 0.5174129353233831,
+      "roc_auc": 0.6303528945281522
     },
-    "hypothetical_profit_units": 2.657962879925039,
-    "hypothetical_risk_units": 63.0,
-    "hypothetical_roi": 0.04218988698293712,
-    "losses": 35,
+    "hypothetical_profit_units": 5.70796287992504,
+    "hypothetical_risk_units": 70.0,
+    "hypothetical_roi": 0.08154232685607199,
+    "losses": 38,
     "paper_only": true,
     "policy_version": "bayesian-moneyline-shadow-v1",
     "promotion_gate": {
@@ -108,24 +108,24 @@
       "minimum_shadow_selections": 100,
       "positive_clv_requirement_met": false,
       "positive_return_requirement_met": false,
-      "scored_fights": 189,
-      "settled_events": 15,
-      "shadow_selections": 63,
+      "scored_fights": 201,
+      "settled_events": 16,
+      "shadow_selections": 70,
       "status": "collecting_prospective_evidence"
     },
     "return_interval": {
       "bootstrap_samples": 10000,
-      "ci_95_lower": -0.254265525794857,
-      "ci_95_upper": 0.38975094184820047,
+      "ci_95_lower": -0.2005438021570734,
+      "ci_95_upper": 0.40290399933123067,
       "definition": "whole-card bootstrap of one-unit Bayesian shadow selections",
-      "event_count": 14
+      "event_count": 15
     },
-    "scored_forecasts": 189,
-    "settled_events": 15,
-    "settled_shadow_selections": 63,
+    "scored_forecasts": 201,
+    "settled_events": 16,
+    "settled_shadow_selections": 70,
     "source": "weekly_prediction_history",
     "source_limit": "timestamped weekly publication; not yet an immutable T-24 decision/CLV ledger",
-    "wins": 28
+    "wins": 32
   },
   "betting_status": "disabled_paper_only_no_execution",
   "decision_dataset_sha256": "cf11b636e2a70ca991958727147c5a64baa92a3646ad646ece9be8bf82091d64",
@@ -494,8 +494,8 @@
   "prospective_bayesian_logistic_blend": {
     "candidate_only": true,
     "execution_enabled": false,
-    "forecast_dataset_sha256": "ad103705b397a1c4941b63dd044369baf3cbf743c0a7cd0c1ad6cf5c01a217eb",
-    "locked_forecasts": 172,
+    "forecast_dataset_sha256": "b5dafcb22efd0cac366af98092ee5eb8485c0d5e18d576e5f40f51b567d2be06",
+    "locked_forecasts": 185,
     "metrics": {
       "bayesian_logistic": {
         "accuracy": 0.6073619631901841,
@@ -1001,8 +1001,8 @@
     "status": "collecting_results"
   },
   "quote_dataset_sha256": "841385b310f9cc011d54012ab0f1e33467917e789bbbd7d990d9fcaae8099de3",
-  "report_sha256": "dabf30af0cffbed2cf62330af1effd4f4b60c072d241d324cff18db42fac18cc",
-  "result_source_sha256": "4c20b6f348b173d5d4fd44ba42f7a65e417cc7ee57ef045023f64e8854339d66",
+  "report_sha256": "839e00c5224eb8ff03622764ac9f3e66e5fa32d5ae5dbaa8e5f236f20869d922",
+  "result_source_sha256": "b900bb58344a6435f8b68699f11c268427a49cbdc142f8dde2cb662f16bd3b4d",
   "schema_version": 6,
   "settlement_dataset_sha256": "287dc1b08bcba9137238edcd7e62d1ed7c91d21e2190bcee1689eb88c707e937",
   "settlements_total": 125,
