@@ -126,6 +126,10 @@ class CaptureError(RuntimeError):
     """Raised when the frozen publication and fresh source cannot be joined."""
 
 
+class InsufficientCardCoverage(CaptureError):
+    """Well-formed prices, but too few matches to publish this card."""
+
+
 class CaptureSkipped(CaptureError):
     """Raised for an expected no-op after the published card has commenced."""
 
@@ -581,7 +585,7 @@ def _map_source_rows(
         1 if len(published) == 1 else max(2, math.ceil(len(published) * 0.5))
     )
     if len(matches) < minimum_identifying_rows:
-        raise CaptureError(
+        raise InsufficientCardCoverage(
             "too few uniquely matching market rows to identify the published card: "
             f"{len(matches)}/{len(published)} (required {minimum_identifying_rows})"
         )
@@ -2246,6 +2250,41 @@ def validate_generated_capture() -> dict[str, object]:
     return report
 
 
+def _archive_partial_prices(retrieved: RetrievedOdds, capture_id: str,
+                            observed_at: datetime, event_day: str) -> int:
+    """Append unlinked price states without advancing the last full capture."""
+    store = EarlyMarketObservationStore(EARLY_MARKET_CSV_PATH, EARLY_MARKET_JSONL_PATH)
+    before = store.read()
+    observations, _ = _build_early_market_observations(
+        retrieved.frame, retrieved.total_rounds_frame, _book_columns(retrieved.frame),
+        before, capture_id=capture_id, observed_at=observed_at, source=retrieved.source,
+        source_payload_sha256=retrieved.source_payload_sha256, published_event_day=event_day,
+    )
+    if not observations:
+        raise CaptureError("insufficient coverage and no valid future price pairs")
+    report = None
+    if REPORT_PATH.exists():
+        report = _json_object(_read_bytes(REPORT_PATH), REPORT_PATH)
+        if report.pop("report_sha256", None) != _canonical_hash(report):
+            raise CaptureError("capture report hash does not match its contents")
+        if (report.get("early_market_dataset_sha256") != _dataset_hash(before)
+                or report.get("early_price_states_total") != len(before)):
+            raise CaptureError("early-market ledger differs from previous report")
+    result = store.append(observations)
+    after = store.read()
+    if (len(after) != len(before) + len(result.added_ids)
+            or set(after) != set(before).union(observations)):
+        raise CaptureError("partial price archive failed round-trip verification")
+    if report is not None and result.added_ids:
+        # Only the cumulative ledger fingerprint/count change. All fields
+        # describing the last identified UFC card still refer to that capture.
+        report["early_price_states_total"] = len(after)
+        report["early_market_dataset_sha256"] = _dataset_hash(after)
+        report["report_sha256"] = _canonical_hash(report)
+        _atomic_write_report(report)
+    return len(result.added_ids)
+
+
 def capture_market_snapshot() -> dict[str, object]:
     capture_started_at = datetime.now(timezone.utc)
     capture_id = _capture_id(capture_started_at)
@@ -2298,9 +2337,15 @@ def capture_market_snapshot() -> dict[str, object]:
     ) = _published_matchups(
         vegas, card, artifact, bayesian_artifact, observed_at
     )
-    source_matches, unmatched_source_rows = _map_source_rows(
-        fresh_odds, published, event_day=event_day
-    )
+    try:
+        source_matches, unmatched_source_rows = _map_source_rows(
+            fresh_odds, published, event_day=event_day
+        )
+    except InsufficientCardCoverage as error:
+        if retrieved_odds.source != ODDS_API_SOURCE:
+            raise
+        added = _archive_partial_prices(retrieved_odds, capture_id, observed_at, event_day)
+        raise CaptureSkipped(f"{error}. Archived {added} new prices without issuing picks.") from error
     books = _book_columns(fresh_odds)
     source_payload_sha256 = retrieved_odds.source_payload_sha256
     timing_precision, event_start_utc, lead_time_seconds = _capture_timing(
@@ -2774,7 +2819,7 @@ def main() -> int:
             [
                 "## UFC market capture",
                 "",
-                f"> Expected no-op: {skipped}",
+                f"> Full capture skipped: {skipped}",
                 "",
                 f"- Betting: `{BETTING_STATUS}`",
                 "",
@@ -2794,6 +2839,9 @@ def main() -> int:
             ]
         )
         raise
+    if not args.validate_only and os.environ.get("GITHUB_OUTPUT"):
+        with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
+            output.write("full_capture=true\n")
     print(
         "Validated market capture "
         f"{report['capture_id']}: {report['quote_records_in_capture']} quotes / "

@@ -28,7 +28,9 @@ from typing import Iterable
 import numpy as np
 import pandas as pd
 
-from .point_in_time import PIT_SORT_COLUMNS, TemporalFightPredictor, _metrics
+from .point_in_time import (
+    PIT_SORT_COLUMNS, TemporalFightPredictor, _metrics, mask_profile_flags,
+)
 
 
 BAYESIAN_SCHEMA_VERSION = 1
@@ -261,10 +263,12 @@ class BayesianLogisticChallenger:
         )
         imputer, scaler, model = pipeline
         train_scaled = scaler.transform(imputer.transform(train[feature_columns]))
+        mask_profile_flags(train_scaled, feature_columns)
         covariance = laplace_covariance(
             train_scaled, np.asarray(model.coef_[0], dtype=float), c_value
         )
         test_scaled = scaler.transform(imputer.transform(test[feature_columns]))
+        mask_profile_flags(test_scaled, feature_columns)
         mean, _, lower, upper, _ = _posterior_predictions(
             test_scaled,
             np.asarray(model.coef_[0], dtype=float),
@@ -405,6 +409,7 @@ class BayesianLogisticChallenger:
             base["feature_columns"],
             np.asarray(base["scaler_scale"], dtype=float),
         )
+        mask_profile_flags(design, base["feature_columns"], base["coefficients"])
         covariance = laplace_covariance(
             design,
             np.asarray(base["coefficients"], dtype=float),
@@ -424,6 +429,7 @@ class BayesianLogisticChallenger:
 
     def prediction(self, diff_row: pd.DataFrame) -> LogitNormalPrediction:
         design = _scaled_matrix(diff_row, self.feature_columns, self.scaler_scale)
+        mask_profile_flags(design, self.feature_columns, self.coefficients)
         if len(design) != 1:
             raise ValueError("one matchup row is required for posterior prediction")
         mean, median, lower, upper, scale = _posterior_predictions(

@@ -38,6 +38,20 @@ REGULARIZATION_C_GRID = (0.001, 0.003, 0.01, 0.03, 0.1)
 ELO_K_FACTORS = (32.0, 64.0, 128.0)
 ELO_NAMES = ("elo_slow", "elo_medium", "elo_fast")
 PIT_SORT_COLUMNS = ("date", "event_id", "bout_order", "fight_id")
+PROFILE_FLAGS = ("age_known_diff", "height_known_diff", "reach_known_diff")
+
+
+def mask_profile_flags(matrix: np.ndarray, columns, coefficients=None) -> None:
+    """Retain the serialized layout without learning from profile completeness."""
+    # Preserve legacy posterior calculations when reading an older fit.
+    if coefficients is not None and any(
+        weight != 0 for name, weight in zip(columns, coefficients) if name in PROFILE_FLAGS
+    ):
+        return
+    for index, name in enumerate(columns):
+        if name in PROFILE_FLAGS:
+            matrix[:, index] = 0.0
+
 
 COUNT_STATS = (
     "knockdowns",
@@ -988,11 +1002,13 @@ class TemporalFightPredictor:
         self._loaded_artifact: dict[str, object] | None = None
 
     @staticmethod
-    def _fit_pipeline(X: pd.DataFrame, y: pd.Series, c_value: float):
+    def _fit_pipeline(X: pd.DataFrame, y: pd.Series, c_value: float, *, legacy_flags=False):
         if pd.Series(y).nunique(dropna=True) < 2:
             raise ValueError("Logistic training data must contain both W and L labels")
         imputer = SimpleImputer(strategy="constant", fill_value=0.0, keep_empty_features=True)
         imputed = imputer.fit_transform(X)
+        if not legacy_flags:
+            mask_profile_flags(imputed, X.columns)
         scaler = StandardScaler(with_mean=False)
         scaled = scaler.fit_transform(imputed)
         model = LogisticRegression(

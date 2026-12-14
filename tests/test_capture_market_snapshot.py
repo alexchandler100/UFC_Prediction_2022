@@ -1,5 +1,6 @@
 import json
 import os
+import re
 import sys
 import tempfile
 import unittest
@@ -436,6 +437,31 @@ class CaptureMarketSnapshotTests(unittest.TestCase):
                 report["opportunity_publication_sha256"],
             )
 
+            # A later response only covers a different card. Keep its new
+            # prices exactly once without advancing any full-card outputs.
+            frozen = {
+                path: path.read_bytes() for key, path in output_paths.items()
+                if path.exists() and key not in {
+                    "EARLY_MARKET_CSV_PATH", "EARLY_MARKET_JSONL_PATH", "REPORT_PATH"
+                }
+            }
+            fresh_odds.drop(index=0, inplace=True)
+            fresh_odds.loc[1, "fighter BookA"] = "-177"
+            with ExitStack() as stack:
+                for attribute, path in output_paths.items():
+                    stack.enter_context(patch.object(collector, attribute, path))
+                stack.enter_context(patch.object(collector, "datetime", _CaptureClock))
+                stack.enter_context(patch.object(collector, "_retrieve_market_odds", fake_scrape))
+                stack.enter_context(patch.dict(os.environ, {"MARKET_CAPTURE_ID": "capture-partial"}))
+                for count in (1, 0):
+                    _CaptureClock.calls = 0
+                    with self.assertRaisesRegex(collector.CaptureSkipped, f"Archived {count} new"):
+                        collector.capture_market_snapshot()
+                    updated = collector.validate_generated_capture()
+                    self.assertEqual(updated["early_price_states_total"], 10)
+                    self.assertEqual(updated["capture_id"], report["capture_id"])
+                    self.assertEqual(frozen, {p: p.read_bytes() for p in frozen})
+
     def test_unrelated_rows_are_skipped_but_half_card_coverage_is_required(self):
         published = tuple(_published_matchup(index) for index in range(5))
         source_rows = [
@@ -660,6 +686,11 @@ class CaptureMarketSnapshotTests(unittest.TestCase):
         collector_workflow = (
             REPO_ROOT / ".github" / "workflows" / "collect-market-snapshot.yml"
         ).read_text(encoding="utf-8")
+        staged, allowed = collector_workflow.split('case "$staged_path" in')
+        paths = r"src/content/data/[\w./-]+"
+        self.assertEqual(set(re.findall(paths, staged.split("git add --", 1)[1])),
+                         set(re.findall(paths, allowed)))
+        self.assertIn("if: steps.capture.outputs.full_capture == 'true'", collector_workflow)
         for filename in (
             "quote_snapshots.csv",
             "quote_snapshots.jsonl",

@@ -1020,6 +1020,9 @@ class PointInTimeFeatureTests(unittest.TestCase):
         challenger = BayesianLogisticChallenger.fit(predictor, evaluate=False)
         sample = training.loc[[3], list(builder.feature_columns)]
         prediction = challenger.prediction(sample)
+        changed = sample.assign(age_known_diff=1, reach_known_diff=-1, height_known_diff=0)
+        self.assertEqual(predictor.probability(sample), predictor.probability(changed))
+        self.assertEqual(prediction, challenger.prediction(changed))
         inverse = challenger.prediction(-sample)
         self.assertAlmostEqual(
             prediction.posterior_mean_probability

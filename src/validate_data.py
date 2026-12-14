@@ -32,6 +32,7 @@ from build_fighter_explorer import load_upcoming_fighter_inputs
 from build_fighter_explorer import validate_fighter_explorer
 
 from fight_predictor.point_in_time import (
+    mask_profile_flags,
     MODEL_VERSION,
     REGULARIZATION_C_GRID,
     PointInTimeDatasetBuilder,
@@ -1094,6 +1095,7 @@ def validate_bayesian_artifact(
                 .to_numpy(dtype=float)
                 / np.asarray(artifact["scaler_scale"], dtype=float)
             )
+            mask_profile_flags(design, features, artifact["coefficient_location"])
             expected_covariance = laplace_covariance(
                 design,
                 np.asarray(artifact["coefficient_location"], dtype=float),

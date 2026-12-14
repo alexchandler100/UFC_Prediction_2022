@@ -105,14 +105,17 @@ jobs:
           fi
 
       - name: Capture fresh MMA market data
+        id: capture
         env:
           THE_ODDS_API_KEY: ${{ secrets.THE_ODDS_API_KEY }}
         run: python src/capture_market_snapshot.py
 
       - name: Record equal-stake prospective comparison
+        if: steps.capture.outputs.full_capture == 'true'
         run: python src/update_equal_stake_experiment.py
 
       - name: Capture bounded method-of-victory prices
+        if: steps.capture.outputs.full_capture == 'true'
         id: method_capture
         # Method prices are useful enrichment, but an optional source outage
         # must not discard a healthy moneyline/totals capture. This mode also
@@ -120,42 +123,55 @@ jobs:
         run: python src/capture_method_market_snapshot.py --optional-workflow
 
       - name: Record and settle independent total-model paper recommendations
+        if: steps.capture.outputs.full_capture == 'true'
         run: python src/update_total_model_paper.py
 
       - name: Record and settle method paper recommendations
+        if: steps.capture.outputs.full_capture == 'true'
         run: python src/update_method_paper.py
 
       - name: Settle completed paper decisions and refresh metrics
+        if: steps.capture.outputs.full_capture == 'true'
         run: python src/update_market_performance.py
 
       - name: Record conditional simulation evidence
+        if: steps.capture.outputs.full_capture == 'true'
         run: python src/update_simulation_conditions.py
 
       - name: Validate conditional simulation evidence
+        if: steps.capture.outputs.full_capture == 'true'
         run: python src/update_simulation_conditions.py --validate-only
 
       - name: Publish bankroll history
+        if: steps.capture.outputs.full_capture == 'true'
         run: python src/update_bet_performance.py
 
       - name: Update frozen market-first prospective paper test
+        if: steps.capture.outputs.full_capture == 'true'
         run: python src/update_market_first_paper.py
 
       - name: Refresh official UFC card start times
+        if: steps.capture.outputs.full_capture == 'true'
         run: python src/update_event_start_times.py
 
       - name: Publish compact current-card odds history
+        if: steps.capture.outputs.full_capture == 'true'
         run: python src/update_odds_history.py
 
       - name: Publish candidate explanations
+        if: steps.capture.outputs.full_capture == 'true'
         run: python src/update_candidate_report.py
 
       - name: Publish research monitoring and selection histories
+        if: steps.capture.outputs.full_capture == 'true'
         run: python src/update_research_monitor.py
 
       - name: Validate research monitoring
+        if: steps.capture.outputs.full_capture == 'true'
         run: python src/update_research_monitor.py --validate-only
 
       - name: Revalidate market ledgers and reports
+        if: steps.capture.outputs.full_capture == 'true'
         run: |
           python src/capture_market_snapshot.py --validate-only
           python src/update_odds_history.py --validate-only
@@ -255,6 +271,7 @@ jobs:
 
           while IFS= read -r staged_path; do
             case "$staged_path" in
+              src/content/data/external/event_start_times.json|\
               src/content/data/market/quote_snapshots.csv|\
               src/content/data/market/quote_snapshots.jsonl|\
               src/content/data/market/forecast_captures.csv|\
