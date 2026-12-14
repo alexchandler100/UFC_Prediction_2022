@@ -10,6 +10,7 @@ from pathlib import Path
 from market_tracker._storage import atomic_write_text
 from market_capture_windows import price_window_report
 from market_tracker.edge_audit import build_edge_audit, normalize_picks
+from market_tracker.margin_tracking import track
 
 ROOT = Path(__file__).resolve().parent / 'content/data/market'
 QUOTES = {'moneyline': 'quote_snapshots.jsonl', 'total_rounds': 'total_round_quote_snapshots.jsonl',
@@ -82,7 +83,7 @@ def experiment(name, decisions, settlements, now, key='decision_id'):
         'profit_units': sum(row.get('profit_units', row.get('hypothetical_profit_units', 0)) for row in settlements)}
 
 
-def build(root, now):
+def build(root, now, previous_margin=None):
     quote_sets = {market: read(root, filename, []) for market, filename in QUOTES.items()}
     feeds = []
     for market, rows in quote_sets.items():
@@ -106,6 +107,9 @@ def build(root, now):
             'generated_at_utc':history_coverage.get('generated_at_utc'),
             'approved_ufcstats_identity_links':history_coverage.get('approved_ufcstats_identity_links',0),
             'production_enabled':False}, 'feeds': feeds, 'experiments': experiments,
+        'margin_tracking': track(read(root, 'paper_decisions.jsonl', []),
+            read(root, 'paper_settlements.jsonl', []), quote_sets['moneyline'],
+            read(root, 'quote_source_metadata.jsonl', []), now, previous_margin),
         'edge_audit': build_edge_audit(normalize_picks(lambda name, default: read(root, name, default), quote_sets),
             quote_sets, read(root, 'quote_source_metadata.jsonl', []), now),
         'equal_stake': {'recorded': equal.get('frozen_fights', 0), 'settled': equal.get('settled_fights', 0),
@@ -131,7 +135,7 @@ def update(root=ROOT, validate_only=False):
     if validate_only and saved is None:
         raise ValueError('research monitor missing')
     now = utc(saved['generated_at_utc']) if validate_only else datetime.now(timezone.utc)
-    report, history = build(root, now)
+    report, history = build(root, now, (saved or {}).get('margin_tracking'))
     for filename, value in [('research_monitor.json', report), ('bet_odds_history.json', history)]:
         if validate_only:
             if read(root, filename) != value:

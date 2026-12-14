@@ -52,3 +52,36 @@ These retrospective checks reuse the fights that revealed the problem.
 
 Run `python src/evaluate_profile_and_margin.py` from a full checkout with
 the project dependencies. The replay pins Git snapshot `f1f4e0ab`.
+
+## Prospective comparison
+
+Beginning December 15, 2026 at 00:00 UTC, the regular collector and data
+refresh write `margin_tracking` in `src/content/data/market/research_monitor.json`.
+This is an offline paper experiment. It changes no website picks or stakes.
+Use `python src/update_research_monitor.py --validate-only` to verify the report.
+
+* Each locked moneyline decision, including a pass, supplies one sportsbook
+  offer about 24 hours before the card. All three calculations share the
+  original offer and the same group of at least three other books. An offer
+  chosen by the original rule can favor that rule. This comparison isolates
+  the margin calculation at that price. It does not search for another book.
+* The first pre-card recording fixes the entry. Decisions first encountered
+  after the start are listed separately in `missed_before_start`.
+* `original_picks` tests each estimate on the same original selections.
+  `method_picks` lets each method independently select a side or pass at
+  the 5% threshold. Profit uses one unit per settled pick, excluding voids.
+  All-fight probability error includes scored passes.
+* A better price means the original payout exceeded the last observed payout
+  at that book 15–90 minutes before the recorded card start. This is a
+  substitute for the exact closing line of each fight. The comparison also
+  counts cards where average movement in break-even probability was positive.
+  Missing quotes remain separate from unchanged prices. A final estimate of
+  fair return requires three simultaneous other books, with all final quotes
+  updated in the previous 30 minutes. It uses the **original** payout.
+
+An offline rehearsal on the 125 prior decisions reproduced 123 scored fights
+and 15 picks. Of the eight picks with a comparable price across six cards,
+seven beat the late price and one tied. Seven picks had no comparison.
+Using those eight late markets, estimated returns at entry averaged +5.44%
+under proportional, −5.91% under additive and −13.25% under power. These
+historical observations are excluded from the prospective totals.
