@@ -1321,6 +1321,13 @@ def _event_has_pending_downloads(
     )
 
 
+def in_date_range(day: date, args: argparse.Namespace) -> bool:
+    return (args.from_year <= day.year <= args.to_year
+            and (not args.since or day >= args.since)
+            and (not args.through or day <= args.through)
+            and day <= date.today())
+
+
 def run_backfill(args: argparse.Namespace) -> tuple[str, dict[str, Any]]:
     repository_root = Path(__file__).resolve().parents[1]
     database_path = validate_external_database_path(args.database, repository_root)
@@ -1338,6 +1345,8 @@ def run_backfill(args: argparse.Namespace) -> tuple[str, dict[str, Any]]:
     config = {
         "from_year": args.from_year,
         "to_year": args.to_year,
+        "since": args.since.isoformat() if args.since else None,
+        "through": args.through.isoformat() if args.through else None,
         "mode": args.mode,
         "max_events": args.max_events,
         "max_requests": args.max_requests,
@@ -1378,8 +1387,7 @@ def run_backfill(args: argparse.Namespace) -> tuple[str, dict[str, Any]]:
         selected = [
             item
             for item in parse_bestfightodds_sitemap(sitemap_response.text)
-            if args.from_year <= item.event_date.year <= args.to_year
-            and item.event_date <= date.today()
+            if in_date_range(item.event_date, args)
         ]
         selected.sort(
             key=lambda item: (item.event_date, item.url),
@@ -1524,6 +1532,8 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--raw-fights", type=Path, default=DEFAULT_RAW_FIGHTS)
     parser.add_argument("--from-year", type=int, default=DEFAULT_FROM_YEAR)
     parser.add_argument("--to-year", type=int, default=DEFAULT_TO_YEAR)
+    parser.add_argument("--since", type=date.fromisoformat, help="inclusive source date within year range")
+    parser.add_argument("--through", type=date.fromisoformat, help="inclusive source date within year range")
     parser.add_argument("--mode", choices=("mean", "books", "both"), default=DEFAULT_MODE)
     parser.add_argument("--order", choices=("oldest", "newest"), default="oldest")
     parser.add_argument("--max-events", type=int, default=0)
@@ -1560,6 +1570,8 @@ def build_parser() -> argparse.ArgumentParser:
 
 
 def _validate_args(args: argparse.Namespace) -> None:
+    if args.since and args.through and args.since > args.through:
+        raise BackfillError("start date cannot be later than end date")
     if args.from_year < 2007 or args.to_year < args.from_year:
         raise BackfillError("year range must be valid and start in 2007 or later")
     if args.max_events < 0:

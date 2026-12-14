@@ -1,0 +1,4252 @@
+{
+  "inputs": {
+    "data/processed/ufc_fights_point_in_time.csv": "e280189f3139131a3d5709637a6553deab9f65f04d5790ca1edc60c4ea62a77a",
+    "bestfightodds/exports/horizon_quotes.csv": "41fad9172b014ff73dc3b07cd6718b0f74421eab907722e5c1eb6509456aa1dc",
+    "margin-extension/exports/horizon_quotes.csv": "cb16e8bfd0b84791d980da0934f72f1f10f2cf96a92d7a8e94e48295877ecf78",
+    "artifacts/free_data_audit/odds_refresh_dec14.zip": "49400422bdd63509d3f868202131b992e3e7bb0a2a693584e9598c80bda32f08",
+    "data/market/paper_decisions.jsonl": "7399eacc2672e7351720f005e879f5690567c5fe676df51af4f5b21efc69fb92",
+    "data/market/paper_settlements.jsonl": "dd48b50add77ce195fe7461b411d42b7380c4d3df6cf562d2355196312cb4a2b",
+    "data/market/quote_snapshots.jsonl": "92a19b122c2cd18c4725b5a003f1929411b84403a596870939dac81c93a2fc06",
+    "data/market/quote_source_metadata.jsonl": "39631cd21474ebd95574ce666761cf85e95d3c8664a5c5db413472bf5b7a1f7f"
+  },
+  "hours_24": {
+    "fights": 1324,
+    "offers": 13092,
+    "fits": {
+      "2025": {
+        "training_fights": 761,
+        "through": "2024-12-14",
+        "slope": 1.1087643670100131,
+        "dog_adjustments": [
+          -0.0068811721868577425,
+          -0.023192547836812773,
+          -0.005178630131029774,
+          -0.014038301373742396
+        ]
+      },
+      "2026": {
+        "training_fights": 1002,
+        "through": "2025-12-13",
+        "slope": 1.1488132835240412,
+        "dog_adjustments": [
+          -0.01843159501304865,
+          -0.040740616079465886,
+          -0.006855907450615756,
+          -0.01014783394132067
+        ]
+      }
+    },
+    "all_dates": {
+      "all": {
+        "favorite": {
+          "bets": 1323,
+          "cards": 222,
+          "wins": 885,
+          "expected_wins": 867.5577676075965,
+          "profit": -19.01891,
+          "roi": -0.014375593348450493,
+          "interval": [
+            -0.055247,
+            0.023945
+          ],
+          "roi_without_best_card": -0.01798709284627093
+        },
+        "favorite_median": {
+          "bets": 1323,
+          "cards": 222,
+          "wins": 885,
+          "expected_wins": 867.5577676075965,
+          "profit": -39.272025000000006,
+          "roi": -0.029684070294784586,
+          "interval": [
+            -0.069709,
+            0.007881
+          ],
+          "roi_without_best_card": -0.033258291476407915
+        },
+        "underdog": {
+          "bets": 1323,
+          "cards": 222,
+          "wins": 438,
+          "expected_wins": 455.4422323924035,
+          "profit": -91.36046999999999,
+          "roi": -0.06905553287981858,
+          "interval": [
+            -0.145514,
+            0.012124
+          ],
+          "roi_without_best_card": -0.07874273628048781
+        },
+        "by_year": {
+          "2021": {
+            "bets": 111,
+            "cards": 22,
+            "wins": 77,
+            "expected_wins": 70.07617544531034,
+            "profit": 6.9938,
+            "roi": 0.0630072072072072,
+            "interval": [
+              -0.068733,
+              0.197578
+            ],
+            "roi_without_best_card": 0.038264299065420566
+          },
+          "2022": {
+            "bets": 184,
+            "cards": 42,
+            "wins": 113,
+            "expected_wins": 118.33709059484963,
+            "profit": -16.92056,
+            "roi": -0.09195956521739129,
+            "interval": [
+              -0.196441,
+              0.011127
+            ],
+            "roi_without_best_card": -0.11520158192090393
+          },
+          "2023": {
+            "bets": 191,
+            "cards": 41,
+            "wins": 126,
+            "expected_wins": 123.66710613364903,
+            "profit": -2.429529999999996,
+            "roi": -0.012720052356020922,
+            "interval": [
+              -0.128921,
+              0.096503
+            ],
+            "roi_without_best_card": -0.035612065217391284
+          },
+          "2024": {
+            "bets": 274,
+            "cards": 42,
+            "wins": 187,
+            "expected_wins": 179.15676640106736,
+            "profit": 2.835749999999999,
+            "roi": 0.010349452554744521,
+            "interval": [
+              -0.088748,
+              0.112265
+            ],
+            "roi_without_best_card": -0.0067184150943396265
+          },
+          "2025": {
+            "bets": 241,
+            "cards": 38,
+            "wins": 166,
+            "expected_wins": 160.06695058670536,
+            "profit": -1.1437700000000017,
+            "roi": -0.004745933609958513,
+            "interval": [
+              -0.088304,
+              0.083663
+            ],
+            "roi_without_best_card": -0.022381739130434793
+          },
+          "2026": {
+            "bets": 322,
+            "cards": 37,
+            "wins": 216,
+            "expected_wins": 216.25367844601473,
+            "profit": -8.354599999999994,
+            "roi": -0.025945962732919235,
+            "interval": [
+              -0.102941,
+              0.044488
+            ],
+            "roi_without_best_card": -0.03707935483870966
+          }
+        }
+      },
+      "up_to_25": {
+        "favorite": {
+          "bets": 253,
+          "cards": 143,
+          "wins": 217,
+          "expected_wins": 203.88473498669185,
+          "profit": 7.220319999999999,
+          "roi": 0.028538814229249008,
+          "interval": [
+            -0.024131,
+            0.076904
+          ],
+          "roi_without_best_card": 0.02514184738955823
+        },
+        "favorite_median": {
+          "bets": 253,
+          "cards": 143,
+          "wins": 217,
+          "expected_wins": 203.88473498669185,
+          "profit": 4.506210000000001,
+          "roi": 0.017811106719367593,
+          "interval": [
+            -0.034616,
+            0.065732
+          ],
+          "roi_without_best_card": 0.014516733870967746
+        },
+        "underdog": {
+          "bets": 253,
+          "cards": 143,
+          "wins": 36,
+          "expected_wins": 49.115265013308154,
+          "profit": -60.35,
+          "roi": -0.23853754940711464,
+          "interval": [
+            -0.467923,
+            0.01198
+          ],
+          "roi_without_best_card": -0.289
+        },
+        "by_year": {
+          "2021": {
+            "bets": 13,
+            "cards": 10,
+            "wins": 11,
+            "expected_wins": 10.257551240198204,
+            "profit": 0.5064299999999997,
+            "roi": 0.03895615384615382,
+            "interval": [
+              -0.26317,
+              0.241392
+            ],
+            "roi_without_best_card": -0.005187272727272737
+          },
+          "2022": {
+            "bets": 32,
+            "cards": 23,
+            "wins": 27,
+            "expected_wins": 25.5839892537265,
+            "profit": 0.3457200000000007,
+            "roi": 0.010803750000000022,
+            "interval": [
+              -0.141736,
+              0.147205
+            ],
+            "roi_without_best_card": -0.01045172413793101
+          },
+          "2023": {
+            "bets": 29,
+            "cards": 22,
+            "wins": 23,
+            "expected_wins": 23.292879693619845,
+            "profit": -1.3079699999999992,
+            "roi": -0.04510241379310342,
+            "interval": [
+              -0.245875,
+              0.120509
+            ],
+            "roi_without_best_card": -0.06828444444444441
+          },
+          "2024": {
+            "bets": 53,
+            "cards": 30,
+            "wins": 45,
+            "expected_wins": 42.61217674379616,
+            "profit": 1.0240699999999998,
+            "roi": 0.01932207547169811,
+            "interval": [
+              -0.115816,
+              0.120426
+            ],
+            "roi_without_best_card": 0.0013672916666666636
+          },
+          "2025": {
+            "bets": 55,
+            "cards": 29,
+            "wins": 50,
+            "expected_wins": 44.3038717878327,
+            "profit": 4.814970000000001,
+            "roi": 0.0875449090909091,
+            "interval": [
+              0.000224,
+              0.169411
+            ],
+            "roi_without_best_card": 0.07746235294117648
+          },
+          "2026": {
+            "bets": 71,
+            "cards": 29,
+            "wins": 61,
+            "expected_wins": 57.834266267518444,
+            "profit": 1.8370999999999986,
+            "roi": 0.025874647887323923,
+            "interval": [
+              -0.076966,
+              0.113305
+            ],
+            "roi_without_best_card": 0.013091044776119384
+          }
+        }
+      },
+      "15_to_25": {
+        "favorite": {
+          "bets": 219,
+          "cards": 129,
+          "wins": 187,
+          "expected_wins": 173.9575101930177,
+          "profit": 8.251539999999999,
+          "roi": 0.03767826484018264,
+          "interval": [
+            -0.022495,
+            0.090852
+          ],
+          "roi_without_best_card": 0.03391413953488372
+        },
+        "favorite_median": {
+          "bets": 219,
+          "cards": 129,
+          "wins": 187,
+          "expected_wins": 173.9575101930177,
+          "profit": 5.887784999999999,
+          "roi": 0.026884863013698627,
+          "interval": [
+            -0.032401,
+            0.07953
+          ],
+          "roi_without_best_card": 0.023222255813953485
+        },
+        "underdog": {
+          "bets": 219,
+          "cards": 129,
+          "wins": 32,
+          "expected_wins": 45.04248980698232,
+          "profit": -63.85,
+          "roi": -0.29155251141552513,
+          "interval": [
+            -0.507645,
+            -0.043499
+          ],
+          "roi_without_best_card": -0.314908256880734
+        },
+        "by_year": {
+          "2021": {
+            "bets": 13,
+            "cards": 10,
+            "wins": 11,
+            "expected_wins": 10.257551240198204,
+            "profit": 0.5064299999999997,
+            "roi": 0.03895615384615382,
+            "interval": [
+              -0.26317,
+              0.241392
+            ],
+            "roi_without_best_card": -0.005187272727272737
+          },
+          "2022": {
+            "bets": 31,
+            "cards": 22,
+            "wins": 26,
+            "expected_wins": 24.694543311504294,
+            "profit": 0.2657200000000006,
+            "roi": 0.008571612903225827,
+            "interval": [
+              -0.142674,
+              0.153779
+            ],
+            "roi_without_best_card": -0.013682142857142834
+          },
+          "2023": {
+            "bets": 26,
+            "cards": 19,
+            "wins": 20,
+            "expected_wins": 20.66847280030469,
+            "profit": -1.6229799999999992,
+            "roi": -0.06242230769230766,
+            "interval": [
+              -0.279873,
+              0.124336
+            ],
+            "roi_without_best_card": -0.08994541666666662
+          },
+          "2024": {
+            "bets": 45,
+            "cards": 28,
+            "wins": 38,
+            "expected_wins": 35.55266225491871,
+            "profit": 1.3604299999999998,
+            "roi": 0.030231777777777774,
+            "interval": [
+              -0.112419,
+              0.145219
+            ],
+            "roi_without_best_card": 0.014910238095238091
+          },
+          "2025": {
+            "bets": 48,
+            "cards": 24,
+            "wins": 43,
+            "expected_wins": 38.14901916814788,
+            "profit": 4.12317,
+            "roi": 0.085899375,
+            "interval": [
+              -0.02422,
+              0.176059
+            ],
+            "roi_without_best_card": 0.07406318181818182
+          },
+          "2026": {
+            "bets": 56,
+            "cards": 26,
+            "wins": 49,
+            "expected_wins": 44.63526141794392,
+            "profit": 3.6187699999999987,
+            "roi": 0.06462089285714283,
+            "interval": [
+              -0.046658,
+              0.158044
+            ],
+            "roi_without_best_card": 0.051130192307692286
+          }
+        }
+      },
+      "up_to_15": {
+        "favorite": {
+          "bets": 34,
+          "cards": 31,
+          "wins": 30,
+          "expected_wins": 29.927224793674164,
+          "profit": -1.0312199999999991,
+          "roi": -0.030329999999999975,
+          "interval": [
+            -0.159059,
+            0.070927
+          ],
+          "roi_without_best_card": -0.03923312499999997
+        },
+        "favorite_median": {
+          "bets": 34,
+          "cards": 31,
+          "wins": 30,
+          "expected_wins": 29.927224793674164,
+          "profit": -1.381574999999998,
+          "roi": -0.04063455882352935,
+          "interval": [
+            -0.166804,
+            0.059504
+          ],
+          "roi_without_best_card": -0.04956078124999994
+        },
+        "underdog": {
+          "bets": 34,
+          "cards": 31,
+          "wins": 4,
+          "expected_wins": 4.072775206325839,
+          "profit": 3.5,
+          "roi": 0.10294117647058823,
+          "interval": [
+            -0.794118,
+            1.285768
+          ],
+          "roi_without_best_card": -0.25757575757575757
+        },
+        "by_year": {
+          "2022": {
+            "bets": 1,
+            "cards": 1,
+            "wins": 1,
+            "expected_wins": 0.8894459422222101,
+            "profit": 0.08000000000000007,
+            "roi": 0.08000000000000007,
+            "interval": null,
+            "roi_without_best_card": null
+          },
+          "2023": {
+            "bets": 3,
+            "cards": 3,
+            "wins": 3,
+            "expected_wins": 2.6244068933151508,
+            "profit": 0.31501,
+            "roi": 0.10500333333333334,
+            "interval": [
+              0.10256,
+              0.10989
+            ],
+            "roi_without_best_card": 0.10255999999999998
+          },
+          "2024": {
+            "bets": 8,
+            "cards": 6,
+            "wins": 7,
+            "expected_wins": 7.0595144888774595,
+            "profit": -0.33635999999999977,
+            "roi": -0.04204499999999997,
+            "interval": [
+              -0.266438,
+              0.106594
+            ],
+            "roi_without_best_card": -0.0934333333333333
+          },
+          "2025": {
+            "bets": 7,
+            "cards": 7,
+            "wins": 7,
+            "expected_wins": 6.1548526196848234,
+            "profit": 0.6918000000000004,
+            "roi": 0.09882857142857149,
+            "interval": [
+              0.087127,
+              0.11033
+            ],
+            "roi_without_best_card": 0.09569166666666673
+          },
+          "2026": {
+            "bets": 15,
+            "cards": 14,
+            "wins": 12,
+            "expected_wins": 13.199004849574516,
+            "profit": -1.7816699999999999,
+            "roi": -0.118778,
+            "interval": [
+              -0.366548,
+              0.097559
+            ],
+            "roi_without_best_card": -0.14935923076923077
+          }
+        }
+      }
+    },
+    "later": {
+      "all": {
+        "favorite": {
+          "bets": 563,
+          "cards": 75,
+          "wins": 382,
+          "expected_wins": 376.3206290327201,
+          "profit": -9.498370000000001,
+          "roi": -0.0168709946714032,
+          "interval": [
+            -0.073336,
+            0.038676
+          ],
+          "roi_without_best_card": -0.024460869565217393
+        },
+        "favorite_median": {
+          "bets": 563,
+          "cards": 75,
+          "wins": 382,
+          "expected_wins": 376.3206290327201,
+          "profit": -18.237019999999994,
+          "roi": -0.03239257548845469,
+          "interval": [
+            -0.087625,
+            0.021818
+          ],
+          "roi_without_best_card": -0.039914692028985496
+        },
+        "underdog": {
+          "bets": 563,
+          "cards": 75,
+          "wins": 181,
+          "expected_wins": 186.6793709672799,
+          "profit": -27.102250000000005,
+          "roi": -0.04813898756660747,
+          "interval": [
+            -0.176229,
+            0.071459
+          ],
+          "roi_without_best_card": -0.07074682971014493
+        },
+        "by_year": {
+          "2025": {
+            "bets": 241,
+            "cards": 38,
+            "wins": 166,
+            "expected_wins": 160.06695058670536,
+            "profit": -1.1437700000000017,
+            "roi": -0.004745933609958513,
+            "interval": [
+              -0.088304,
+              0.083663
+            ],
+            "roi_without_best_card": -0.022381739130434793
+          },
+          "2026": {
+            "bets": 322,
+            "cards": 37,
+            "wins": 216,
+            "expected_wins": 216.25367844601473,
+            "profit": -8.354599999999994,
+            "roi": -0.025945962732919235,
+            "interval": [
+              -0.102941,
+              0.044488
+            ],
+            "roi_without_best_card": -0.03707935483870966
+          }
+        }
+      },
+      "up_to_25": {
+        "favorite": {
+          "bets": 126,
+          "cards": 58,
+          "wins": 111,
+          "expected_wins": 102.13813805535113,
+          "profit": 6.65207,
+          "roi": 0.05279420634920635,
+          "interval": [
+            -0.012657,
+            0.116061
+          ],
+          "roi_without_best_card": 0.046656311475409835
+        },
+        "favorite_median": {
+          "bets": 126,
+          "cards": 58,
+          "wins": 111,
+          "expected_wins": 102.13813805535113,
+          "profit": 5.292834999999998,
+          "roi": 0.04200662698412697,
+          "interval": [
+            -0.023248,
+            0.104902
+          ],
+          "roi_without_best_card": 0.03604782786885245
+        },
+        "underdog": {
+          "bets": 126,
+          "cards": 58,
+          "wins": 15,
+          "expected_wins": 23.86186194464886,
+          "profit": -33.35,
+          "roi": -0.2646825396825397,
+          "interval": [
+            -0.605194,
+            0.112238
+          ],
+          "roi_without_best_card": -0.3678861788617886
+        },
+        "by_year": {
+          "2025": {
+            "bets": 55,
+            "cards": 29,
+            "wins": 50,
+            "expected_wins": 44.3038717878327,
+            "profit": 4.814970000000001,
+            "roi": 0.0875449090909091,
+            "interval": [
+              0.000224,
+              0.169411
+            ],
+            "roi_without_best_card": 0.07746235294117648
+          },
+          "2026": {
+            "bets": 71,
+            "cards": 29,
+            "wins": 61,
+            "expected_wins": 57.834266267518444,
+            "profit": 1.8370999999999986,
+            "roi": 0.025874647887323923,
+            "interval": [
+              -0.076966,
+              0.113305
+            ],
+            "roi_without_best_card": 0.013091044776119384
+          }
+        }
+      },
+      "15_to_25": {
+        "favorite": {
+          "bets": 104,
+          "cards": 50,
+          "wins": 92,
+          "expected_wins": 82.7842805860918,
+          "profit": 7.741939999999998,
+          "roi": 0.07444173076923075,
+          "interval": [
+            -0.002219,
+            0.13979
+          ],
+          "roi_without_best_card": 0.06781939999999997
+        },
+        "favorite_median": {
+          "bets": 104,
+          "cards": 50,
+          "wins": 92,
+          "expected_wins": 82.7842805860918,
+          "profit": 6.614904999999998,
+          "roi": 0.06360485576923075,
+          "interval": [
+            -0.013014,
+            0.128667
+          ],
+          "roi_without_best_card": 0.05719904999999998
+        },
+        "underdog": {
+          "bets": 104,
+          "cards": 50,
+          "wins": 12,
+          "expected_wins": 21.215719413908204,
+          "profit": -41.85,
+          "roi": -0.40240384615384617,
+          "interval": [
+            -0.678705,
+            -0.075
+          ],
+          "roi_without_best_card": -0.4509708737864078
+        },
+        "by_year": {
+          "2025": {
+            "bets": 48,
+            "cards": 24,
+            "wins": 43,
+            "expected_wins": 38.14901916814788,
+            "profit": 4.12317,
+            "roi": 0.085899375,
+            "interval": [
+              -0.02422,
+              0.176059
+            ],
+            "roi_without_best_card": 0.07406318181818182
+          },
+          "2026": {
+            "bets": 56,
+            "cards": 26,
+            "wins": 49,
+            "expected_wins": 44.63526141794392,
+            "profit": 3.6187699999999987,
+            "roi": 0.06462089285714283,
+            "interval": [
+              -0.046658,
+              0.158044
+            ],
+            "roi_without_best_card": 0.051130192307692286
+          }
+        }
+      },
+      "up_to_15": {
+        "favorite": {
+          "bets": 22,
+          "cards": 21,
+          "wins": 19,
+          "expected_wins": 19.35385746925934,
+          "profit": -1.0898699999999995,
+          "roi": -0.049539545454545426,
+          "interval": [
+            -0.219476,
+            0.099655
+          ],
+          "roi_without_best_card": -0.06249349999999998
+        },
+        "favorite_median": {
+          "bets": 22,
+          "cards": 21,
+          "wins": 19,
+          "expected_wins": 19.35385746925934,
+          "profit": -1.3220699999999987,
+          "roi": -0.060094090909090854,
+          "interval": [
+            -0.228956,
+            0.086894
+          ],
+          "roi_without_best_card": -0.07260349999999995
+        },
+        "underdog": {
+          "bets": 22,
+          "cards": 21,
+          "wins": 3,
+          "expected_wins": 2.6461425307406587,
+          "profit": 8.5,
+          "roi": 0.38636363636363635,
+          "interval": [
+            -1.0,
+            2.119048
+          ],
+          "roi_without_best_card": -0.16666666666666666
+        },
+        "by_year": {
+          "2025": {
+            "bets": 7,
+            "cards": 7,
+            "wins": 7,
+            "expected_wins": 6.1548526196848234,
+            "profit": 0.6918000000000004,
+            "roi": 0.09882857142857149,
+            "interval": [
+              0.087127,
+              0.11033
+            ],
+            "roi_without_best_card": 0.09569166666666673
+          },
+          "2026": {
+            "bets": 15,
+            "cards": 14,
+            "wins": 12,
+            "expected_wins": 13.199004849574516,
+            "profit": -1.7816699999999999,
+            "roi": -0.118778,
+            "interval": [
+              -0.366548,
+              0.097559
+            ],
+            "roi_without_best_card": -0.14935923076923077
+          }
+        }
+      }
+    },
+    "methods": {
+      "proportional": {
+        "both": {
+          "bets": 30,
+          "cards": 26,
+          "wins": 5,
+          "expected_wins": 4.93825741344698,
+          "profit": 12.35,
+          "roi": 0.4116666666666667,
+          "interval": [
+            -0.640909,
+            1.667241
+          ],
+          "roi_without_best_card": 0.012068965517241367
+        },
+        "favorite_only": {
+          "bets": 0
+        },
+        "underdog_only": {
+          "bets": 30,
+          "cards": 26,
+          "wins": 5,
+          "expected_wins": 4.93825741344698,
+          "profit": 12.35,
+          "roi": 0.4116666666666667,
+          "interval": [
+            -0.640909,
+            1.667241
+          ],
+          "roi_without_best_card": 0.012068965517241367
+        },
+        "favorite_against_longshot": {
+          "bets": 0
+        }
+      },
+      "additive": {
+        "both": {
+          "bets": 4,
+          "cards": 4,
+          "wins": 0,
+          "expected_wins": 0.6364523128518054,
+          "profit": -4.0,
+          "roi": -1.0,
+          "interval": null,
+          "roi_without_best_card": -1.0
+        },
+        "favorite_only": {
+          "bets": 0
+        },
+        "underdog_only": {
+          "bets": 4,
+          "cards": 4,
+          "wins": 0,
+          "expected_wins": 0.6364523128518054,
+          "profit": -4.0,
+          "roi": -1.0,
+          "interval": null,
+          "roi_without_best_card": -1.0
+        },
+        "favorite_against_longshot": {
+          "bets": 0
+        }
+      },
+      "power": {
+        "both": {
+          "bets": 2,
+          "cards": 2,
+          "wins": 0,
+          "expected_wins": 0.32970834047962344,
+          "profit": -2.0,
+          "roi": -1.0,
+          "interval": null,
+          "roi_without_best_card": -1.0
+        },
+        "favorite_only": {
+          "bets": 0
+        },
+        "underdog_only": {
+          "bets": 2,
+          "cards": 2,
+          "wins": 0,
+          "expected_wins": 0.32970834047962344,
+          "profit": -2.0,
+          "roi": -1.0,
+          "interval": null,
+          "roi_without_best_card": -1.0
+        },
+        "favorite_against_longshot": {
+          "bets": 0
+        }
+      },
+      "slope": {
+        "both": {
+          "bets": 3,
+          "cards": 3,
+          "wins": 1,
+          "expected_wins": 1.0028682110291463,
+          "profit": -1.5,
+          "roi": -0.5,
+          "interval": [
+            -1.0,
+            0.5
+          ],
+          "roi_without_best_card": -1.0
+        },
+        "favorite_only": {
+          "bets": 1,
+          "cards": 1,
+          "wins": 1,
+          "expected_wins": 0.6731598705495228,
+          "profit": 0.5,
+          "roi": 0.5,
+          "interval": null,
+          "roi_without_best_card": null
+        },
+        "underdog_only": {
+          "bets": 2,
+          "cards": 2,
+          "wins": 0,
+          "expected_wins": 0.32970834047962344,
+          "profit": -2.0,
+          "roi": -1.0,
+          "interval": null,
+          "roi_without_best_card": -1.0
+        },
+        "favorite_against_longshot": {
+          "bets": 0
+        }
+      },
+      "band": {
+        "both": {
+          "bets": 5,
+          "cards": 5,
+          "wins": 1,
+          "expected_wins": 1.1154583326612104,
+          "profit": -3.04762,
+          "roi": -0.6095240000000001,
+          "interval": [
+            -1.0,
+            0.171428
+          ],
+          "roi_without_best_card": -1.0
+        },
+        "favorite_only": {
+          "bets": 1,
+          "cards": 1,
+          "wins": 1,
+          "expected_wins": 0.5200865044926891,
+          "profit": 0.95238,
+          "roi": 0.95238,
+          "interval": null,
+          "roi_without_best_card": null
+        },
+        "underdog_only": {
+          "bets": 4,
+          "cards": 4,
+          "wins": 0,
+          "expected_wins": 0.5953718281685213,
+          "profit": -4.0,
+          "roi": -1.0,
+          "interval": null,
+          "roi_without_best_card": -1.0
+        },
+        "favorite_against_longshot": {
+          "bets": 0
+        }
+      }
+    },
+    "break_even": {
+      "proportional": {
+        "both": {
+          "bets": 185,
+          "cards": 68,
+          "wins": 52,
+          "expected_wins": 51.88213471324096,
+          "profit": 2.125700000000001,
+          "roi": 0.011490270270270275,
+          "interval": [
+            -0.253204,
+            0.300253
+          ],
+          "roi_without_best_card": -0.055659116022099435
+        },
+        "favorite_only": {
+          "bets": 11,
+          "cards": 10,
+          "wins": 8,
+          "expected_wins": 6.535302720398594,
+          "profit": 2.795699999999999,
+          "roi": 0.25415454545454536,
+          "interval": [
+            -0.319091,
+            0.67767
+          ],
+          "roi_without_best_card": 0.11592444444444434
+        },
+        "underdog_only": {
+          "bets": 178,
+          "cards": 67,
+          "wins": 46,
+          "expected_wins": 47.01064888092929,
+          "profit": -0.7200000000000033,
+          "roi": -0.004044943820224738,
+          "interval": [
+            -0.293714,
+            0.303535
+          ],
+          "roi_without_best_card": -0.0742528735632184
+        },
+        "favorite_against_longshot": {
+          "bets": 0
+        }
+      },
+      "additive": {
+        "both": {
+          "bets": 64,
+          "cards": 42,
+          "wins": 28,
+          "expected_wins": 32.12575103296723,
+          "profit": -15.654230000000002,
+          "roi": -0.24459734375000003,
+          "interval": [
+            -0.460494,
+            -0.030268
+          ],
+          "roi_without_best_card": -0.2750682258064516
+        },
+        "favorite_only": {
+          "bets": 38,
+          "cards": 29,
+          "wins": 26,
+          "expected_wins": 24.368649831838933,
+          "profit": 2.11651,
+          "roi": 0.05569763157894737,
+          "interval": [
+            -0.195835,
+            0.295469
+          ],
+          "roi_without_best_card": 0.010114722222222218
+        },
+        "underdog_only": {
+          "bets": 32,
+          "cards": 25,
+          "wins": 6,
+          "expected_wins": 11.015280129280553,
+          "profit": -17.060000000000002,
+          "roi": -0.5331250000000001,
+          "interval": [
+            -0.845162,
+            -0.151655
+          ],
+          "roi_without_best_card": -0.6051612903225807
+        },
+        "favorite_against_longshot": {
+          "bets": 4,
+          "cards": 4,
+          "wins": 4,
+          "expected_wins": 3.3315660654646084,
+          "profit": 0.72,
+          "roi": 0.18,
+          "interval": [
+            0.11,
+            0.2525
+          ],
+          "roi_without_best_card": 0.1433333333333333
+        }
+      },
+      "power": {
+        "both": {
+          "bets": 97,
+          "cards": 50,
+          "wins": 66,
+          "expected_wins": 62.86546700076343,
+          "profit": -1.4892199999999993,
+          "roi": -0.015352783505154632,
+          "interval": [
+            -0.151626,
+            0.112006
+          ],
+          "roi_without_best_card": -0.04119586956521738
+        },
+        "favorite_only": {
+          "bets": 89,
+          "cards": 49,
+          "wins": 69,
+          "expected_wins": 61.859228116086584,
+          "profit": 8.670649999999998,
+          "roi": 0.09742303370786515,
+          "interval": [
+            -0.054659,
+            0.232579
+          ],
+          "roi_without_best_card": 0.06816035294117645
+        },
+        "underdog_only": {
+          "bets": 17,
+          "cards": 17,
+          "wins": 3,
+          "expected_wins": 6.436995481167753,
+          "profit": -9.95,
+          "roi": -0.5852941176470587,
+          "interval": [
+            -1.0,
+            -0.135294
+          ],
+          "roi_without_best_card": -0.7281249999999999
+        },
+        "favorite_against_longshot": {
+          "bets": 29,
+          "cards": 27,
+          "wins": 28,
+          "expected_wins": 23.830626066629186,
+          "profit": 4.2912,
+          "roi": 0.14797241379310344,
+          "interval": [
+            0.04878,
+            0.204791
+          ],
+          "roi_without_best_card": 0.14161740740740741
+        }
+      },
+      "slope": {
+        "both": {
+          "bets": 240,
+          "cards": 66,
+          "wins": 163,
+          "expected_wins": 162.05099472568816,
+          "profit": -9.412350000000004,
+          "roi": -0.03921812500000001,
+          "interval": [
+            -0.128598,
+            0.045772
+          ],
+          "roi_without_best_card": -0.05607077922077923
+        },
+        "favorite_only": {
+          "bets": 232,
+          "cards": 64,
+          "wins": 165,
+          "expected_wins": 160.26666228497308,
+          "profit": 0.5533900000000012,
+          "roi": 0.002385301724137936,
+          "interval": [
+            -0.085959,
+            0.089507
+          ],
+          "roi_without_best_card": -0.013392869955156943
+        },
+        "underdog_only": {
+          "bets": 12,
+          "cards": 12,
+          "wins": 2,
+          "expected_wins": 4.472208141276453,
+          "profit": -7.65,
+          "roi": -0.6375000000000001,
+          "interval": [
+            -1.0,
+            -0.1
+          ],
+          "roi_without_best_card": -0.8090909090909091
+        },
+        "favorite_against_longshot": {
+          "bets": 54,
+          "cards": 37,
+          "wins": 51,
+          "expected_wins": 43.19969474021285,
+          "profit": 7.9250799999999995,
+          "roi": 0.14676074074074072,
+          "interval": [
+            0.059426,
+            0.218704
+          ],
+          "roi_without_best_card": 0.1393016
+        }
+      },
+      "band": {
+        "both": {
+          "bets": 186,
+          "cards": 67,
+          "wins": 121,
+          "expected_wins": 114.69230838533983,
+          "profit": -1.4908400000000017,
+          "roi": -0.00801526881720431,
+          "interval": [
+            -0.131206,
+            0.113284
+          ],
+          "roi_without_best_card": -0.03168049723756908
+        },
+        "favorite_only": {
+          "bets": 167,
+          "cards": 63,
+          "wins": 121,
+          "expected_wins": 111.51546454783542,
+          "profit": 9.013639999999999,
+          "roi": 0.05397389221556886,
+          "interval": [
+            -0.054222,
+            0.163938
+          ],
+          "roi_without_best_card": 0.03689349693251533
+        },
+        "underdog_only": {
+          "bets": 28,
+          "cards": 25,
+          "wins": 5,
+          "expected_wins": 8.367916841007565,
+          "profit": -12.24762,
+          "roi": -0.437415,
+          "interval": [
+            -0.855379,
+            0.057534
+          ],
+          "roi_without_best_card": -0.5647266666666666
+        },
+        "favorite_against_longshot": {
+          "bets": 67,
+          "cards": 36,
+          "wins": 60,
+          "expected_wins": 53.46586205418605,
+          "profit": 5.981049999999998,
+          "roi": 0.0892694029850746,
+          "interval": [
+            0.003392,
+            0.167371
+          ],
+          "roi_without_best_card": 0.07969920634920631
+        }
+      }
+    },
+    "supplemental": 5,
+    "without_live_overlap": {
+      "all": {
+        "favorite": {
+          "bets": 490,
+          "cards": 68,
+          "wins": 337,
+          "expected_wins": 326.7726522466761,
+          "profit": -1.5298000000000025,
+          "roi": -0.003122040816326536,
+          "interval": [
+            -0.064266,
+            0.053155
+          ],
+          "roi_without_best_card": -0.011552881002087689
+        },
+        "favorite_median": {
+          "bets": 490,
+          "cards": 68,
+          "wins": 337,
+          "expected_wins": 326.7726522466761,
+          "profit": -9.216214999999998,
+          "roi": -0.018808602040816323,
+          "interval": [
+            -0.079105,
+            0.036788
+          ],
+          "roi_without_best_card": -0.027165146137787054
+        },
+        "underdog": {
+          "bets": 490,
+          "cards": 68,
+          "wins": 153,
+          "expected_wins": 163.2273477533239,
+          "profit": -51.962250000000004,
+          "roi": -0.10604540816326531,
+          "interval": [
+            -0.224868,
+            0.014928
+          ],
+          "roi_without_best_card": -0.133428496868476
+        },
+        "by_year": {
+          "2025": {
+            "bets": 241,
+            "cards": 38,
+            "wins": 166,
+            "expected_wins": 160.06695058670536,
+            "profit": -1.1437700000000017,
+            "roi": -0.004745933609958513,
+            "interval": [
+              -0.088304,
+              0.083663
+            ],
+            "roi_without_best_card": -0.022381739130434793
+          },
+          "2026": {
+            "bets": 249,
+            "cards": 30,
+            "wins": 171,
+            "expected_wins": 166.7057016599707,
+            "profit": -0.3860299999999999,
+            "roi": -0.0015503212851405617,
+            "interval": [
+              -0.086165,
+              0.073327
+            ],
+            "roi_without_best_card": -0.012797394957983196
+          }
+        }
+      },
+      "up_to_25": {
+        "favorite": {
+          "bets": 111,
+          "cards": 51,
+          "wins": 98,
+          "expected_wins": 89.8903882202187,
+          "profit": 6.07207,
+          "roi": 0.05470333333333333,
+          "interval": [
+            -0.019625,
+            0.122355
+          ],
+          "roi_without_best_card": 0.04777635514018692
+        },
+        "favorite_median": {
+          "bets": 111,
+          "cards": 51,
+          "wins": 98,
+          "expected_wins": 89.8903882202187,
+          "profit": 4.8492,
+          "roi": 0.04368648648648649,
+          "interval": [
+            -0.030018,
+            0.110885
+          ],
+          "roi_without_best_card": 0.03695514018691589
+        },
+        "underdog": {
+          "bets": 111,
+          "cards": 51,
+          "wins": 13,
+          "expected_wins": 21.109611779781304,
+          "profit": -39.85,
+          "roi": -0.359009009009009,
+          "interval": [
+            -0.67223,
+            0.005046
+          ],
+          "roi_without_best_card": -0.4791666666666667
+        },
+        "by_year": {
+          "2025": {
+            "bets": 55,
+            "cards": 29,
+            "wins": 50,
+            "expected_wins": 44.3038717878327,
+            "profit": 4.814970000000001,
+            "roi": 0.0875449090909091,
+            "interval": [
+              0.000224,
+              0.169411
+            ],
+            "roi_without_best_card": 0.07746235294117648
+          },
+          "2026": {
+            "bets": 56,
+            "cards": 22,
+            "wins": 48,
+            "expected_wins": 45.58651643238599,
+            "profit": 1.2570999999999992,
+            "roi": 0.022448214285714273,
+            "interval": [
+              -0.099334,
+              0.127162
+            ],
+            "roi_without_best_card": 0.005713461538461524
+          }
+        }
+      },
+      "15_to_25": {
+        "favorite": {
+          "bets": 92,
+          "cards": 43,
+          "wins": 80,
+          "expected_wins": 73.19831110200307,
+          "profit": 5.271939999999999,
+          "roi": 0.0573036956521739,
+          "interval": [
+            -0.025658,
+            0.13123
+          ],
+          "roi_without_best_card": 0.04899931818181817
+        },
+        "favorite_median": {
+          "bets": 92,
+          "cards": 43,
+          "wins": 80,
+          "expected_wins": 73.19831110200307,
+          "profit": 4.271269999999999,
+          "roi": 0.04642684782608694,
+          "interval": [
+            -0.036231,
+            0.119613
+          ],
+          "roi_without_best_card": 0.03836670454545454
+        },
+        "underdog": {
+          "bets": 92,
+          "cards": 43,
+          "wins": 12,
+          "expected_wins": 18.80168889799693,
+          "profit": -29.85,
+          "roi": -0.3244565217391305,
+          "interval": [
+            -0.641227,
+            0.038839
+          ],
+          "roi_without_best_card": -0.3785714285714286
+        },
+        "by_year": {
+          "2025": {
+            "bets": 48,
+            "cards": 24,
+            "wins": 43,
+            "expected_wins": 38.14901916814788,
+            "profit": 4.12317,
+            "roi": 0.085899375,
+            "interval": [
+              -0.02422,
+              0.176059
+            ],
+            "roi_without_best_card": 0.07406318181818182
+          },
+          "2026": {
+            "bets": 44,
+            "cards": 19,
+            "wins": 37,
+            "expected_wins": 35.049291933855194,
+            "profit": 1.148769999999999,
+            "roi": 0.026108409090909068,
+            "interval": [
+              -0.109908,
+              0.138386
+            ],
+            "roi_without_best_card": 0.004719249999999975
+          }
+        }
+      },
+      "up_to_15": {
+        "favorite": {
+          "bets": 19,
+          "cards": 18,
+          "wins": 18,
+          "expected_wins": 16.69207711821562,
+          "profit": 0.8001300000000005,
+          "roi": 0.042112105263157916,
+          "interval": [
+            -0.082535,
+            0.108961
+          ],
+          "roi_without_best_card": 0.03765470588235296
+        },
+        "favorite_median": {
+          "bets": 19,
+          "cards": 18,
+          "wins": 18,
+          "expected_wins": 16.69207711821562,
+          "profit": 0.5779300000000012,
+          "roi": 0.030417368421052693,
+          "interval": [
+            -0.092652,
+            0.097148
+          ],
+          "roi_without_best_card": 0.026348823529411827
+        },
+        "underdog": {
+          "bets": 19,
+          "cards": 18,
+          "wins": 1,
+          "expected_wins": 2.3079228817843793,
+          "profit": -10.0,
+          "roi": -0.5263157894736842,
+          "interval": [
+            -1.0,
+            0.5
+          ],
+          "roi_without_best_card": -1.0
+        },
+        "by_year": {
+          "2025": {
+            "bets": 7,
+            "cards": 7,
+            "wins": 7,
+            "expected_wins": 6.1548526196848234,
+            "profit": 0.6918000000000004,
+            "roi": 0.09882857142857149,
+            "interval": [
+              0.087127,
+              0.11033
+            ],
+            "roi_without_best_card": 0.09569166666666673
+          },
+          "2026": {
+            "bets": 12,
+            "cards": 11,
+            "wins": 11,
+            "expected_wins": 10.537224498530797,
+            "profit": 0.10833000000000004,
+            "roi": 0.009027500000000003,
+            "interval": [
+              -0.195455,
+              0.114093
+            ],
+            "roi_without_best_card": -0.00516700000000001
+          }
+        }
+      }
+    },
+    "per_book": {
+      "BetAnySports": {
+        "bets": 3,
+        "cards": 2,
+        "wins": 3,
+        "expected_wins": 2.445253596840965,
+        "profit": 0.5099999999999998,
+        "roi": 0.16999999999999993,
+        "interval": [
+          0.13,
+          0.19
+        ],
+        "roi_without_best_card": 0.1299999999999999
+      },
+      "BetMGM": {
+        "bets": 76,
+        "cards": 34,
+        "wins": 66,
+        "expected_wins": 61.61343125334424,
+        "profit": 1.8207899999999997,
+        "roi": 0.023957763157894732,
+        "interval": [
+          -0.059818,
+          0.104306
+        ],
+        "roi_without_best_card": 0.013205416666666664
+      },
+      "BetOnline.ag": {
+        "bets": 62,
+        "cards": 28,
+        "wins": 53,
+        "expected_wins": 50.532539256587526,
+        "profit": 0.669999999999999,
+        "roi": 0.01080645161290321,
+        "interval": [
+          -0.096986,
+          0.098836
+        ],
+        "roi_without_best_card": -0.0041379310344827735
+      },
+      "BetRivers": {
+        "bets": 115,
+        "cards": 55,
+        "wins": 101,
+        "expected_wins": 93.2297630227373,
+        "profit": 4.379119999999998,
+        "roi": 0.03807930434782607,
+        "interval": [
+          -0.032549,
+          0.104499
+        ],
+        "roi_without_best_card": 0.03152360360360358
+      },
+      "BetUS": {
+        "bets": 39,
+        "cards": 18,
+        "wins": 35,
+        "expected_wins": 31.44672404479816,
+        "profit": 2.7699999999999996,
+        "roi": 0.07102564102564102,
+        "interval": [
+          -0.058235,
+          0.174694
+        ],
+        "roi_without_best_card": 0.05314285714285713
+      },
+      "BetWay": {
+        "bets": 39,
+        "cards": 30,
+        "wins": 35,
+        "expected_wins": 31.691356399787022,
+        "profit": 2.19451,
+        "roi": 0.05626948717948718,
+        "interval": [
+          -0.051669,
+          0.155553
+        ],
+        "roi_without_best_card": 0.04666621621621622
+      },
+      "Caesars": {
+        "bets": 50,
+        "cards": 36,
+        "wins": 45,
+        "expected_wins": 40.352935026641575,
+        "profit": 3.316130000000001,
+        "roi": 0.06632260000000002,
+        "interval": [
+          -0.030473,
+          0.154798
+        ],
+        "roi_without_best_card": 0.05914291666666669
+      },
+      "DraftKings": {
+        "bets": 90,
+        "cards": 44,
+        "wins": 79,
+        "expected_wins": 73.25789125998881,
+        "profit": 3.34,
+        "roi": 0.03711111111111111,
+        "interval": [
+          -0.045047,
+          0.109652
+        ],
+        "roi_without_best_card": 0.02825581395348837
+      },
+      "FanDuel": {
+        "bets": 123,
+        "cards": 56,
+        "wins": 108,
+        "expected_wins": 99.58673831179854,
+        "profit": 4.56292,
+        "roi": 0.03709691056910569,
+        "interval": [
+          -0.032213,
+          0.099185
+        ],
+        "roi_without_best_card": 0.031201008403361343
+      },
+      "Unibet": {
+        "bets": 30,
+        "cards": 20,
+        "wins": 26,
+        "expected_wins": 24.07612761716636,
+        "profit": 1.0134699999999996,
+        "roi": 0.033782333333333324,
+        "interval": [
+          -0.090734,
+          0.15332
+        ],
+        "roi_without_best_card": 0.021204642857142846
+      }
+    }
+  },
+  "live": {
+    "fights": 123,
+    "offers": 2520,
+    "overlap": 73,
+    "fixed": {
+      "all": {
+        "favorite": {
+          "bets": 123,
+          "cards": 11,
+          "wins": 84,
+          "expected_wins": 83.34442285220598,
+          "profit": -0.24861567318163758,
+          "roi": -0.0020212656356230698,
+          "interval": [
+            -0.116962,
+            0.124901
+          ],
+          "roi_without_best_card": -0.04565193809903491
+        },
+        "favorite_median": {
+          "bets": 123,
+          "cards": 11,
+          "wins": 84,
+          "expected_wins": 83.34442285220598,
+          "profit": -2.421860703011413,
+          "roi": -0.019689924414726938,
+          "interval": [
+            -0.131406,
+            0.102553
+          ],
+          "roi_without_best_card": -0.06183310115328829
+        },
+        "underdog": {
+          "bets": 123,
+          "cards": 11,
+          "wins": 39,
+          "expected_wins": 39.65557714779402,
+          "profit": 13.090099009901285,
+          "roi": 0.10642356918618931,
+          "interval": [
+            -0.187179,
+            0.408911
+          ],
+          "roi_without_best_card": 0.012322312588403248
+        },
+        "by_year": {
+          "2026": {
+            "bets": 123,
+            "cards": 11,
+            "wins": 84,
+            "expected_wins": 83.34442285220598,
+            "profit": -0.24861567318163758,
+            "roi": -0.0020212656356230698,
+            "interval": [
+              -0.116962,
+              0.124901
+            ],
+            "roi_without_best_card": -0.04565193809903491
+          }
+        }
+      },
+      "up_to_25": {
+        "favorite": {
+          "bets": 33,
+          "cards": 11,
+          "wins": 26,
+          "expected_wins": 26.677418723877263,
+          "profit": -2.049026314815775,
+          "roi": -0.06209170650956893,
+          "interval": [
+            -0.246068,
+            0.084034
+          ],
+          "roi_without_best_card": -0.10284306510810233
+        },
+        "favorite_median": {
+          "bets": 33,
+          "cards": 11,
+          "wins": 26,
+          "expected_wins": 26.677418723877263,
+          "profit": -2.3942268847922756,
+          "roi": -0.07255232984219018,
+          "interval": [
+            -0.254374,
+            0.071593
+          ],
+          "roi_without_best_card": -0.11340675716918582
+        },
+        "underdog": {
+          "bets": 33,
+          "cards": 11,
+          "wins": 7,
+          "expected_wins": 6.322581276122737,
+          "profit": 11.13000000000019,
+          "roi": 0.33727272727273305,
+          "interval": [
+            -0.505216,
+            1.297892
+          ],
+          "roi_without_best_card": 0.05689655172414082
+        },
+        "by_year": {
+          "2026": {
+            "bets": 33,
+            "cards": 11,
+            "wins": 26,
+            "expected_wins": 26.677418723877263,
+            "profit": -2.049026314815775,
+            "roi": -0.06209170650956893,
+            "interval": [
+              -0.246068,
+              0.084034
+            ],
+            "roi_without_best_card": -0.10284306510810233
+          }
+        }
+      },
+      "15_to_25": {
+        "favorite": {
+          "bets": 26,
+          "cards": 11,
+          "wins": 21,
+          "expected_wins": 20.5790454539032,
+          "profit": -0.6320672504882914,
+          "roi": -0.024310278864934285,
+          "interval": [
+            -0.277705,
+            0.161477
+          ],
+          "roi_without_best_card": -0.06169925458202927
+        },
+        "favorite_median": {
+          "bets": 26,
+          "cards": 11,
+          "wins": 21,
+          "expected_wins": 20.5790454539032,
+          "profit": -0.9150103346681764,
+          "roi": -0.035192705179545244,
+          "interval": [
+            -0.285434,
+            0.148462
+          ],
+          "roi_without_best_card": -0.06941692530593904
+        },
+        "underdog": {
+          "bets": 26,
+          "cards": 11,
+          "wins": 5,
+          "expected_wins": 5.420954546096801,
+          "profit": -3.4499999999999673,
+          "roi": -0.13269230769230644,
+          "interval": [
+            -0.823781,
+            0.806331
+          ],
+          "roi_without_best_card": -0.40624999999999883
+        },
+        "by_year": {
+          "2026": {
+            "bets": 26,
+            "cards": 11,
+            "wins": 21,
+            "expected_wins": 20.5790454539032,
+            "profit": -0.6320672504882914,
+            "roi": -0.024310278864934285,
+            "interval": [
+              -0.277705,
+              0.161477
+            ],
+            "roi_without_best_card": -0.06169925458202927
+          }
+        }
+      },
+      "up_to_15": {
+        "favorite": {
+          "bets": 7,
+          "cards": 5,
+          "wins": 5,
+          "expected_wins": 6.098373269974063,
+          "profit": -1.4169590643274832,
+          "roi": -0.20242272347535475,
+          "interval": [
+            -0.778947,
+            0.117869
+          ],
+          "roi_without_best_card": -0.4459064327485378
+        },
+        "favorite_median": {
+          "bets": 7,
+          "cards": 5,
+          "wins": 5,
+          "expected_wins": 6.098373269974063,
+          "profit": -1.479216550124099,
+          "roi": -0.21131665001772842,
+          "interval": [
+            -0.78,
+            0.104619
+          ],
+          "roi_without_best_card": -0.4486842105263156
+        },
+        "underdog": {
+          "bets": 7,
+          "cards": 5,
+          "wins": 2,
+          "expected_wins": 0.9016267300259366,
+          "profit": 14.580000000000158,
+          "roi": 2.0828571428571654,
+          "interval": [
+            -1.0,
+            8.708
+          ],
+          "roi_without_best_card": 0.3500000000000085
+        },
+        "by_year": {
+          "2026": {
+            "bets": 7,
+            "cards": 5,
+            "wins": 5,
+            "expected_wins": 6.098373269974063,
+            "profit": -1.4169590643274832,
+            "roi": -0.20242272347535475,
+            "interval": [
+              -0.778947,
+              0.117869
+            ],
+            "roi_without_best_card": -0.4459064327485378
+          }
+        }
+      }
+    },
+    "methods": {
+      "proportional": {
+        "both": {
+          "bets": 15,
+          "cards": 9,
+          "wins": 4,
+          "expected_wins": 2.7999459518004093,
+          "profit": 16.630000000000184,
+          "roi": 1.108666666666679,
+          "interval": [
+            -0.523691,
+            3.446
+          ],
+          "roi_without_best_card": 0.2964285714285769
+        },
+        "favorite_only": {
+          "bets": 0
+        },
+        "underdog_only": {
+          "bets": 15,
+          "cards": 9,
+          "wins": 4,
+          "expected_wins": 2.7999459518004093,
+          "profit": 16.630000000000184,
+          "roi": 1.108666666666679,
+          "interval": [
+            -0.523691,
+            3.446
+          ],
+          "roi_without_best_card": 0.2964285714285769
+        },
+        "favorite_against_longshot": {
+          "bets": 0
+        }
+      },
+      "additive": {
+        "both": {
+          "bets": 0
+        },
+        "favorite_only": {
+          "bets": 0
+        },
+        "underdog_only": {
+          "bets": 0
+        },
+        "favorite_against_longshot": {
+          "bets": 0
+        }
+      },
+      "power": {
+        "both": {
+          "bets": 0
+        },
+        "favorite_only": {
+          "bets": 0
+        },
+        "underdog_only": {
+          "bets": 0
+        },
+        "favorite_against_longshot": {
+          "bets": 0
+        }
+      },
+      "slope": {
+        "both": {
+          "bets": 0
+        },
+        "favorite_only": {
+          "bets": 0
+        },
+        "underdog_only": {
+          "bets": 0
+        },
+        "favorite_against_longshot": {
+          "bets": 0
+        }
+      },
+      "band": {
+        "both": {
+          "bets": 0
+        },
+        "favorite_only": {
+          "bets": 0
+        },
+        "underdog_only": {
+          "bets": 0
+        },
+        "favorite_against_longshot": {
+          "bets": 0
+        }
+      }
+    },
+    "break_even": {
+      "proportional": {
+        "both": {
+          "bets": 55,
+          "cards": 11,
+          "wins": 18,
+          "expected_wins": 14.651965160662053,
+          "profit": 22.932962962963195,
+          "roi": 0.4169629629629672,
+          "interval": [
+            -0.045137,
+            1.068004
+          ],
+          "roi_without_best_card": 0.22605925925926165
+        },
+        "favorite_only": {
+          "bets": 2,
+          "cards": 2,
+          "wins": 2,
+          "expected_wins": 1.1900432088244197,
+          "profit": 1.4729629629629644,
+          "roi": 0.7364814814814822,
+          "interval": [
+            0.462963,
+            1.01
+          ],
+          "roi_without_best_card": 0.4629629629629637
+        },
+        "underdog_only": {
+          "bets": 54,
+          "cards": 11,
+          "wins": 16,
+          "expected_wins": 13.774072004578912,
+          "profit": 20.46000000000023,
+          "roi": 0.3788888888888931,
+          "interval": [
+            -0.115382,
+            1.060926
+          ],
+          "roi_without_best_card": 0.18020408163265542
+        },
+        "favorite_against_longshot": {
+          "bets": 0
+        }
+      },
+      "additive": {
+        "both": {
+          "bets": 12,
+          "cards": 8,
+          "wins": 6,
+          "expected_wins": 5.429782076078759,
+          "profit": 1.7037267536277616,
+          "roi": 0.14197722946898014,
+          "interval": [
+            -0.593352,
+            0.966229
+          ],
+          "roi_without_best_card": -0.13875211330656836
+        },
+        "favorite_only": {
+          "bets": 5,
+          "cards": 4,
+          "wins": 4,
+          "expected_wins": 3.297597788860225,
+          "profit": 1.2537267536277472,
+          "roi": 0.25074535072554943,
+          "interval": [
+            -0.15027,
+            0.828929
+          ],
+          "roi_without_best_card": 0.060931688406936635
+        },
+        "underdog_only": {
+          "bets": 8,
+          "cards": 6,
+          "wins": 2,
+          "expected_wins": 2.367477125828457,
+          "profit": -0.5499999999999856,
+          "roi": -0.0687499999999982,
+          "interval": [
+            -1.0,
+            1.125556
+          ],
+          "roi_without_best_card": -0.5399999999999999
+        },
+        "favorite_against_longshot": {
+          "bets": 1,
+          "cards": 1,
+          "wins": 1,
+          "expected_wins": 0.7647071613900767,
+          "profit": 0.2857142857142869,
+          "roi": 0.2857142857142869,
+          "interval": null,
+          "roi_without_best_card": null
+        }
+      },
+      "power": {
+        "both": {
+          "bets": 14,
+          "cards": 9,
+          "wins": 11,
+          "expected_wins": 8.967393384018981,
+          "profit": 3.2673091936133085,
+          "roi": 0.23337922811523631,
+          "interval": [
+            -0.243254,
+            0.671197
+          ],
+          "roi_without_best_card": 0.010839086507325084
+        },
+        "favorite_only": {
+          "bets": 11,
+          "cards": 7,
+          "wins": 10,
+          "expected_wins": 7.85561704826204,
+          "profit": 3.047309193613308,
+          "roi": 0.27702810851030074,
+          "interval": [
+            0.059951,
+            0.57605
+          ],
+          "roi_without_best_card": 0.20373091936133073
+        },
+        "underdog_only": {
+          "bets": 3,
+          "cards": 3,
+          "wins": 1,
+          "expected_wins": 1.1117763357569408,
+          "profit": 0.22000000000000064,
+          "roi": 0.07333333333333354,
+          "interval": [
+            -1.0,
+            2.22
+          ],
+          "roi_without_best_card": -1.0
+        },
+        "favorite_against_longshot": {
+          "bets": 4,
+          "cards": 3,
+          "wins": 4,
+          "expected_wins": 3.2716359205979164,
+          "profit": 0.7728937728937759,
+          "roi": 0.19322344322344398,
+          "interval": [
+            0.133333,
+            0.21978
+          ],
+          "roi_without_best_card": 0.16666666666666718
+        }
+      },
+      "slope": {
+        "both": {
+          "bets": 54,
+          "cards": 11,
+          "wins": 40,
+          "expected_wins": 37.8877045916284,
+          "profit": 2.818113886346942,
+          "roi": 0.052187294191610036,
+          "interval": [
+            -0.073324,
+            0.166621
+          ],
+          "roi_without_best_card": 0.02518677209346428
+        },
+        "favorite_only": {
+          "bets": 54,
+          "cards": 11,
+          "wins": 40,
+          "expected_wins": 37.8877045916284,
+          "profit": 2.818113886346942,
+          "roi": 0.052187294191610036,
+          "interval": [
+            -0.073324,
+            0.166621
+          ],
+          "roi_without_best_card": 0.02518677209346428
+        },
+        "underdog_only": {
+          "bets": 0
+        },
+        "favorite_against_longshot": {
+          "bets": 13,
+          "cards": 7,
+          "wins": 10,
+          "expected_wins": 10.27797791511228,
+          "profit": -0.8861721611721538,
+          "roi": -0.0681670893209349,
+          "interval": [
+            -0.392972,
+            0.133987
+          ],
+          "roi_without_best_card": -0.12205294705294652
+        }
+      },
+      "band": {
+        "both": {
+          "bets": 45,
+          "cards": 11,
+          "wins": 33,
+          "expected_wins": 29.777874641048975,
+          "profit": 5.032317937346104,
+          "roi": 0.11182928749658008,
+          "interval": [
+            -0.212557,
+            0.362499
+          ],
+          "roi_without_best_card": 0.023244681140159124
+        },
+        "favorite_only": {
+          "bets": 38,
+          "cards": 11,
+          "wins": 31,
+          "expected_wins": 27.526247377429055,
+          "profit": 4.812317937346103,
+          "roi": 0.1266399457196343,
+          "interval": [
+            -0.157888,
+            0.338405
+          ],
+          "roi_without_best_card": 0.04531579172292177
+        },
+        "underdog_only": {
+          "bets": 8,
+          "cards": 6,
+          "wins": 2,
+          "expected_wins": 2.501697891586513,
+          "profit": -0.7799999999999994,
+          "roi": -0.09749999999999992,
+          "interval": [
+            -1.0,
+            0.7075
+          ],
+          "roi_without_best_card": -0.42857142857142855
+        },
+        "favorite_against_longshot": {
+          "bets": 26,
+          "cards": 11,
+          "wins": 21,
+          "expected_wins": 20.5790454539032,
+          "profit": -0.6352037153195231,
+          "roi": -0.024430912127673968,
+          "interval": [
+            -0.277895,
+            0.16128
+          ],
+          "roi_without_best_card": -0.06184182116526707
+        }
+      }
+    },
+    "opposite": {
+      "original": {
+        "bets": 15,
+        "cards": 9,
+        "wins": 4,
+        "expected_wins": 2.799945951800409,
+        "profit": 16.630000000000187,
+        "roi": 1.1086666666666791,
+        "interval": [
+          -0.523691,
+          3.446
+        ],
+        "roi_without_best_card": 0.29642857142857715
+      },
+      "reverse_same_book": {
+        "bets": 15,
+        "cards": 9,
+        "wins": 11,
+        "expected_wins": 12.200054048199592,
+        "profit": -2.0716257443966377,
+        "roi": -0.13810838295977584,
+        "interval": [
+          -0.41,
+          0.071232
+        ],
+        "roi_without_best_card": -0.21021717804612505
+      },
+      "reverse_best_book": {
+        "bets": 15,
+        "cards": 9,
+        "wins": 11,
+        "expected_wins": 12.20005404819959,
+        "profit": -1.7394332762753768,
+        "roi": -0.11596221841835845,
+        "interval": [
+          -0.393458,
+          0.093574
+        ],
+        "roi_without_best_card": -0.18803469110486626
+      }
+    }
+  },
+  "hours_72": {
+    "fights": 1256,
+    "offers": 12372,
+    "fits": {
+      "2024": {
+        "training_fights": 501,
+        "through": "2023-12-09",
+        "slope": 1.1329252645264845,
+        "dog_adjustments": [
+          -0.001805619769078306,
+          -0.028026563754449677,
+          -0.028763985977884335,
+          -0.021630354788587103
+        ]
+      },
+      "2025": {
+        "training_fights": 736,
+        "through": "2024-12-14",
+        "slope": 1.1633165221978456,
+        "dog_adjustments": [
+          -0.011738330604085532,
+          -0.042536800039587916,
+          -0.023273124411778992,
+          -0.017036655419495533
+        ]
+      },
+      "2026": {
+        "training_fights": 942,
+        "through": "2025-12-13",
+        "slope": 1.1681410529298395,
+        "dog_adjustments": [
+          -0.013325065211404205,
+          -0.05110186767451851,
+          -0.031940430578688596,
+          0.0006903653963618035
+        ]
+      }
+    },
+    "all_dates": {
+      "all": {
+        "favorite": {
+          "bets": 1253,
+          "cards": 217,
+          "wins": 825,
+          "expected_wins": 813.5083968169272,
+          "profit": -29.65515999999999,
+          "roi": -0.023667326416600153,
+          "interval": [
+            -0.064826,
+            0.01756
+          ],
+          "roi_without_best_card": -0.027354197431781694
+        },
+        "favorite_median": {
+          "bets": 1253,
+          "cards": 217,
+          "wins": 825,
+          "expected_wins": 813.5083968169272,
+          "profit": -47.996494999999996,
+          "roi": -0.038305263367916995,
+          "interval": [
+            -0.07874,
+            0.002335
+          ],
+          "roi_without_best_card": -0.04194029695024077
+        },
+        "underdog": {
+          "bets": 1253,
+          "cards": 217,
+          "wins": 428,
+          "expected_wins": 439.4916031830728,
+          "profit": -79.132,
+          "roi": -0.06315403032721469,
+          "interval": [
+            -0.140922,
+            0.015699
+          ],
+          "roi_without_best_card": -0.07418372280419018
+        },
+        "by_year": {
+          "2021": {
+            "bets": 95,
+            "cards": 21,
+            "wins": 61,
+            "expected_wins": 59.17336435557723,
+            "profit": 0.005689999999999973,
+            "roi": 5.989473684210498e-05,
+            "interval": [
+              -0.176094,
+              0.191234
+            ],
+            "roi_without_best_card": -0.05025545454545455
+          },
+          "2022": {
+            "bets": 199,
+            "cards": 40,
+            "wins": 135,
+            "expected_wins": 125.74084113813916,
+            "profit": 7.74106,
+            "roi": 0.03889979899497487,
+            "interval": [
+              -0.045539,
+              0.123729
+            ],
+            "roi_without_best_card": 0.02457641025641026
+          },
+          "2023": {
+            "bets": 206,
+            "cards": 42,
+            "wins": 138,
+            "expected_wins": 133.65339913919487,
+            "profit": -2.0756,
+            "roi": -0.010075728155339806,
+            "interval": [
+              -0.106334,
+              0.082869
+            ],
+            "roi_without_best_card": -0.022077079207920788
+          },
+          "2024": {
+            "bets": 233,
+            "cards": 42,
+            "wins": 156,
+            "expected_wins": 151.23235146439512,
+            "profit": -2.2923699999999987,
+            "roi": -0.009838497854077248,
+            "interval": [
+              -0.109134,
+              0.085629
+            ],
+            "roi_without_best_card": -0.024822972972972965
+          },
+          "2025": {
+            "bets": 206,
+            "cards": 36,
+            "wins": 133,
+            "expected_wins": 134.5287738400645,
+            "profit": -11.78185,
+            "roi": -0.05719344660194175,
+            "interval": [
+              -0.161266,
+              0.041833
+            ],
+            "roi_without_best_card": -0.07627723618090451
+          },
+          "2026": {
+            "bets": 314,
+            "cards": 36,
+            "wins": 202,
+            "expected_wins": 209.17966687955627,
+            "profit": -21.25209,
+            "roi": -0.0676818152866242,
+            "interval": [
+              -0.14763,
+              0.010203
+            ],
+            "roi_without_best_card": -0.07724697068403909
+          }
+        }
+      },
+      "up_to_25": {
+        "favorite": {
+          "bets": 198,
+          "cards": 117,
+          "wins": 170,
+          "expected_wins": 159.43739917661506,
+          "profit": 5.777879999999999,
+          "roi": 0.029181212121212115,
+          "interval": [
+            -0.029275,
+            0.084125
+          ],
+          "roi_without_best_card": 0.025211036269430047
+        },
+        "favorite_median": {
+          "bets": 198,
+          "cards": 117,
+          "wins": 170,
+          "expected_wins": 159.43739917661506,
+          "profit": 3.8636649999999992,
+          "roi": 0.01951345959595959,
+          "interval": [
+            -0.038322,
+            0.074552
+          ],
+          "roi_without_best_card": 0.01556567357512953
+        },
+        "underdog": {
+          "bets": 198,
+          "cards": 117,
+          "wins": 28,
+          "expected_wins": 38.56260082338494,
+          "profit": -43.97999999999999,
+          "roi": -0.22212121212121208,
+          "interval": [
+            -0.483927,
+            0.050328
+          ],
+          "roi_without_best_card": -0.2781538461538461
+        },
+        "by_year": {
+          "2021": {
+            "bets": 10,
+            "cards": 9,
+            "wins": 8,
+            "expected_wins": 8.051117131178898,
+            "profit": -0.33979000000000004,
+            "roi": -0.033979,
+            "interval": [
+              -0.309093,
+              0.218883
+            ],
+            "roi_without_best_card": -0.06661444444444446
+          },
+          "2022": {
+            "bets": 22,
+            "cards": 15,
+            "wins": 19,
+            "expected_wins": 17.5572179091339,
+            "profit": 0.88643,
+            "roi": 0.04029227272727273,
+            "interval": [
+              -0.167386,
+              0.209797
+            ],
+            "roi_without_best_card": 0.007959473684210525
+          },
+          "2023": {
+            "bets": 35,
+            "cards": 23,
+            "wins": 30,
+            "expected_wins": 28.25826450783102,
+            "profit": 0.6564500000000004,
+            "roi": 0.0187557142857143,
+            "interval": [
+              -0.135925,
+              0.145849
+            ],
+            "roi_without_best_card": -0.0061038709677419265
+          },
+          "2024": {
+            "bets": 39,
+            "cards": 21,
+            "wins": 35,
+            "expected_wins": 31.341921687573233,
+            "profit": 2.9981399999999994,
+            "roi": 0.0768753846153846,
+            "interval": [
+              -0.041476,
+              0.176496
+            ],
+            "roi_without_best_card": 0.06149885714285713
+          },
+          "2025": {
+            "bets": 34,
+            "cards": 24,
+            "wins": 30,
+            "expected_wins": 26.98252268250095,
+            "profit": 2.51504,
+            "roi": 0.07397176470588235,
+            "interval": [
+              -0.062976,
+              0.188504
+            ],
+            "roi_without_best_card": 0.059917187499999996
+          },
+          "2026": {
+            "bets": 58,
+            "cards": 25,
+            "wins": 48,
+            "expected_wins": 47.24635525839707,
+            "profit": -0.9383900000000007,
+            "roi": -0.016179137931034496,
+            "interval": [
+              -0.125585,
+              0.086409
+            ],
+            "roi_without_best_card": -0.03491584905660379
+          }
+        }
+      },
+      "15_to_25": {
+        "favorite": {
+          "bets": 172,
+          "cards": 109,
+          "wins": 148,
+          "expected_wins": 136.63628978781838,
+          "profit": 7.593419999999998,
+          "roi": 0.04414779069767441,
+          "interval": [
+            -0.018185,
+            0.102761
+          ],
+          "roi_without_best_card": 0.04016511904761904
+        },
+        "favorite_median": {
+          "bets": 172,
+          "cards": 109,
+          "wins": 148,
+          "expected_wins": 136.63628978781838,
+          "profit": 5.863979999999997,
+          "roi": 0.03409290697674417,
+          "interval": [
+            -0.027268,
+            0.091583
+          ],
+          "roi_without_best_card": 0.030091130952380935
+        },
+        "underdog": {
+          "bets": 172,
+          "cards": 109,
+          "wins": 24,
+          "expected_wins": 35.36371021218164,
+          "profit": -51.78,
+          "roi": -0.30104651162790697,
+          "interval": [
+            -0.55085,
+            -0.040659
+          ],
+          "roi_without_best_card": -0.355207100591716
+        },
+        "by_year": {
+          "2021": {
+            "bets": 9,
+            "cards": 8,
+            "wins": 8,
+            "expected_wins": 7.186746075468774,
+            "profit": 0.66021,
+            "roi": 0.07335666666666667,
+            "interval": [
+              -0.131775,
+              0.231762
+            ],
+            "roi_without_best_card": 0.050058749999999985
+          },
+          "2022": {
+            "bets": 20,
+            "cards": 13,
+            "wins": 17,
+            "expected_wins": 15.784326227476415,
+            "profit": 0.71878,
+            "roi": 0.035939,
+            "interval": [
+              -0.184263,
+              0.219812
+            ],
+            "roi_without_best_card": -0.0009658823529411824
+          },
+          "2023": {
+            "bets": 29,
+            "cards": 20,
+            "wins": 24,
+            "expected_wins": 23.00205881157425,
+            "profit": 0.06567000000000034,
+            "roi": 0.0022644827586207014,
+            "interval": [
+              -0.19244,
+              0.141926
+            ],
+            "roi_without_best_card": -0.03119999999999999
+          },
+          "2024": {
+            "bets": 34,
+            "cards": 19,
+            "wins": 30,
+            "expected_wins": 26.986643279859084,
+            "profit": 2.462109999999999,
+            "roi": 0.07241499999999998,
+            "interval": [
+              -0.060486,
+              0.185506
+            ],
+            "roi_without_best_card": 0.05388099999999997
+          },
+          "2025": {
+            "bets": 33,
+            "cards": 24,
+            "wins": 29,
+            "expected_wins": 26.09739876258075,
+            "profit": 2.42504,
+            "roi": 0.07348606060606061,
+            "interval": [
+              -0.072582,
+              0.189666
+            ],
+            "roi_without_best_card": 0.058946774193548386
+          },
+          "2026": {
+            "bets": 47,
+            "cards": 25,
+            "wins": 40,
+            "expected_wins": 37.5791166308591,
+            "profit": 1.261609999999999,
+            "roi": 0.026842765957446786,
+            "interval": [
+              -0.084827,
+              0.132231
+            ],
+            "roi_without_best_card": 0.01091767441860463
+          }
+        }
+      },
+      "up_to_15": {
+        "favorite": {
+          "bets": 26,
+          "cards": 23,
+          "wins": 22,
+          "expected_wins": 22.80110938879669,
+          "profit": -1.8155399999999993,
+          "roi": -0.0698284615384615,
+          "interval": [
+            -0.248618,
+            0.061569
+          ],
+          "roi_without_best_card": -0.08481416666666663
+        },
+        "favorite_median": {
+          "bets": 26,
+          "cards": 23,
+          "wins": 22,
+          "expected_wins": 22.80110938879669,
+          "profit": -2.0003149999999983,
+          "roi": -0.07693519230769225,
+          "interval": [
+            -0.253867,
+            0.053749
+          ],
+          "roi_without_best_card": -0.09209645833333328
+        },
+        "underdog": {
+          "bets": 26,
+          "cards": 23,
+          "wins": 4,
+          "expected_wins": 3.1988906112033066,
+          "profit": 7.800000000000001,
+          "roi": 0.30000000000000004,
+          "interval": [
+            -0.72963,
+            1.676
+          ],
+          "roi_without_best_card": -0.08799999999999997
+        },
+        "by_year": {
+          "2021": {
+            "bets": 1,
+            "cards": 1,
+            "wins": 0,
+            "expected_wins": 0.8643710557101242,
+            "profit": -1.0,
+            "roi": -1.0,
+            "interval": null,
+            "roi_without_best_card": null
+          },
+          "2022": {
+            "bets": 2,
+            "cards": 2,
+            "wins": 2,
+            "expected_wins": 1.7728916816574853,
+            "profit": 0.16765000000000008,
+            "roi": 0.08382500000000004,
+            "interval": [
+              0.05,
+              0.11765
+            ],
+            "roi_without_best_card": 0.050000000000000044
+          },
+          "2023": {
+            "bets": 6,
+            "cards": 5,
+            "wins": 6,
+            "expected_wins": 5.25620569625677,
+            "profit": 0.5907800000000001,
+            "roi": 0.09846333333333335,
+            "interval": [
+              0.08039,
+              0.121948
+            ],
+            "roi_without_best_card": 0.11144500000000002
+          },
+          "2024": {
+            "bets": 5,
+            "cards": 5,
+            "wins": 5,
+            "expected_wins": 4.355278407714146,
+            "profit": 0.53603,
+            "roi": 0.107206,
+            "interval": [
+              0.094706,
+              0.120378
+            ],
+            "roi_without_best_card": 0.10067500000000001
+          },
+          "2025": {
+            "bets": 1,
+            "cards": 1,
+            "wins": 1,
+            "expected_wins": 0.8851239199202008,
+            "profit": 0.09000000000000008,
+            "roi": 0.09000000000000008,
+            "interval": null,
+            "roi_without_best_card": null
+          },
+          "2026": {
+            "bets": 11,
+            "cards": 9,
+            "wins": 8,
+            "expected_wins": 9.667238627537966,
+            "profit": -2.1999999999999993,
+            "roi": -0.19999999999999993,
+            "interval": [
+              -0.557,
+              0.080025
+            ],
+            "roi_without_best_card": -0.2688888888888888
+          }
+        }
+      }
+    },
+    "later": {
+      "all": {
+        "favorite": {
+          "bets": 753,
+          "cards": 114,
+          "wins": 491,
+          "expected_wins": 494.9407921840159,
+          "profit": -35.32631,
+          "roi": -0.04691409030544488,
+          "interval": [
+            -0.099184,
+            0.00553
+          ],
+          "roi_without_best_card": -0.05190835120643432
+        },
+        "favorite_median": {
+          "bets": 753,
+          "cards": 114,
+          "wins": 491,
+          "expected_wins": 494.9407921840159,
+          "profit": -45.646035,
+          "roi": -0.06061890438247012,
+          "interval": [
+            -0.111842,
+            -0.009029
+          ],
+          "roi_without_best_card": -0.06564945710455763
+        },
+        "underdog": {
+          "bets": 753,
+          "cards": 114,
+          "wins": 262,
+          "expected_wins": 258.0592078159841,
+          "profit": -17.684500000000003,
+          "roi": -0.023485391766268265,
+          "interval": [
+            -0.128718,
+            0.08043
+          ],
+          "roi_without_best_card": -0.04131511470985156
+        },
+        "by_year": {
+          "2024": {
+            "bets": 233,
+            "cards": 42,
+            "wins": 156,
+            "expected_wins": 151.23235146439512,
+            "profit": -2.2923699999999987,
+            "roi": -0.009838497854077248,
+            "interval": [
+              -0.109134,
+              0.085629
+            ],
+            "roi_without_best_card": -0.024822972972972965
+          },
+          "2025": {
+            "bets": 206,
+            "cards": 36,
+            "wins": 133,
+            "expected_wins": 134.5287738400645,
+            "profit": -11.78185,
+            "roi": -0.05719344660194175,
+            "interval": [
+              -0.161266,
+              0.041833
+            ],
+            "roi_without_best_card": -0.07627723618090451
+          },
+          "2026": {
+            "bets": 314,
+            "cards": 36,
+            "wins": 202,
+            "expected_wins": 209.17966687955627,
+            "profit": -21.25209,
+            "roi": -0.0676818152866242,
+            "interval": [
+              -0.14763,
+              0.010203
+            ],
+            "roi_without_best_card": -0.07724697068403909
+          }
+        }
+      },
+      "up_to_25": {
+        "favorite": {
+          "bets": 131,
+          "cards": 70,
+          "wins": 113,
+          "expected_wins": 105.57079962847124,
+          "profit": 4.57479,
+          "roi": 0.03492206106870229,
+          "interval": [
+            -0.034844,
+            0.100443
+          ],
+          "roi_without_best_card": 0.02906857142857143
+        },
+        "favorite_median": {
+          "bets": 131,
+          "cards": 70,
+          "wins": 113,
+          "expected_wins": 105.57079962847124,
+          "profit": 3.272769999999998,
+          "roi": 0.024982977099236626,
+          "interval": [
+            -0.044052,
+            0.089579
+          ],
+          "roi_without_best_card": 0.01915301587301586
+        },
+        "underdog": {
+          "bets": 131,
+          "cards": 70,
+          "wins": 18,
+          "expected_wins": 25.42920037152875,
+          "profit": -27.689999999999998,
+          "roi": -0.2113740458015267,
+          "interval": [
+            -0.527939,
+            0.145423
+          ],
+          "roi_without_best_card": -0.29648437499999997
+        },
+        "by_year": {
+          "2024": {
+            "bets": 39,
+            "cards": 21,
+            "wins": 35,
+            "expected_wins": 31.341921687573233,
+            "profit": 2.9981399999999994,
+            "roi": 0.0768753846153846,
+            "interval": [
+              -0.041476,
+              0.176496
+            ],
+            "roi_without_best_card": 0.06149885714285713
+          },
+          "2025": {
+            "bets": 34,
+            "cards": 24,
+            "wins": 30,
+            "expected_wins": 26.98252268250095,
+            "profit": 2.51504,
+            "roi": 0.07397176470588235,
+            "interval": [
+              -0.062976,
+              0.188504
+            ],
+            "roi_without_best_card": 0.059917187499999996
+          },
+          "2026": {
+            "bets": 58,
+            "cards": 25,
+            "wins": 48,
+            "expected_wins": 47.24635525839707,
+            "profit": -0.9383900000000007,
+            "roi": -0.016179137931034496,
+            "interval": [
+              -0.125585,
+              0.086409
+            ],
+            "roi_without_best_card": -0.03491584905660379
+          }
+        }
+      },
+      "15_to_25": {
+        "favorite": {
+          "bets": 114,
+          "cards": 68,
+          "wins": 99,
+          "expected_wins": 90.66315867329892,
+          "profit": 6.148759999999998,
+          "roi": 0.053936491228070156,
+          "interval": [
+            -0.018681,
+            0.122181
+          ],
+          "roi_without_best_card": 0.04820981818181816
+        },
+        "favorite_median": {
+          "bets": 114,
+          "cards": 68,
+          "wins": 99,
+          "expected_wins": 90.66315867329892,
+          "profit": 4.990279999999997,
+          "roi": 0.04377438596491225,
+          "interval": [
+            -0.02772,
+            0.111132
+          ],
+          "roi_without_best_card": 0.038014636363636334
+        },
+        "underdog": {
+          "bets": 114,
+          "cards": 68,
+          "wins": 15,
+          "expected_wins": 23.336841326701066,
+          "profit": -37.19,
+          "roi": -0.3262280701754386,
+          "interval": [
+            -0.611735,
+            -0.016278
+          ],
+          "roi_without_best_card": -0.3733628318584071
+        },
+        "by_year": {
+          "2024": {
+            "bets": 34,
+            "cards": 19,
+            "wins": 30,
+            "expected_wins": 26.986643279859084,
+            "profit": 2.462109999999999,
+            "roi": 0.07241499999999998,
+            "interval": [
+              -0.060486,
+              0.185506
+            ],
+            "roi_without_best_card": 0.05388099999999997
+          },
+          "2025": {
+            "bets": 33,
+            "cards": 24,
+            "wins": 29,
+            "expected_wins": 26.09739876258075,
+            "profit": 2.42504,
+            "roi": 0.07348606060606061,
+            "interval": [
+              -0.072582,
+              0.189666
+            ],
+            "roi_without_best_card": 0.058946774193548386
+          },
+          "2026": {
+            "bets": 47,
+            "cards": 25,
+            "wins": 40,
+            "expected_wins": 37.5791166308591,
+            "profit": 1.261609999999999,
+            "roi": 0.026842765957446786,
+            "interval": [
+              -0.084827,
+              0.132231
+            ],
+            "roi_without_best_card": 0.01091767441860463
+          }
+        }
+      },
+      "up_to_15": {
+        "favorite": {
+          "bets": 17,
+          "cards": 15,
+          "wins": 14,
+          "expected_wins": 14.907640955172312,
+          "profit": -1.5739699999999994,
+          "roi": -0.09258647058823526,
+          "interval": [
+            -0.33989,
+            0.099832
+          ],
+          "roi_without_best_card": -0.11959799999999995
+        },
+        "favorite_median": {
+          "bets": 17,
+          "cards": 15,
+          "wins": 14,
+          "expected_wins": 14.907640955172312,
+          "profit": -1.7175099999999988,
+          "roi": -0.10102999999999993,
+          "interval": [
+            -0.346586,
+            0.089409
+          ],
+          "roi_without_best_card": -0.1285006666666666
+        },
+        "underdog": {
+          "bets": 17,
+          "cards": 15,
+          "wins": 3,
+          "expected_wins": 2.0923590448276865,
+          "profit": 9.5,
+          "roi": 0.5588235294117647,
+          "interval": [
+            -1.0,
+            2.5625
+          ],
+          "roi_without_best_card": -0.03125
+        },
+        "by_year": {
+          "2024": {
+            "bets": 5,
+            "cards": 5,
+            "wins": 5,
+            "expected_wins": 4.355278407714146,
+            "profit": 0.53603,
+            "roi": 0.107206,
+            "interval": [
+              0.094706,
+              0.120378
+            ],
+            "roi_without_best_card": 0.10067500000000001
+          },
+          "2025": {
+            "bets": 1,
+            "cards": 1,
+            "wins": 1,
+            "expected_wins": 0.8851239199202008,
+            "profit": 0.09000000000000008,
+            "roi": 0.09000000000000008,
+            "interval": null,
+            "roi_without_best_card": null
+          },
+          "2026": {
+            "bets": 11,
+            "cards": 9,
+            "wins": 8,
+            "expected_wins": 9.667238627537966,
+            "profit": -2.1999999999999993,
+            "roi": -0.19999999999999993,
+            "interval": [
+              -0.557,
+              0.080025
+            ],
+            "roi_without_best_card": -0.2688888888888888
+          }
+        }
+      }
+    },
+    "methods": {
+      "proportional": {
+        "both": {
+          "bets": 39,
+          "cards": 31,
+          "wins": 5,
+          "expected_wins": 7.68839729599739,
+          "profit": -6.74,
+          "roi": -0.17282051282051283,
+          "interval": [
+            -0.845238,
+            0.647716
+          ],
+          "roi_without_best_card": -0.4864864864864865
+        },
+        "favorite_only": {
+          "bets": 0
+        },
+        "underdog_only": {
+          "bets": 39,
+          "cards": 31,
+          "wins": 5,
+          "expected_wins": 7.68839729599739,
+          "profit": -6.74,
+          "roi": -0.17282051282051283,
+          "interval": [
+            -0.845238,
+            0.647716
+          ],
+          "roi_without_best_card": -0.4864864864864865
+        },
+        "favorite_against_longshot": {
+          "bets": 0
+        }
+      },
+      "additive": {
+        "both": {
+          "bets": 4,
+          "cards": 4,
+          "wins": 1,
+          "expected_wins": 0.8650071316230438,
+          "profit": 2.5,
+          "roi": 0.625,
+          "interval": [
+            -1.0,
+            3.875
+          ],
+          "roi_without_best_card": -1.0
+        },
+        "favorite_only": {
+          "bets": 0
+        },
+        "underdog_only": {
+          "bets": 4,
+          "cards": 4,
+          "wins": 1,
+          "expected_wins": 0.8650071316230438,
+          "profit": 2.5,
+          "roi": 0.625,
+          "interval": [
+            -1.0,
+            3.875
+          ],
+          "roi_without_best_card": -1.0
+        },
+        "favorite_against_longshot": {
+          "bets": 0
+        }
+      },
+      "power": {
+        "both": {
+          "bets": 1,
+          "cards": 1,
+          "wins": 0,
+          "expected_wins": 0.23378983308457846,
+          "profit": -1.0,
+          "roi": -1.0,
+          "interval": null,
+          "roi_without_best_card": null
+        },
+        "favorite_only": {
+          "bets": 0
+        },
+        "underdog_only": {
+          "bets": 1,
+          "cards": 1,
+          "wins": 0,
+          "expected_wins": 0.23378983308457846,
+          "profit": -1.0,
+          "roi": -1.0,
+          "interval": null,
+          "roi_without_best_card": null
+        },
+        "favorite_against_longshot": {
+          "bets": 0
+        }
+      },
+      "slope": {
+        "both": {
+          "bets": 0
+        },
+        "favorite_only": {
+          "bets": 0
+        },
+        "underdog_only": {
+          "bets": 0
+        },
+        "favorite_against_longshot": {
+          "bets": 0
+        }
+      },
+      "band": {
+        "both": {
+          "bets": 1,
+          "cards": 1,
+          "wins": 1,
+          "expected_wins": 0.7467426430566141,
+          "profit": 0.31000000000000005,
+          "roi": 0.31000000000000005,
+          "interval": null,
+          "roi_without_best_card": null
+        },
+        "favorite_only": {
+          "bets": 1,
+          "cards": 1,
+          "wins": 1,
+          "expected_wins": 0.7467426430566141,
+          "profit": 0.31000000000000005,
+          "roi": 0.31000000000000005,
+          "interval": null,
+          "roi_without_best_card": null
+        },
+        "underdog_only": {
+          "bets": 0
+        },
+        "favorite_against_longshot": {
+          "bets": 0
+        }
+      }
+    },
+    "break_even": {
+      "proportional": {
+        "both": {
+          "bets": 208,
+          "cards": 87,
+          "wins": 50,
+          "expected_wins": 58.73617536363182,
+          "profit": -20.63926,
+          "roi": -0.09922721153846153,
+          "interval": [
+            -0.349515,
+            0.173824
+          ],
+          "roi_without_best_card": -0.16216384236453202
+        },
+        "favorite_only": {
+          "bets": 9,
+          "cards": 9,
+          "wins": 3,
+          "expected_wins": 5.294867083179668,
+          "profit": -4.56229,
+          "roi": -0.5069211111111112,
+          "interval": [
+            -1.0,
+            -0.010474
+          ],
+          "roi_without_best_card": -0.66287875
+        },
+        "underdog_only": {
+          "bets": 203,
+          "cards": 85,
+          "wins": 50,
+          "expected_wins": 55.90071674279335,
+          "profit": -15.030000000000001,
+          "roi": -0.07403940886699507,
+          "interval": [
+            -0.332725,
+            0.205319
+          ],
+          "roi_without_best_card": -0.13792929292929293
+        },
+        "favorite_against_longshot": {
+          "bets": 0
+        }
+      },
+      "additive": {
+        "both": {
+          "bets": 73,
+          "cards": 48,
+          "wins": 30,
+          "expected_wins": 37.0130043626149,
+          "profit": -15.41394,
+          "roi": -0.21114986301369865,
+          "interval": [
+            -0.445279,
+            0.044195
+          ],
+          "roi_without_best_card": -0.27019914285714286
+        },
+        "favorite_only": {
+          "bets": 43,
+          "cards": 30,
+          "wins": 24,
+          "expected_wins": 28.339400875223838,
+          "profit": -8.94923,
+          "roi": -0.20812162790697675,
+          "interval": [
+            -0.389661,
+            -0.011546
+          ],
+          "roi_without_best_card": -0.23071357142857143
+        },
+        "underdog_only": {
+          "bets": 39,
+          "cards": 33,
+          "wins": 10,
+          "expected_wins": 13.298955910497362,
+          "profit": -8.38,
+          "roi": -0.2148717948717949,
+          "interval": [
+            -0.636746,
+            0.30406
+          ],
+          "roi_without_best_card": -0.36526315789473685
+        },
+        "favorite_against_longshot": {
+          "bets": 7,
+          "cards": 7,
+          "wins": 6,
+          "expected_wins": 5.627052193648024,
+          "profit": 0.35810999999999993,
+          "roi": 0.05115857142857142,
+          "interval": [
+            -0.313187,
+            0.257421
+          ],
+          "roi_without_best_card": 0.008403333333333318
+        }
+      },
+      "power": {
+        "both": {
+          "bets": 108,
+          "cards": 63,
+          "wins": 60,
+          "expected_wins": 69.41802943125461,
+          "profit": -15.830129999999999,
+          "roi": -0.14657527777777776,
+          "interval": [
+            -0.303211,
+            0.010869
+          ],
+          "roi_without_best_card": -0.1885589423076923
+        },
+        "favorite_only": {
+          "bets": 96,
+          "cards": 56,
+          "wins": 58,
+          "expected_wins": 66.55494928692481,
+          "profit": -16.0809,
+          "roi": -0.167509375,
+          "interval": [
+            -0.302173,
+            -0.030541
+          ],
+          "roi_without_best_card": -0.1864454255319149
+        },
+        "underdog_only": {
+          "bets": 17,
+          "cards": 16,
+          "wins": 6,
+          "expected_wins": 6.087371512020812,
+          "profit": 2.52,
+          "roi": 0.14823529411764705,
+          "interval": [
+            -0.606156,
+            1.142403
+          ],
+          "roi_without_best_card": -0.18625
+        },
+        "favorite_against_longshot": {
+          "bets": 26,
+          "cards": 20,
+          "wins": 20,
+          "expected_wins": 21.17935308322683,
+          "profit": -1.9484400000000002,
+          "roi": -0.07494,
+          "interval": [
+            -0.315265,
+            0.121929
+          ],
+          "roi_without_best_card": -0.10608875000000001
+        }
+      },
+      "slope": {
+        "both": {
+          "bets": 396,
+          "cards": 98,
+          "wins": 269,
+          "expected_wins": 272.48607530210563,
+          "profit": -19.573559999999997,
+          "roi": -0.04942818181818181,
+          "interval": [
+            -0.113908,
+            0.013739
+          ],
+          "roi_without_best_card": -0.058045964010282766
+        },
+        "favorite_only": {
+          "bets": 393,
+          "cards": 98,
+          "wins": 269,
+          "expected_wins": 272.4596865661241,
+          "profit": -19.37433,
+          "roi": -0.049298549618320614,
+          "interval": [
+            -0.114063,
+            0.013961
+          ],
+          "roi_without_best_card": -0.0579809585492228
+        },
+        "underdog_only": {
+          "bets": 6,
+          "cards": 6,
+          "wins": 2,
+          "expected_wins": 2.2108391349038796,
+          "profit": -0.7000000000000002,
+          "roi": -0.1166666666666667,
+          "interval": [
+            -1.0,
+            0.8
+          ],
+          "roi_without_best_card": -0.49000000000000005
+        },
+        "favorite_against_longshot": {
+          "bets": 86,
+          "cards": 52,
+          "wins": 73,
+          "expected_wins": 68.84622781810525,
+          "profit": 2.386019999999998,
+          "roi": 0.02774441860465114,
+          "interval": [
+            -0.062928,
+            0.115539
+          ],
+          "roi_without_best_card": 0.0181959259259259
+        }
+      },
+      "band": {
+        "both": {
+          "bets": 464,
+          "cards": 111,
+          "wins": 303,
+          "expected_wins": 304.6870066138125,
+          "profit": -22.705189999999998,
+          "roi": -0.04893359913793103,
+          "interval": [
+            -0.107097,
+            0.011596
+          ],
+          "roi_without_best_card": -0.05626362637362637
+        },
+        "favorite_only": {
+          "bets": 443,
+          "cards": 110,
+          "wins": 296,
+          "expected_wins": 298.4783595365687,
+          "profit": -21.89415,
+          "roi": -0.049422460496613994,
+          "interval": [
+            -0.110035,
+            0.012882
+          ],
+          "roi_without_best_card": -0.05711730414746544
+        },
+        "underdog_only": {
+          "bets": 31,
+          "cards": 25,
+          "wins": 12,
+          "expected_wins": 11.54552800876015,
+          "profit": -1.1472300000000004,
+          "roi": -0.03700741935483872,
+          "interval": [
+            -0.469215,
+            0.372748
+          ],
+          "roi_without_best_card": -0.1492148275862069
+        },
+        "favorite_against_longshot": {
+          "bets": 93,
+          "cards": 59,
+          "wins": 80,
+          "expected_wins": 73.82389919167878,
+          "profit": 4.310899999999998,
+          "roi": 0.046353763440860195,
+          "interval": [
+            -0.041355,
+            0.125601
+          ],
+          "roi_without_best_card": 0.039536516853932564
+        }
+      }
+    },
+    "supplemental": 0
+  },
+  "same_books_and_fights": {
+    "early": {
+      "bets": 76,
+      "cards": 54,
+      "wins": 65,
+      "expected_wins": 61.75339596794315,
+      "profit": 2.3373599999999994,
+      "roi": 0.030754736842105255,
+      "interval": [
+        -0.064244,
+        0.119625
+      ],
+      "roi_without_best_card": 0.021755205479452047
+    },
+    "late": {
+      "bets": 76,
+      "cards": 54,
+      "wins": 65,
+      "expected_wins": 61.75339596794315,
+      "profit": 1.3204999999999991,
+      "roi": 0.017374999999999988,
+      "interval": [
+        -0.076622,
+        0.104468
+      ],
+      "roi_without_best_card": 0.008756944444444434
+    }
+  },
+  "undated_pre_2021_only": {
+    "all": {
+      "favorite": {
+        "bets": 4230,
+        "cards": 400,
+        "wins": 2786,
+        "expected_wins": 2786.0269566289535,
+        "profit": -148.78461014569936,
+        "roi": -0.03517366670111096,
+        "interval": [
+          -0.056554,
+          -0.013809
+        ],
+        "roi_without_best_card": -0.036611017652708994
+      },
+      "favorite_median": {
+        "bets": 4230,
+        "cards": 400,
+        "wins": 2786,
+        "expected_wins": 2786.0269566289535,
+        "profit": -148.78461014569936,
+        "roi": -0.03517366670111096,
+        "interval": [
+          -0.056554,
+          -0.013809
+        ],
+        "roi_without_best_card": -0.036611017652708994
+      },
+      "underdog": {
+        "bets": 4230,
+        "cards": 400,
+        "wins": 1444,
+        "expected_wins": 1443.9730433710465,
+        "profit": -233.50511228876695,
+        "roi": -0.055202154205382256,
+        "interval": [
+          -0.098837,
+          -0.010948
+        ],
+        "roi_without_best_card": -0.06079505030539502
+      },
+      "by_year": {
+        "2010": {
+          "bets": 203,
+          "cards": 20,
+          "wins": 128,
+          "expected_wins": 133.1567022253737,
+          "profit": -14.258952547587612,
+          "roi": -0.07024114555461877,
+          "interval": [
+            -0.160124,
+            0.022282
+          ],
+          "roi_without_best_card": -0.09258192610070455
+        },
+        "2011": {
+          "bets": 281,
+          "cards": 27,
+          "wins": 194,
+          "expected_wins": 187.38959588345256,
+          "profit": 1.411003282543712,
+          "roi": 0.00502136399481748,
+          "interval": [
+            -0.069133,
+            0.077984
+          ],
+          "roi_without_best_card": -0.00931158269467032
+        },
+        "2012": {
+          "bets": 320,
+          "cards": 31,
+          "wins": 216,
+          "expected_wins": 213.19072022280085,
+          "profit": -2.9341771153449354,
+          "roi": -0.009169303485452923,
+          "interval": [
+            -0.095541,
+            0.075875
+          ],
+          "roi_without_best_card": -0.026106507065965918
+        },
+        "2013": {
+          "bets": 355,
+          "cards": 33,
+          "wins": 249,
+          "expected_wins": 238.05839112402165,
+          "profit": 8.666644972680917,
+          "roi": 0.02441308443008709,
+          "interval": [
+            -0.04816,
+            0.093692
+          ],
+          "roi_without_best_card": 0.013583794894454706
+        },
+        "2014": {
+          "bets": 459,
+          "cards": 46,
+          "wins": 314,
+          "expected_wins": 314.3326404056974,
+          "profit": -9.357688631226699,
+          "roi": -0.020387121200929628,
+          "interval": [
+            -0.092438,
+            0.045875
+          ],
+          "roi_without_best_card": -0.030202624132760744
+        },
+        "2015": {
+          "bets": 435,
+          "cards": 41,
+          "wins": 266,
+          "expected_wins": 290.95776770313563,
+          "profit": -54.886033680299704,
+          "roi": -0.12617479006965449,
+          "interval": [
+            -0.201253,
+            -0.056734
+          ],
+          "roi_without_best_card": -0.1352293647452507
+        },
+        "2016": {
+          "bets": 451,
+          "cards": 41,
+          "wins": 283,
+          "expected_wins": 289.4495580828282,
+          "profit": -29.87000880580252,
+          "roi": -0.06623061819468408,
+          "interval": [
+            -0.149065,
+            0.012839
+          ],
+          "roi_without_best_card": -0.08088991143332505
+        },
+        "2017": {
+          "bets": 410,
+          "cards": 39,
+          "wins": 279,
+          "expected_wins": 268.0198339232902,
+          "profit": 2.750498033667516,
+          "roi": 0.006708531789432966,
+          "interval": [
+            -0.052154,
+            0.063592
+          ],
+          "roi_without_best_card": -0.0026262682786307445
+        },
+        "2018": {
+          "bets": 436,
+          "cards": 39,
+          "wins": 282,
+          "expected_wins": 284.1020362481624,
+          "profit": -24.585394396367974,
+          "roi": -0.05638851925772471,
+          "interval": [
+            -0.114024,
+            -0.006266
+          ],
+          "roi_without_best_card": -0.0642231376702718
+        },
+        "2019": {
+          "bets": 472,
+          "cards": 42,
+          "wins": 303,
+          "expected_wins": 303.65597683216015,
+          "profit": -19.095778051521403,
+          "roi": -0.040457156888816535,
+          "interval": [
+            -0.096562,
+            0.016964
+          ],
+          "roi_without_best_card": -0.04801130987748841
+        },
+        "2020": {
+          "bets": 408,
+          "cards": 41,
+          "wins": 272,
+          "expected_wins": 263.7137339780307,
+          "profit": -6.624723206440653,
+          "roi": -0.016237066682452582,
+          "interval": [
+            -0.086593,
+            0.046226
+          ],
+          "roi_without_best_card": -0.02608753286490925
+        }
+      }
+    },
+    "up_to_25": {
+      "favorite": {
+        "bets": 815,
+        "cards": 347,
+        "wins": 693,
+        "expected_wins": 654.7331654245476,
+        "profit": 23.522017567893474,
+        "roi": 0.02886137124894905,
+        "interval": [
+          -0.002836,
+          0.059786
+        ],
+        "roi_without_best_card": 0.02738272940357722
+      },
+      "favorite_median": {
+        "bets": 815,
+        "cards": 347,
+        "wins": 693,
+        "expected_wins": 654.7331654245476,
+        "profit": 23.522017567893474,
+        "roi": 0.02886137124894905,
+        "interval": [
+          -0.002836,
+          0.059786
+        ],
+        "roi_without_best_card": 0.02738272940357722
+      },
+      "underdog": {
+        "bets": 815,
+        "cards": 347,
+        "wins": 122,
+        "expected_wins": 160.2668345754525,
+        "profit": -208.19,
+        "roi": -0.25544785276073617,
+        "interval": [
+          -0.385597,
+          -0.124639
+        ],
+        "roi_without_best_card": -0.2700615763546798
+      },
+      "by_year": {
+        "2010": {
+          "bets": 29,
+          "cards": 12,
+          "wins": 26,
+          "expected_wins": 23.14731278157525,
+          "profit": 2.913208824616452,
+          "roi": 0.10045547671091214,
+          "interval": [
+            -0.054043,
+            0.223809
+          ],
+          "roi_without_best_card": 0.07245278252954962
+        },
+        "2011": {
+          "bets": 61,
+          "cards": 25,
+          "wins": 49,
+          "expected_wins": 47.908007651985386,
+          "profit": 0.13033189444978888,
+          "roi": 0.002136588433603096,
+          "interval": [
+            -0.116647,
+            0.105694
+          ],
+          "roi_without_best_card": -0.02119482523278966
+        },
+        "2012": {
+          "bets": 60,
+          "cards": 26,
+          "wins": 51,
+          "expected_wins": 47.75736965227728,
+          "profit": 2.950749420694604,
+          "roi": 0.049179157011576734,
+          "interval": [
+            -0.052553,
+            0.148134
+          ],
+          "roi_without_best_card": 0.029249866721794124
+        },
+        "2013": {
+          "bets": 84,
+          "cards": 31,
+          "wins": 73,
+          "expected_wins": 67.52525741708419,
+          "profit": 4.834544580230457,
+          "roi": 0.05755410214560067,
+          "interval": [
+            -0.061062,
+            0.161416
+          ],
+          "roi_without_best_card": 0.04784726214210191
+        },
+        "2014": {
+          "bets": 114,
+          "cards": 43,
+          "wins": 96,
+          "expected_wins": 93.23981869992157,
+          "profit": 1.0468332013490131,
+          "roi": 0.009182747380254501,
+          "interval": [
+            -0.086027,
+            0.098776
+          ],
+          "roi_without_best_card": 0.0007493634236337986
+        },
+        "2015": {
+          "bets": 111,
+          "cards": 39,
+          "wins": 91,
+          "expected_wins": 90.67759746807015,
+          "profit": -3.355499672938641,
+          "roi": -0.030229726783231,
+          "interval": [
+            -0.119784,
+            0.054997
+          ],
+          "roi_without_best_card": -0.038669130482382026
+        },
+        "2016": {
+          "bets": 66,
+          "cards": 34,
+          "wins": 56,
+          "expected_wins": 52.61762530987156,
+          "profit": 2.0364404619964045,
+          "roi": 0.03085515851509704,
+          "interval": [
+            -0.077332,
+            0.121534
+          ],
+          "roi_without_best_card": 0.017419601788195987
+        },
+        "2017": {
+          "bets": 78,
+          "cards": 35,
+          "wins": 64,
+          "expected_wins": 61.93033723127288,
+          "profit": -0.10771170560607946,
+          "roi": -0.0013809193026420442,
+          "interval": [
+            -0.118649,
+            0.114937
+          ],
+          "roi_without_best_card": -0.01288989032210554
+        },
+        "2018": {
+          "bets": 80,
+          "cards": 32,
+          "wins": 71,
+          "expected_wins": 64.65303452487814,
+          "profit": 4.660482165749302,
+          "roi": 0.05825602707186628,
+          "interval": [
+            -0.011411,
+            0.124523
+          ],
+          "roi_without_best_card": 0.04872210117136895
+        },
+        "2019": {
+          "bets": 78,
+          "cards": 36,
+          "wins": 66,
+          "expected_wins": 62.129844994543575,
+          "profit": 2.0458885026525673,
+          "roi": 0.026229339777597015,
+          "interval": [
+            -0.087132,
+            0.116789
+          ],
+          "roi_without_best_card": 0.010145872039137431
+        },
+        "2020": {
+          "bets": 54,
+          "cards": 34,
+          "wins": 50,
+          "expected_wins": 43.1469596930676,
+          "profit": 6.3667498946996,
+          "roi": 0.11790277582777037,
+          "interval": [
+            0.020559,
+            0.19358
+          ],
+          "roi_without_best_card": 0.11113989414716413
+        }
+      }
+    },
+    "15_to_25": {
+      "favorite": {
+        "bets": 707,
+        "cards": 334,
+        "wins": 596,
+        "expected_wins": 560.3270506544295,
+        "profit": 24.02094443130872,
+        "roi": 0.033975876140464954,
+        "interval": [
+          -0.000346,
+          0.066394
+        ],
+        "roi_without_best_card": 0.03230617903178461
+      },
+      "favorite_median": {
+        "bets": 707,
+        "cards": 334,
+        "wins": 596,
+        "expected_wins": 560.3270506544295,
+        "profit": 24.02094443130872,
+        "roi": 0.033975876140464954,
+        "interval": [
+          -0.000346,
+          0.066394
+        ],
+        "roi_without_best_card": 0.03230617903178461
+      },
+      "underdog": {
+        "bets": 707,
+        "cards": 334,
+        "wins": 111,
+        "expected_wins": 146.6729493455704,
+        "profit": -183.74,
+        "roi": -0.2598868458274399,
+        "interval": [
+          -0.384453,
+          -0.12878
+        ],
+        "roi_without_best_card": -0.2725390070921986
+      },
+      "by_year": {
+        "2010": {
+          "bets": 26,
+          "cards": 11,
+          "wins": 24,
+          "expected_wins": 20.558732067546636,
+          "profit": 3.6691189901010857,
+          "roi": 0.14111996115773406,
+          "interval": [
+            -0.020333,
+            0.241075
+          ],
+          "roi_without_best_card": 0.11844945715022435
+        },
+        "2011": {
+          "bets": 61,
+          "cards": 25,
+          "wins": 49,
+          "expected_wins": 47.908007651985386,
+          "profit": 0.13033189444978888,
+          "roi": 0.002136588433603096,
+          "interval": [
+            -0.116647,
+            0.105694
+          ],
+          "roi_without_best_card": -0.02119482523278966
+        },
+        "2012": {
+          "bets": 55,
+          "cards": 25,
+          "wins": 46,
+          "expected_wins": 43.33572182776985,
+          "profit": 2.4143092406740854,
+          "roi": 0.04389653164861974,
+          "interval": [
+            -0.074855,
+            0.151684
+          ],
+          "roi_without_best_card": 0.02144604979356316
+        },
+        "2013": {
+          "bets": 73,
+          "cards": 30,
+          "wins": 62,
+          "expected_wins": 57.99207083001048,
+          "profit": 3.4627332225838128,
+          "roi": 0.047434701679230314,
+          "interval": [
+            -0.085587,
+            0.166437
+          ],
+          "roi_without_best_card": 0.03559376251770303
+        },
+        "2014": {
+          "bets": 90,
+          "cards": 41,
+          "wins": 76,
+          "expected_wins": 72.21289347043309,
+          "profit": 2.7303917324015163,
+          "roi": 0.030337685915572402,
+          "interval": [
+            -0.063544,
+            0.114553
+          ],
+          "roi_without_best_card": 0.020534750088979314
+        },
+        "2015": {
+          "bets": 84,
+          "cards": 38,
+          "wins": 65,
+          "expected_wins": 66.96865929397084,
+          "profit": -5.053875215761394,
+          "roi": -0.0601651811400166,
+          "interval": [
+            -0.166716,
+            0.045523
+          ],
+          "roi_without_best_card": -0.0711032315827711
+        },
+        "2016": {
+          "bets": 61,
+          "cards": 32,
+          "wins": 52,
+          "expected_wins": 48.290875683920476,
+          "profit": 2.614492441014048,
+          "roi": 0.04286053181990243,
+          "interval": [
+            -0.073253,
+            0.136232
+          ],
+          "roi_without_best_card": 0.029088899822557805
+        },
+        "2017": {
+          "bets": 72,
+          "cards": 33,
+          "wins": 58,
+          "expected_wins": 56.729140128718555,
+          "profit": -0.7486207965151706,
+          "roi": -0.010397511062710703,
+          "interval": [
+            -0.149033,
+            0.112635
+          ],
+          "roi_without_best_card": -0.02345236727566031
+        },
+        "2018": {
+          "bets": 69,
+          "cards": 32,
+          "wins": 61,
+          "expected_wins": 54.99848939589312,
+          "profit": 4.7277981830653175,
+          "roi": 0.06851881424732344,
+          "interval": [
+            -0.008154,
+            0.141817
+          ],
+          "roi_without_best_card": 0.05978766180010783
+        },
+        "2019": {
+          "bets": 70,
+          "cards": 35,
+          "wins": 59,
+          "expected_wins": 55.169820239870745,
+          "profit": 2.321141027905093,
+          "roi": 0.033159157541501325,
+          "interval": [
+            -0.089987,
+            0.127633
+          ],
+          "roi_without_best_card": 0.015629248986300893
+        },
+        "2020": {
+          "bets": 46,
+          "cards": 32,
+          "wins": 44,
+          "expected_wins": 36.162640064310466,
+          "profit": 7.753123711390536,
+          "roi": 0.1685461676389247,
+          "interval": [
+            0.07952,
+            0.22707
+          ],
+          "roi_without_best_card": 0.16531829819164626
+        }
+      }
+    },
+    "up_to_15": {
+      "favorite": {
+        "bets": 108,
+        "cards": 92,
+        "wins": 97,
+        "expected_wins": 94.40611477011794,
+        "profit": -0.4989268634152506,
+        "roi": -0.004619693179770839,
+        "interval": [
+          -0.073405,
+          0.055461
+        ],
+        "roi_without_best_card": -0.007866162527956692
+      },
+      "favorite_median": {
+        "bets": 108,
+        "cards": 92,
+        "wins": 97,
+        "expected_wins": 94.40611477011794,
+        "profit": -0.4989268634152506,
+        "roi": -0.004619693179770839,
+        "interval": [
+          -0.073405,
+          0.055461
+        ],
+        "roi_without_best_card": -0.007866162527956692
+      },
+      "underdog": {
+        "bets": 108,
+        "cards": 92,
+        "wins": 11,
+        "expected_wins": 13.593885229882071,
+        "profit": -24.45,
+        "roi": -0.2263888888888889,
+        "interval": [
+          -0.637962,
+          0.260101
+        ],
+        "roi_without_best_card": -0.29859813084112147
+      },
+      "by_year": {
+        "2010": {
+          "bets": 3,
+          "cards": 3,
+          "wins": 2,
+          "expected_wins": 2.5885807140286126,
+          "profit": -0.7559101654846336,
+          "roi": -0.2519700551615445,
+          "interval": [
+            -1.0,
+            0.132979
+          ],
+          "roi_without_best_card": -0.4444444444444444
+        },
+        "2012": {
+          "bets": 5,
+          "cards": 5,
+          "wins": 5,
+          "expected_wins": 4.421647824507428,
+          "profit": 0.5364401800205179,
+          "roi": 0.10728803600410357,
+          "interval": [
+            0.082341,
+            0.128916
+          ],
+          "roi_without_best_card": 0.09864905209732805
+        },
+        "2013": {
+          "bets": 11,
+          "cards": 9,
+          "wins": 11,
+          "expected_wins": 9.533186587073715,
+          "profit": 1.3718113576466449,
+          "roi": 0.12471012342242226,
+          "interval": [
+            0.115276,
+            0.134604
+          ],
+          "roi_without_best_card": 0.1243811561406325
+        },
+        "2014": {
+          "bets": 24,
+          "cards": 20,
+          "wins": 20,
+          "expected_wins": 21.026925229488484,
+          "profit": -1.6835585310525032,
+          "roi": -0.07014827212718763,
+          "interval": [
+            -0.270693,
+            0.075807
+          ],
+          "roi_without_best_card": -0.08852425846963664
+        },
+        "2015": {
+          "bets": 27,
+          "cards": 22,
+          "wins": 26,
+          "expected_wins": 23.708938174099256,
+          "profit": 1.6983755428227536,
+          "roi": 0.06290279788232421,
+          "interval": [
+            -0.032849,
+            0.110817
+          ],
+          "roi_without_best_card": 0.0569678855626754
+        },
+        "2016": {
+          "bets": 5,
+          "cards": 5,
+          "wins": 4,
+          "expected_wins": 4.326749625951099,
+          "profit": -0.5780519790176442,
+          "roi": -0.11561039580352883,
+          "interval": [
+            -0.56,
+            0.114458
+          ],
+          "roi_without_best_card": -0.17576299475441104
+        },
+        "2017": {
+          "bets": 6,
+          "cards": 5,
+          "wins": 6,
+          "expected_wins": 5.201197102554326,
+          "profit": 0.6409090909090911,
+          "roi": 0.10681818181818185,
+          "interval": [
+            0.097403,
+            0.12
+          ],
+          "roi_without_best_card": 0.11250000000000004
+        },
+        "2018": {
+          "bets": 11,
+          "cards": 9,
+          "wins": 10,
+          "expected_wins": 9.654545128985033,
+          "profit": -0.06731601731601722,
+          "roi": -0.006119637937819747,
+          "interval": [
+            -0.243324,
+            0.101673
+          ],
+          "roi_without_best_card": -0.02996632996632995
+        },
+        "2019": {
+          "bets": 8,
+          "cards": 6,
+          "wins": 7,
+          "expected_wins": 6.960024754672837,
+          "profit": -0.2752525252525255,
+          "roi": -0.03440656565656569,
+          "interval": [
+            -0.448864,
+            0.108593
+          ],
+          "roi_without_best_card": -0.12045454545454551
+        },
+        "2020": {
+          "bets": 8,
+          "cards": 8,
+          "wins": 6,
+          "expected_wins": 6.984319628757136,
+          "profit": -1.3863738166909343,
+          "roi": -0.1732967270863668,
+          "interval": [
+            -0.581432,
+            0.109198
+          ],
+          "roi_without_best_card": -0.21591054524156203
+        }
+      }
+    }
+  }
+}

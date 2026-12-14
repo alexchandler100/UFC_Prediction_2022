@@ -12,6 +12,8 @@ sys.path.insert(0, str(ROOT / "src"))
 
 from backfill_bestfightodds_history import (  # noqa: E402
     BackfillError,
+    build_parser,
+    in_date_range,
     DownloadSpec,
     UFCFightIndex,
     UFCFightReference,
@@ -41,6 +43,14 @@ def chart(name: str, points: list[tuple[str, float]]):
 
 
 class BestFightOddsBackfillTests(unittest.TestCase):
+    def test_incremental_download_date_bounds_are_inclusive(self):
+        args = build_parser().parse_args(["--from-year", "2023", "--to-year", "2024",
+                                         "--since", "2023-08-23", "--through", "2023-12-13"])
+        self.assertFalse(in_date_range(date(2023, 8, 22), args))
+        self.assertTrue(in_date_range(date(2023, 8, 23), args))
+        self.assertTrue(in_date_range(date(2023, 12, 13), args))
+        self.assertFalse(in_date_range(date(2023, 12, 14), args))
+
     def setUp(self):
         self.temporary = tempfile.TemporaryDirectory()
         self.database = Path(self.temporary.name) / "history.sqlite3"
