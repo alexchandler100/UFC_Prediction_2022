@@ -23,13 +23,13 @@
         "unresolved_participant_occurrences": 268
       },
       {
-        "bouts": 335,
-        "events": 33,
-        "first_event_date": "2025-04-03",
+        "bouts": 427,
+        "events": 41,
+        "first_event_date": "2025-01-25",
         "last_event_date": "2026-12-12",
         "promotion": "PFL",
         "status": "collected_research_only",
-        "unresolved_participant_occurrences": 482
+        "unresolved_participant_occurrences": 643
       },
       {
         "bouts": 467,
@@ -131,7 +131,7 @@
         "unresolved_participant_occurrences": 432
       }
     ],
-    "records": 7407
+    "records": 7499
   },
   "coverage_note": "A dataset being stored does not mean production uses it. Winner, outcome and simulation models have different contracts. Historical results, post-fight stats, and later market prices must not enter earlier forecasts.",
   "data_through": "2026-12-12",
@@ -225,8 +225,8 @@
   "feature_count": 82,
   "layoff_contract": "For this point-in-time feature contract: log(1+days) per fighter, capped at five years, then fighter minus opponent. No recorded history uses two years plus has_history. This is time since the latest replayed source fight, not necessarily the latest MMA fight anywhere.",
   "layoff_feature_present": true,
-  "model_id": "fced8d53cb5c9e2cba6d",
-  "model_sha256": "7facfa870c2c1d859145b40640c5e0906a57f96d2e1602f8ada82bbf58439b7f",
+  "model_id": "b0f1d08e8a83f170b691",
+  "model_sha256": "7cdfe4572dc233dbfcf08104bd1a4917242f72a0a34bcbff4baec3de270e575d",
   "model_version": "point-in-time-elo-logistic-v2",
   "next_feature_candidates": [
     {
