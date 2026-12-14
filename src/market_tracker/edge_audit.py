@@ -147,7 +147,9 @@ def build_edge_audit(picks, quote_sets, metadata, now):
                 for q in qs:
                     if (q['book'].casefold() == str(p['book']).casefold()
                             and set((q['fighter_id'],q['opponent_id'])) == set((p['fighter_id'],p['opponent_id']))
-                            and utc(p['issued_at_utc']) < utc(q['observed_at_utc']) < utc(p['event_start_utc'])):
+                            and utc(p['issued_at_utc']) < utc(q['observed_at_utc'])
+                            and (utc(p['event_start_utc']) - utc(q['observed_at_utc'])).total_seconds()
+                            >= WINDOWS['final'][0]):
                         candidates.append((q, qs))
             if candidates:
                 q, peers = max(candidates, key=lambda pair: (utc(pair[0]['observed_at_utc']),pair[0]['quote_id']))

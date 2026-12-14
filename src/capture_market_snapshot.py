@@ -28,6 +28,7 @@ import uuid
 import pandas as pd
 
 from fight_stat_helpers import same_name
+from market_capture_windows import price_window_report, window_for
 from fight_predictor.outcome_publication import (
     outcome_forecasts_usable,
     validate_outcome_forecast_publication,
@@ -2285,6 +2286,50 @@ def _archive_partial_prices(retrieved: RetrievedOdds, capture_id: str,
     return len(result.added_ids)
 
 
+def _save_recovery_prices(path, retrieved, observed_at):
+    """Save parsed price tables only, never credentials, requests or decisions."""
+    totals = retrieved.total_rounds_frame
+    payload = {
+        "observed_at_utc": observed_at.isoformat(),
+        "source": retrieved.source,
+        "source_payload_sha256": retrieved.source_payload_sha256,
+        "unvalidated": True,
+        "moneylines": json.loads(retrieved.frame.to_json(orient="records")),
+        "totals": [] if totals is None else json.loads(totals.to_json(orient="records")),
+    }
+    Path(path).write_text(json.dumps(payload, allow_nan=False), encoding="utf-8")
+
+
+def _recover_final_prices(path):
+    """On frozen-data validation failure, preserve evidence without publication."""
+    card = _json_object(_read_bytes(CARD_PATH), CARD_PATH)
+    report = _json_object(_read_bytes(REPORT_PATH), REPORT_PATH)
+    if not card.get("event_id") or card["event_id"] != report.get("event_id"):
+        return
+    if not report.get("event_start_utc"):
+        return
+    start = _as_utc(report["event_start_utc"], "event_start_utc")
+    if window_for((start - datetime.now(timezone.utc)).total_seconds()) != "final":
+        return
+    retrieved = _retrieve_market_odds()
+    observed = datetime.now(timezone.utc)
+    if window_for((start - observed).total_seconds()) == "final":
+        _save_recovery_prices(path, retrieved, observed)
+
+
+def _missing_final_references(event_id, quotes, metadata, decisions, observed_at):
+    """Count locked picks still lacking their book or three comparison books."""
+    picks = [d.to_mapping() for d in decisions
+             if d.event_id == event_id and d.paper_action != "pass"]
+    if not picks:
+        return 0
+    report = price_window_report(
+        {"moneyline": [q.to_mapping() for q in quotes if q.event_id == event_id]},
+        [m.to_mapping() for m in metadata if m.event_id == event_id], [], picks, observed_at,
+    )
+    return sum(r["status"] != "available" for r in report["moneyline_references"])
+
+
 def capture_market_snapshot() -> dict[str, object]:
     capture_started_at = datetime.now(timezone.utc)
     capture_id = _capture_id(capture_started_at)
@@ -2327,6 +2372,8 @@ def capture_market_snapshot() -> dict[str, object]:
     # network call; the validation below rechecks the strict date-only cutoff
     # using this completion timestamp.
     observed_at = datetime.now(timezone.utc)
+    if os.environ.get("MARKET_RECOVERY_PATH"):
+        _save_recovery_prices(os.environ["MARKET_RECOVERY_PATH"], retrieved_odds, observed_at)
     (
         event_day,
         event_id,
@@ -2737,12 +2784,19 @@ def capture_market_snapshot() -> dict[str, object]:
             }
         )
 
+    if lead_time_seconds is not None and window_for(lead_time_seconds) == "final":
+        report_body["missing_final_references"] = _missing_final_references(
+            event_id, final_quotes, final_metadata, final_decisions, observed_at
+        )
     current_payloads = _publication_payloads()
     if current_payloads != payloads:
         raise CaptureError("a frozen publication input changed during market capture")
     report_body["report_sha256"] = _canonical_hash(report_body)
     _atomic_write_report(report_body)
     validated = validate_generated_capture()
+    if validated.get("missing_final_references"):
+        print(f"::warning::{validated['missing_final_references']} locked winner picks "
+              "still lack a fresh final price or three comparison books.")
     _append_summary(
         [
             "## UFC market capture",
@@ -2802,12 +2856,17 @@ def capture_market_snapshot() -> dict[str, object]:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--recover-final-only", type=Path,
+                        help="archive unvalidated final-window prices without publication")
     parser.add_argument(
         "--validate-only",
         action="store_true",
         help="validate the current bounded report and both ledger mirrors",
     )
     args = parser.parse_args()
+    if args.recover_final_only:
+        _recover_final_prices(args.recover_final_only)
+        return 0
     try:
         report = (
             validate_generated_capture()

@@ -23,6 +23,17 @@ class CaptureWindowTests(unittest.TestCase):
         self.assertFalse(capture_due(self.card, {}, "2026-09-04T12:00:00Z")["capture"])
         self.assertFalse(capture_due({"event_id": "new"}, self.previous, "2026-09-04T12:00:00Z")["capture"])
 
+    def test_retry_only_if_first_final_capture_incomplete_and_time_remains(self):
+        previous = dict(self.previous, captured_at_utc="2026-09-05T10:45:00Z",
+                        missing_final_references=2)
+        def due(time):
+            return capture_due(self.card, previous, "2026-09-05T" + time + ":00Z")["capture"]
+        self.assertFalse(due("10:55"))
+        self.assertTrue(due("11:15"))
+        self.assertFalse(due("11:31"))
+        previous["captured_at_utc"] = "2026-09-05T11:01:00Z"
+        self.assertFalse(due("11:20"))
+
     def test_existing_window_capture_avoids_repeat_api_requests(self):
         for now, captured in [("2026-09-04T12:00:00Z", "2026-09-04T11:50:00Z"),
                               ("2026-09-05T11:00:00Z", "2026-09-05T10:45:00Z")]:

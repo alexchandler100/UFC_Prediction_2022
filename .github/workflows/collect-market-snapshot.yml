@@ -22,8 +22,8 @@ on:
       timezone: "America/Chicago"
     - cron: "17 9,12,15,18 * * 6"
       timezone: "America/Chicago"
-    # Cheap clock checks only. Odds requests run at most once in an uncovered
-    # T-24 or final pre-card window, including unusually early/weekday cards.
+    # Clock checks only. Retry an incomplete first final capture in the
+    # last hour if a locked pick still needs its book or comparison prices.
     - cron: "7,37 * * * *"
       timezone: "America/Chicago"
 
@@ -92,6 +92,7 @@ jobs:
         run: python -m unittest discover -s tests -v
 
       - name: Validate frozen publication
+        id: frozen
         run: python src/validate_data.py --require-model-artifact
 
       - name: Verify market API credential
@@ -107,6 +108,7 @@ jobs:
       - name: Capture fresh MMA market data
         id: capture
         env:
+          MARKET_RECOVERY_PATH: ${{ runner.temp }}/market-recovery.json
           THE_ODDS_API_KEY: ${{ secrets.THE_ODDS_API_KEY }}
         run: python src/capture_market_snapshot.py
 
@@ -355,3 +357,18 @@ jobs:
             exit 1
           fi
           git push origin "HEAD:${GITHUB_REF_NAME}"
+
+      - name: Preserve final prices if frozen validation failed
+        if: failure() && steps.frozen.outcome == 'failure'
+        env:
+          THE_ODDS_API_KEY: ${{ secrets.THE_ODDS_API_KEY }}
+        run: python src/capture_market_snapshot.py --recover-final-only "$RUNNER_TEMP/market-recovery.json"
+
+      - name: Retain failed-run price evidence for review
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: market-recovery-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/market-recovery.json
+          if-no-files-found: ignore
+          retention-days: 90

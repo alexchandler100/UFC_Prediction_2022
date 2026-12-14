@@ -59,6 +59,21 @@ class MarginTest(unittest.TestCase):
         self.d["decision_issued_at_utc"] = "2026-11-14T12:00:00Z"
         self.assertEqual(self.report()["decisions"], 0)
 
+    def test_final_uses_updated_start_without_crossing_original_cutoff(self):
+        first = self.report()
+        for q, source in zip(self.quotes[4:], self.sources[4:]):
+            q["event_start_utc"] = "2027-01-16T18:45:00Z"
+            q["observed_at_utc"] = source["observed_at_utc"] = "2027-01-16T17:37:00Z"
+            source["source_quote_updated_at_utc"] = q["observed_at_utc"]
+        final = self.report(AFTER, first)["records"][0]["final"]
+        self.assertEqual(final["status"], "available")
+        self.assertEqual(final["reference_start"], "2027-01-16T18:45:00Z")
+        for q, source in zip(self.quotes[4:], self.sources[4:]):
+            q["event_start_utc"] = "2027-01-16T21:00:00Z"
+            q["observed_at_utc"] = source["observed_at_utc"] = "2027-01-16T19:50:00Z"
+            source["source_quote_updated_at_utc"] = q["observed_at_utc"]
+        self.assertEqual(self.report(AFTER, first)["final_coverage"], {"missing_same_book": 1})
+
     def test_missing_or_stale_prices_are_never_ties(self):
         first = self.report()
         self.sources[-1]["source_quote_updated_at_utc"] = ISSUED

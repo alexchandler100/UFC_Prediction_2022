@@ -29,7 +29,7 @@ def window_for(lead_seconds):
 
 
 def capture_due(card, previous, now):
-    """Make at most one extra capture per window while a card's start is stable."""
+    """Allow one targeted retry if the first final capture missed locked picks."""
     now = utc(now)
     if card.get("event_id") != previous.get("event_id") or not previous.get("event_start_utc"):
         return {"capture": False, "reason": "awaiting_card_start_from_regular_capture"}
@@ -43,6 +43,10 @@ def capture_due(card, previous, now):
         return {"capture": False, "reason": "too_late_for_safe_final_capture"}
     observed = previous.get("captured_at_utc")
     if observed and utc(observed) <= now and window_for((start - utc(observed)).total_seconds()) == name:
+        if (name == "final" and previous.get("missing_final_references", 0) > 0
+                and lead <= 3600 < (start - utc(observed)).total_seconds()
+                and (now - utc(observed)).total_seconds() >= 600):
+            return {"capture": True, "reason": "missing_locked_prices", "window": name}
         return {"capture": False, "reason": "window_already_captured", "window": name}
     return {"capture": True, "reason": "missing_window", "window": name}
 
@@ -145,6 +149,8 @@ def price_window_report(quote_sets, metadata, forecasts, decisions, now, *, addi
             for q in quotes:
                 if (entry_quote and q["book"].casefold() == entry_quote["book"].casefold()
                         and utc(q["observed_at_utc"]) > utc(d["decision_issued_at_utc"])
+                        and (not d.get("event_start_utc") or
+                             (utc(d["event_start_utc"]) - utc(q["observed_at_utc"])).total_seconds() >= WINDOWS["final"][0])
                         and selected_id in (q["fighter_id"], q["opponent_id"])):
                     candidates.append((q, quotes))
         if candidates:

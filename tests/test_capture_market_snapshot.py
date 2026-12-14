@@ -76,6 +76,27 @@ def _published_matchup(index: int) -> collector.PublishedMatchup:
 
 
 class CaptureMarketSnapshotTests(unittest.TestCase):
+    def test_validation_failure_recovery_is_price_only_and_time_limited(self):
+        odds = collector.RetrievedOdds("test", pd.DataFrame([{"fighter Book": 130}]),
+                                       "a" * 64, {"private": "never archive"})
+        with tempfile.TemporaryDirectory() as folder, ExitStack() as stack:
+            path = Path(folder)
+            card, report, output = path / "card", path / "report", path / "backup"
+            card.write_text(json.dumps({"event_id": "card"}))
+            stack.enter_context(patch.object(collector, "CARD_PATH", card))
+            stack.enter_context(patch.object(collector, "REPORT_PATH", report))
+            stack.enter_context(patch.object(collector, "datetime", _CaptureClock))
+            fetch = stack.enter_context(patch.object(collector, "_retrieve_market_odds", return_value=odds))
+            for event, hour in [("other", 18), ("card", 17), ("card", 20), ("card", 18)]:
+                report.write_text(json.dumps({"event_id": event,
+                                             "event_start_utc": f"2026-08-14T{hour}:00:00Z"}))
+                collector._recover_final_prices(output)
+            fetch.assert_called_once_with()
+            data = json.loads(output.read_text())
+            self.assertTrue(data["unvalidated"])
+            self.assertEqual(data["moneylines"], [{"fighter Book": 130}])
+            self.assertNotIn("private", output.read_text())
+
     def test_legacy_duration_forecast_is_withheld_without_discarding_prices(self):
         legacy = {"model_version": "candidate-v1", "forecast_matchup_count": 1}
         quotes = (object(), object())

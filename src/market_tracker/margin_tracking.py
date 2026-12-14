@@ -3,7 +3,7 @@ from collections import Counter, defaultdict
 from math import isclose, log
 from statistics import mean
 
-from market_capture_windows import quote_rejection, utc, window_for
+from market_capture_windows import WINDOWS, quote_rejection, utc, window_for
 from ._common import implied_probability
 
 START = "2026-12-15T00:00:00Z"
@@ -108,7 +108,9 @@ def final_reference(entry, d, quotes, sources, now):
         return {"status": "pending"}
     valid = [q for q in quotes if quote_rejection(q, sources.get(q["quote_id"]), now) is None
              and utc(q["observed_at_utc"]) > utc(entry["issued_at"])
-             and window_for((start - utc(q["observed_at_utc"])).total_seconds()) == "final"
+             # Follow the start known at capture, retaining the original
+             # pre-card safety cutoff even if the feed moves the card later.
+             and (start - utc(q["observed_at_utc"])).total_seconds() >= WINDOWS["final"][0]
              and window_for((utc(q["event_start_utc"]) - utc(q["observed_at_utc"])).total_seconds()) == "final"]
     same = [q for q in valid if q["book"].casefold() == entry["book"].casefold()]
     if not same:
@@ -118,6 +120,7 @@ def final_reference(entry, d, quotes, sources, now):
     movements = {s: implied_probability(end) - implied_probability(initial)
                  for s, initial, end in zip(SIDES, entry["prices"], lines(ref, d))}
     result = dict(status="insufficient_peers", quote_id=ref["quote_id"],
+                  reference_start=ref["event_start_utc"],
                   observed_at=ref["observed_at_utc"], prices=list(lines(ref, d)),
                   movement=movements, peer_ids=sorted(q["quote_id"] for q in peers))
     if len(peers) >= 3:
@@ -196,7 +199,7 @@ def track(decisions, settlements, quotes, metadata, now, previous=None):
     if prior:
         raise ValueError("Previously recorded margin decision disappeared")
     return dict(version=1, start_utc=START, paper_only=True, execution_enabled=False,
-                benchmark="Last fresh same-book price 15–90 minutes before card start. Positive movement means a better entry price.",
+                benchmark="Last fresh same-book price 15–90 minutes before the card start recorded at capture, at least 15 minutes before the original start. Positive movement means a better entry price.",
                 threshold=0.05, decisions=len(rows), missed_before_start=missed,
                 final_coverage=dict(Counter(r["final"]["status"] for r in rows)),
                 original_picks={n: summarize(rows, n, "proportional") for n in METHODS},
