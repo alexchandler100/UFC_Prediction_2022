@@ -1,0 +1,4340 @@
+{
+  "input_sha256": {
+    "data/processed/ufc_fights_point_in_time.csv": "e280189f3139131a3d5709637a6553deab9f65f04d5790ca1edc60c4ea62a77a",
+    "bestfightodds/exports/horizon_quotes.csv": "41fad9172b014ff73dc3b07cd6718b0f74421eab907722e5c1eb6509456aa1dc",
+    "artifacts/free_data_audit/odds_refresh_dec14.zip": "49400422bdd63509d3f868202131b992e3e7bb0a2a693584e9598c80bda32f08",
+    "data/market/paper_settlements.jsonl": "dd48b50add77ce195fe7461b411d42b7380c4d3df6cf562d2355196312cb4a2b",
+    "data/market_history_backfill/current_model_market_replay.csv": "ae533b317079019a86ab2b8de9ff79ac411b376b9e1f9531d0b7127691604bcb",
+    "data/market/paper_decisions.jsonl": "7399eacc2672e7351720f005e879f5690567c5fe676df51af4f5b21efc69fb92",
+    "data/market/quote_snapshots.jsonl": "92a19b122c2cd18c4725b5a003f1929411b84403a596870939dac81c93a2fc06",
+    "margin-extension/exports/horizon_quotes.csv": "27274313f9b2800bac1871f3996f2bf8d79da49e13bfa34045ef9b7c7dbddb9a"
+  },
+  "hours_24_max_age_24": {
+    "archive": 1015,
+    "extended": 1017,
+    "daily": 387,
+    "daily_added": 304,
+    "total": 1320,
+    "all_longshots": {
+      "fights": 242,
+      "cards": 139,
+      "wins": 33,
+      "observed": 0.13636363636363635,
+      "win_rate_interval": [
+        0.097163,
+        0.179288
+      ],
+      "predicted": {
+        "proportional": 0.19492826824562942,
+        "additive": 0.18028971438286856,
+        "power": 0.17161181597458233
+      },
+      "gap_interval": [
+        -0.097866,
+        -0.014975
+      ]
+    },
+    "extra_added": 1,
+    "market_bands": {
+      "0-0.15": {
+        "fights": 34,
+        "wins": 4,
+        "market": 0.11978750606840703,
+        "observed": 0.11764705882352941,
+        "gap_interval": [
+          -0.093898,
+          0.114719
+        ],
+        "additive": 0.1021342764484585,
+        "power": 0.09045280485364858
+      },
+      "0.15-0.25": {
+        "fights": 219,
+        "wins": 32,
+        "market": 0.2056734694382754,
+        "observed": 0.1461187214611872,
+        "gap_interval": [
+          -0.103041,
+          -0.010022
+        ],
+        "additive": 0.191710555566752,
+        "power": 0.18363675544936772
+      },
+      "0.25-0.35": {
+        "fights": 389,
+        "wins": 125,
+        "market": 0.302299252189911,
+        "observed": 0.3213367609254499,
+        "gap_interval": [
+          -0.028614,
+          0.066689
+        ],
+        "additive": 0.29277255575842187,
+        "power": 0.2876349815233834
+      },
+      "0.35-0.5": {
+        "fights": 678,
+        "wins": 276,
+        "market": 0.42416466256022956,
+        "observed": 0.40707964601769914,
+        "gap_interval": [
+          -0.053216,
+          0.019601
+        ],
+        "additive": 0.420537185305035,
+        "power": 0.418654457167618
+      },
+      "0-0.25": {
+        "fights": 253,
+        "wins": 36,
+        "market": 0.1941314822660401,
+        "observed": 0.1422924901185771,
+        "gap_interval": [
+          -0.091996,
+          -0.007832
+        ],
+        "additive": 0.17967263663385885,
+        "power": 0.1711140111005359
+      }
+    },
+    "later": {
+      "fights": 559,
+      "cards": 75,
+      "dates": [
+        "2025-01-11",
+        "2026-12-12"
+      ],
+      "methods": {
+        "proportional": {
+          "log_loss": 0.60202124909008,
+          "difference_interval": null,
+          "brier": 0.20728224489206512,
+          "bets": 30,
+          "wins": 5,
+          "cards": 26,
+          "roi": 0.4116666666666667,
+          "roi_interval": [
+            -0.640909,
+            1.667241
+          ],
+          "roi_without_largest_payout": 0.012068965517241367
+        },
+        "additive": {
+          "log_loss": 0.6017021585863586,
+          "difference_interval": [
+            -0.002302,
+            0.001701
+          ],
+          "brier": 0.20712703212473024,
+          "bets": 4,
+          "wins": 0,
+          "cards": 4,
+          "roi": -1.0,
+          "roi_interval": null,
+          "roi_without_largest_payout": null
+        },
+        "power": {
+          "log_loss": 0.601924190301033,
+          "difference_interval": [
+            -0.003434,
+            0.003396
+          ],
+          "brier": 0.2071236214002986,
+          "bets": 2,
+          "wins": 0,
+          "cards": 2,
+          "roi": -1.0,
+          "roi_interval": null,
+          "roi_without_largest_payout": null
+        },
+        "slope": {
+          "log_loss": 0.6023661293521478,
+          "difference_interval": [
+            -0.003897,
+            0.004442
+          ],
+          "brier": 0.2073821891126882,
+          "bets": 4,
+          "wins": 2,
+          "cards": 4,
+          "roi": -0.2675,
+          "roi_interval": [
+            -1.0,
+            0.465
+          ],
+          "roi_without_largest_payout": -0.5233333333333333
+        },
+        "context": {
+          "log_loss": 0.606130391599284,
+          "difference_interval": [
+            -0.001672,
+            0.010198
+          ],
+          "brier": 0.20902721562189666,
+          "bets": 66,
+          "wins": 24,
+          "cards": 39,
+          "roi": -0.2838800000000001,
+          "roi_interval": [
+            -0.5322,
+            -0.034031
+          ],
+          "roi_without_largest_payout": -0.3251704615384616
+        }
+      },
+      "probability_bands": {
+        "(-0.001, 0.1]": {
+          "fights": 3,
+          "cards": 3,
+          "wins": 1,
+          "observed": 0.3333333333333333,
+          "win_rate_interval": [
+            0.0,
+            1.0
+          ],
+          "predicted": {
+            "proportional": 0.08752557449457317,
+            "additive": 0.06745463186464841,
+            "power": 0.05251047992809421,
+            "slope": 0.06213167205026219,
+            "context": 0.06264417834241766
+          },
+          "gap_interval": [
+            -0.096464,
+            0.914006
+          ]
+        },
+        "(0.1, 0.15]": {
+          "fights": 15,
+          "cards": 15,
+          "wins": 2,
+          "observed": 0.13333333333333333,
+          "win_rate_interval": [
+            0.0,
+            0.333333
+          ],
+          "predicted": {
+            "proportional": 0.12616881316428102,
+            "additive": 0.10796634872724739,
+            "power": 0.09604230626526412,
+            "slope": 0.09943709392338937,
+            "context": 0.09962182393446609
+          },
+          "gap_interval": [
+            -0.128968,
+            0.207886
+          ]
+        },
+        "(0.15, 0.2]": {
+          "fights": 46,
+          "cards": 32,
+          "wins": 6,
+          "observed": 0.13043478260869565,
+          "win_rate_interval": [
+            0.043478,
+            0.235333
+          ],
+          "predicted": {
+            "proportional": 0.1757496732476383,
+            "additive": 0.1600605107720116,
+            "power": 0.15066584684396556,
+            "slope": 0.14623814249222097,
+            "context": 0.14568692757218488
+          },
+          "gap_interval": [
+            -0.13209,
+            0.059933
+          ]
+        },
+        "(0.2, 0.25]": {
+          "fights": 59,
+          "cards": 42,
+          "wins": 6,
+          "observed": 0.1016949152542373,
+          "win_rate_interval": [
+            0.034483,
+            0.178571
+          ],
+          "predicted": {
+            "proportional": 0.2256921896667109,
+            "additive": 0.21232547753021547,
+            "power": 0.2047392338542681,
+            "slope": 0.19740599190660996,
+            "context": 0.2022888601290336
+          },
+          "gap_interval": [
+            -0.191933,
+            -0.04646
+          ]
+        },
+        "(0.25, 0.35]": {
+          "fights": 157,
+          "cards": 59,
+          "wins": 55,
+          "observed": 0.3503184713375796,
+          "win_rate_interval": [
+            0.269224,
+            0.431138
+          ],
+          "predicted": {
+            "proportional": 0.30112791091303787,
+            "additive": 0.2915443395786988,
+            "power": 0.2863740598362575,
+            "slope": 0.27690499677074387,
+            "context": 0.28567635517949946
+          },
+          "gap_interval": [
+            -0.030697,
+            0.130277
+          ]
+        },
+        "(0.35, 0.5]": {
+          "fights": 161,
+          "cards": 66,
+          "wins": 61,
+          "observed": 0.37888198757763975,
+          "win_rate_interval": [
+            0.304878,
+            0.452055
+          ],
+          "predicted": {
+            "proportional": 0.4140013059793168,
+            "additive": 0.4098290146072046,
+            "power": 0.40765618023956945,
+            "slope": 0.40253454366990976,
+            "context": 0.416539542931712
+          },
+          "gap_interval": [
+            -0.107489,
+            0.037341
+          ]
+        },
+        "(0.5, 1.0]": {
+          "fights": 118,
+          "cards": 55,
+          "wins": 69,
+          "observed": 0.5847457627118644,
+          "win_rate_interval": [
+            0.483326,
+            0.679245
+          ],
+          "predicted": {
+            "proportional": 0.590642172556615,
+            "additive": 0.5951492112537087,
+            "power": 0.5975586740204486,
+            "slope": 0.6026428990012447,
+            "context": 0.6166804087546964
+          },
+          "gap_interval": [
+            -0.099627,
+            0.083937
+          ]
+        }
+      },
+      "longshots": {
+        "fights": 123,
+        "cards": 58,
+        "wins": 15,
+        "observed": 0.12195121951219512,
+        "win_rate_interval": [
+          0.068966,
+          0.176482
+        ],
+        "predicted": {
+          "proportional": 0.19150758602174994,
+          "additive": 0.17651907151461707,
+          "power": 0.16754804704054863,
+          "slope": 0.1630232479848275,
+          "context": 0.1651943195933149
+        },
+        "gap_interval": [
+          -0.124544,
+          -0.013082
+        ]
+      },
+      "by_longshot_book": {
+        "BetMGM": {
+          "fights": 28,
+          "cards": 22,
+          "wins": 3,
+          "observed": 0.10714285714285714,
+          "win_rate_interval": [
+            0.0,
+            0.25
+          ],
+          "predicted": {
+            "proportional": 0.19141394078853707,
+            "additive": 0.17653449763020101,
+            "power": 0.1677217293375346,
+            "slope": 0.1619777268254197,
+            "context": 0.1668254058574696
+          },
+          "gap_interval": [
+            -0.189784,
+            0.059803
+          ]
+        },
+        "BetOnline.ag": {
+          "fights": 14,
+          "cards": 12,
+          "wins": 1,
+          "observed": 0.07142857142857142,
+          "win_rate_interval": [
+            0.0,
+            0.25
+          ],
+          "predicted": {
+            "proportional": 0.18884518613034512,
+            "additive": 0.1735233359607935,
+            "power": 0.1641580561387181,
+            "slope": 0.15855127824633938,
+            "context": 0.15713275298287663
+          },
+          "gap_interval": [
+            -0.212972,
+            0.073399
+          ]
+        },
+        "BetRivers": {
+          "fights": 24,
+          "cards": 24,
+          "wins": 4,
+          "observed": 0.16666666666666666,
+          "win_rate_interval": [
+            0.041667,
+            0.333333
+          ],
+          "predicted": {
+            "proportional": 0.17878314637059778,
+            "additive": 0.16315078003970848,
+            "power": 0.15363083722173002,
+            "slope": 0.15061396904815985,
+            "context": 0.14441406163171844
+          },
+          "gap_interval": [
+            -0.145156,
+            0.153659
+          ]
+        },
+        "BetUS": {
+          "fights": 1,
+          "cards": 1,
+          "wins": 0,
+          "observed": 0.0,
+          "win_rate_interval": null,
+          "predicted": {
+            "proportional": 0.19069297174748012,
+            "additive": 0.17556287008501792,
+            "power": 0.16668448439683803,
+            "slope": 0.15786174167648992,
+            "context": 0.1515124932663137
+          },
+          "gap_interval": null
+        },
+        "BetWay": {
+          "fights": 5,
+          "cards": 5,
+          "wins": 0,
+          "observed": 0.0,
+          "win_rate_interval": null,
+          "predicted": {
+            "proportional": 0.19147904770251367,
+            "additive": 0.1768823185257241,
+            "power": 0.16816724122161403,
+            "slope": 0.1660945107524358,
+            "context": 0.16728736787718007
+          },
+          "gap_interval": [
+            -0.230767,
+            -0.143864
+          ]
+        },
+        "Caesars": {
+          "fights": 18,
+          "cards": 16,
+          "wins": 1,
+          "observed": 0.05555555555555555,
+          "win_rate_interval": [
+            0.0,
+            0.157895
+          ],
+          "predicted": {
+            "proportional": 0.19717277743157097,
+            "additive": 0.18231068681596088,
+            "power": 0.17354454320162893,
+            "slope": 0.1697124254414966,
+            "context": 0.1680417982372066
+          },
+          "gap_interval": [
+            -0.206016,
+            -0.038827
+          ]
+        },
+        "DraftKings": {
+          "fights": 23,
+          "cards": 20,
+          "wins": 4,
+          "observed": 0.17391304347826086,
+          "win_rate_interval": [
+            0.04,
+            0.34788
+          ],
+          "predicted": {
+            "proportional": 0.18972807838106853,
+            "additive": 0.1745408471043809,
+            "power": 0.16533946288695187,
+            "slope": 0.16145557394541957,
+            "context": 0.1667522789627349
+          },
+          "gap_interval": [
+            -0.154046,
+            0.163482
+          ]
+        },
+        "FanDuel": {
+          "fights": 9,
+          "cards": 8,
+          "wins": 2,
+          "observed": 0.2222222222222222,
+          "win_rate_interval": [
+            0.0,
+            0.555556
+          ],
+          "predicted": {
+            "proportional": 0.2196267842328869,
+            "additive": 0.20652587422988514,
+            "power": 0.199092383410618,
+            "slope": 0.1917992296619602,
+            "context": 0.21322173836598257
+          },
+          "gap_interval": [
+            -0.228628,
+            0.337448
+          ]
+        },
+        "Unibet": {
+          "fights": 1,
+          "cards": 1,
+          "wins": 0,
+          "observed": 0.0,
+          "win_rate_interval": null,
+          "predicted": {
+            "proportional": 0.2236295549881394,
+            "additive": 0.209195261377499,
+            "power": 0.20088692004325015,
+            "slope": 0.19920077732954275,
+            "context": 0.21499416268839106
+          },
+          "gap_interval": null
+        }
+      },
+      "longshot_subgroups": {
+        "low_experience": {
+          "fights": 64,
+          "cards": 43,
+          "wins": 6,
+          "observed": 0.09375,
+          "win_rate_interval": [
+            0.030303,
+            0.174603
+          ],
+          "predicted": {
+            "proportional": 0.1847228488283491,
+            "additive": 0.16941617404214437,
+            "power": 0.16009651399794209,
+            "slope": 0.15653465202240077,
+            "context": 0.16865180409208258
+          },
+          "gap_interval": [
+            -0.155254,
+            -0.010263
+          ]
+        },
+        "experienced": {
+          "fights": 59,
+          "cards": 40,
+          "wins": 9,
+          "observed": 0.15254237288135594,
+          "win_rate_interval": [
+            0.0625,
+            0.254545
+          ],
+          "predicted": {
+            "proportional": 0.19886730094340507,
+            "additive": 0.18422390945085867,
+            "power": 0.17563106593422345,
+            "slope": 0.17006172496101918,
+            "context": 0.16144382793363476
+          },
+          "gap_interval": [
+            -0.141072,
+            0.06163
+          ]
+        },
+        "spread_below_2pp": {
+          "fights": 99,
+          "cards": 51,
+          "wins": 14,
+          "observed": 0.1414141414141414,
+          "win_rate_interval": [
+            0.076923,
+            0.212766
+          ],
+          "predicted": {
+            "proportional": 0.19101673396547947,
+            "additive": 0.1760717032403536,
+            "power": 0.1671324705925319,
+            "slope": 0.16266368998529918,
+            "context": 0.16451839647813413
+          },
+          "gap_interval": [
+            -0.115967,
+            0.024694
+          ]
+        },
+        "spread_at_least_2pp": {
+          "fights": 24,
+          "cards": 21,
+          "wins": 1,
+          "observed": 0.041666666666666664,
+          "win_rate_interval": [
+            0.0,
+            0.136364
+          ],
+          "predicted": {
+            "proportional": 0.1935323507538654,
+            "additive": 0.17836446564595407,
+            "power": 0.1692622998886176,
+            "slope": 0.1645064247328817,
+            "context": 0.16798250244343568
+          },
+          "gap_interval": [
+            -0.208098,
+            -0.049359
+          ]
+        }
+      },
+      "original_selections": {
+        "fights": 30,
+        "cards": 26,
+        "wins": 5,
+        "observed": 0.16666666666666666,
+        "win_rate_interval": [
+          0.037037,
+          0.3
+        ],
+        "predicted": {
+          "proportional": 0.1692096824793873,
+          "additive": 0.15311774024192717,
+          "power": 0.1428831869744553,
+          "slope": 0.14155340331144822,
+          "context": 0.14184920924772584
+        },
+        "gap_interval": [
+          -0.130942,
+          0.138361
+        ]
+      },
+      "by_selected_book": {
+        "BetMGM": {
+          "fights": 4,
+          "cards": 4,
+          "wins": 0,
+          "observed": 0.0,
+          "win_rate_interval": null,
+          "predicted": {
+            "proportional": 0.15209030758234324,
+            "additive": 0.1354102505439085,
+            "power": 0.12503455253493895,
+            "slope": 0.12052310751358254,
+            "context": 0.1228224585859905
+          },
+          "gap_interval": [
+            -0.174028,
+            -0.130644
+          ]
+        },
+        "BetOnline.ag": {
+          "fights": 6,
+          "cards": 6,
+          "wins": 1,
+          "observed": 0.16666666666666666,
+          "win_rate_interval": [
+            0.0,
+            0.5
+          ],
+          "predicted": {
+            "proportional": 0.17250639373791246,
+            "additive": 0.15638706620116724,
+            "power": 0.1458655502904487,
+            "slope": 0.14500472322711622,
+            "context": 0.14737791940270206
+          },
+          "gap_interval": [
+            -0.236971,
+            0.378809
+          ]
+        },
+        "BetRivers": {
+          "fights": 10,
+          "cards": 10,
+          "wins": 3,
+          "observed": 0.3,
+          "win_rate_interval": [
+            0.0,
+            0.6
+          ],
+          "predicted": {
+            "proportional": 0.1664754266958462,
+            "additive": 0.15044041300254535,
+            "power": 0.1405010160748811,
+            "slope": 0.13763422211272308,
+            "context": 0.13016893818944206
+          },
+          "gap_interval": [
+            -0.151906,
+            0.442671
+          ]
+        },
+        "BetWay": {
+          "fights": 1,
+          "cards": 1,
+          "wins": 0,
+          "observed": 0.0,
+          "win_rate_interval": null,
+          "predicted": {
+            "proportional": 0.43754600208159855,
+            "additive": 0.43447696029591654,
+            "power": 0.4328931868411373,
+            "slope": 0.43027767752817636,
+            "context": 0.429182525532661
+          },
+          "gap_interval": null
+        },
+        "Caesars": {
+          "fights": 4,
+          "cards": 4,
+          "wins": 0,
+          "observed": 0.0,
+          "win_rate_interval": null,
+          "predicted": {
+            "proportional": 0.154143763820001,
+            "additive": 0.13714411254205397,
+            "power": 0.12649889785013,
+            "slope": 0.12803715602458393,
+            "context": 0.12744274411328904
+          },
+          "gap_interval": [
+            -0.174311,
+            -0.133976
+          ]
+        },
+        "DraftKings": {
+          "fights": 4,
+          "cards": 4,
+          "wins": 1,
+          "observed": 0.25,
+          "win_rate_interval": [
+            0.0,
+            0.75
+          ],
+          "predicted": {
+            "proportional": 0.11441745941322379,
+            "additive": 0.09541152336599587,
+            "power": 0.08233978183883012,
+            "slope": 0.08753857834917342,
+            "context": 0.09315049957911802
+          },
+          "gap_interval": [
+            -0.125435,
+            0.625626
+          ]
+        },
+        "FanDuel": {
+          "fights": 1,
+          "cards": 1,
+          "wins": 0,
+          "observed": 0.0,
+          "win_rate_interval": null,
+          "predicted": {
+            "proportional": 0.2563457196518124,
+            "additive": 0.24446517392160827,
+            "power": 0.23790603100542193,
+            "slope": 0.22555849377598297,
+            "context": 0.266674044474891
+          },
+          "gap_interval": null
+        }
+      },
+      "years": {
+        "2025": {
+          "fights": 241,
+          "longshots": {
+            "fights": 54,
+            "cards": 29,
+            "wins": 5,
+            "observed": 0.09259259259259259,
+            "win_rate_interval": [
+              0.020833,
+              0.163636
+            ],
+            "predicted": {
+              "proportional": 0.19570775097959853,
+              "additive": 0.1810268094725139,
+              "power": 0.17235221141785792,
+              "slope": 0.1713927340390864,
+              "context": 0.17597276824789743
+            },
+            "gap_interval": [
+              -0.170978,
+              -0.031864
+            ]
+          },
+          "methods": {
+            "proportional": {
+              "log_loss": 0.5762890556770817,
+              "difference_interval": null,
+              "brier": 0.1964457628797177,
+              "bets": 9,
+              "wins": 0,
+              "cards": 9,
+              "roi": -1.0,
+              "roi_interval": null,
+              "roi_without_largest_payout": null
+            },
+            "additive": {
+              "log_loss": 0.5737291389141342,
+              "difference_interval": [
+                -0.004567,
+                -0.000719
+              ],
+              "brier": 0.19569465881724396,
+              "bets": 2,
+              "wins": 0,
+              "cards": 2,
+              "roi": -1.0,
+              "roi_interval": null,
+              "roi_without_largest_payout": null
+            },
+            "power": {
+              "log_loss": 0.5723414336319135,
+              "difference_interval": [
+                -0.007069,
+                -0.001049
+              ],
+              "brier": 0.1953285984543745,
+              "bets": 1,
+              "wins": 0,
+              "cards": 1,
+              "roi": -1.0,
+              "roi_interval": null,
+              "roi_without_largest_payout": null
+            },
+            "slope": {
+              "log_loss": 0.5724321570614472,
+              "difference_interval": [
+                -0.007925,
+                -4.1e-05
+              ],
+              "brier": 0.19530387130821014,
+              "bets": 1,
+              "wins": 0,
+              "cards": 1,
+              "roi": -1.0,
+              "roi_interval": null,
+              "roi_without_largest_payout": null
+            },
+            "context": {
+              "log_loss": 0.5744578012246908,
+              "difference_interval": [
+                -0.007686,
+                0.00412
+              ],
+              "brier": 0.1965275458284599,
+              "bets": 35,
+              "wins": 12,
+              "cards": 20,
+              "roi": -0.3428417142857143,
+              "roi_interval": [
+                -0.624755,
+                -0.057396
+              ],
+              "roi_without_largest_payout": -0.40880764705882355
+            }
+          }
+        },
+        "2026": {
+          "fights": 318,
+          "longshots": {
+            "fights": 69,
+            "cards": 29,
+            "wins": 10,
+            "observed": 0.14492753623188406,
+            "win_rate_interval": [
+              0.070416,
+              0.230797
+            ],
+            "predicted": {
+              "proportional": 0.18822050040256405,
+              "additive": 0.17299127659104568,
+              "power": 0.1637882662235239,
+              "slope": 0.1564732154206249,
+              "context": 0.1567590119505981
+            },
+            "gap_interval": [
+              -0.120876,
+              0.04754
+            ]
+          },
+          "methods": {
+            "proportional": {
+              "log_loss": 0.6215226912678556,
+              "difference_interval": null,
+              "brier": 0.2154947988699762,
+              "bets": 21,
+              "wins": 5,
+              "cards": 17,
+              "roi": 1.0166666666666668,
+              "roi_interval": [
+                -0.434806,
+                2.926908
+              ],
+              "roi_without_largest_payout": 0.4675000000000001
+            },
+            "additive": {
+              "log_loss": 0.6229018370171951,
+              "difference_interval": [
+                -0.001691,
+                0.004568
+              ],
+              "brier": 0.21579118925398866,
+              "bets": 2,
+              "wins": 0,
+              "cards": 2,
+              "roi": -1.0,
+              "roi_interval": null,
+              "roi_without_largest_payout": null
+            },
+            "power": {
+              "log_loss": 0.624343826644611,
+              "difference_interval": [
+                -0.002433,
+                0.008454
+              ],
+              "brier": 0.21606261677755553,
+              "bets": 1,
+              "wins": 0,
+              "cards": 1,
+              "roi": -1.0,
+              "roi_interval": null,
+              "roi_without_largest_payout": null
+            },
+            "slope": {
+              "log_loss": 0.6250519385410124,
+              "difference_interval": [
+                -0.003107,
+                0.010371
+              ],
+              "brier": 0.21653588279469832,
+              "bets": 3,
+              "wins": 2,
+              "cards": 3,
+              "roi": -0.023333333333333355,
+              "roi_interval": [
+                -1.0,
+                0.5
+              ],
+              "roi_without_largest_payout": -0.28500000000000003
+            },
+            "context": {
+              "log_loss": 0.6301338327322302,
+              "difference_interval": [
+                -0.000753,
+                0.018472
+              ],
+              "brier": 0.21850023581126227,
+              "bets": 31,
+              "wins": 12,
+              "cards": 19,
+              "roi": -0.2173103225806452,
+              "roi_interval": [
+                -0.656163,
+                0.190221
+              ],
+              "roi_without_largest_payout": -0.30455400000000005
+            }
+          }
+        }
+      }
+    }
+  },
+  "additional_probability_check": {
+    "live": {
+      "additional": 50,
+      "bands": {
+        "0-0.15": {
+          "fights": 4,
+          "wins": 0,
+          "market": 0.13809831742495177,
+          "observed": 0.0,
+          "gap_interval": [
+            -0.138293,
+            -0.137513
+          ]
+        },
+        "0.15-0.25": {
+          "fights": 13,
+          "wins": 4,
+          "market": 0.20896447790169248,
+          "observed": 0.3076923076923077,
+          "gap_interval": [
+            -0.132644,
+            0.384775
+          ]
+        },
+        "0.25-0.35": {
+          "fights": 12,
+          "wins": 3,
+          "market": 0.3024216448780802,
+          "observed": 0.25,
+          "gap_interval": [
+            -0.21916,
+            0.204787
+          ]
+        },
+        "0.35-0.5": {
+          "fights": 21,
+          "wins": 4,
+          "market": 0.43840079682752825,
+          "observed": 0.19047619047619047,
+          "gap_interval": [
+            -0.392322,
+            -0.000732
+          ]
+        },
+        "0-0.25": {
+          "fights": 17,
+          "wins": 4,
+          "market": 0.1922900872012829,
+          "observed": 0.23529411764705882,
+          "gap_interval": [
+            -0.133048,
+            0.231094
+          ]
+        }
+      }
+    },
+    "legacy": {
+      "additional": 274,
+      "bands": {
+        "0-0.15": {
+          "fights": 12,
+          "wins": 1,
+          "market": 0.12307634465840393,
+          "observed": 0.08333333333333333,
+          "gap_interval": [
+            -0.130916,
+            0.150424
+          ]
+        },
+        "0.15-0.25": {
+          "fights": 41,
+          "wins": 8,
+          "market": 0.19850669637184257,
+          "observed": 0.1951219512195122,
+          "gap_interval": [
+            -0.115023,
+            0.112844
+          ]
+        },
+        "0.25-0.35": {
+          "fights": 86,
+          "wins": 29,
+          "market": 0.3068782371196867,
+          "observed": 0.3372093023255814,
+          "gap_interval": [
+            -0.058266,
+            0.127444
+          ]
+        },
+        "0.35-0.5": {
+          "fights": 135,
+          "wins": 56,
+          "market": 0.42521562729601137,
+          "observed": 0.4148148148148148,
+          "gap_interval": [
+            -0.081289,
+            0.06122
+          ]
+        },
+        "0-0.25": {
+          "fights": 53,
+          "wins": 9,
+          "market": 0.18142812617257348,
+          "observed": 0.16981132075471697,
+          "gap_interval": [
+            -0.103894,
+            0.097474
+          ]
+        }
+      }
+    },
+    "unique": 1644,
+    "bands": {
+      "0-0.15": {
+        "fights": 50,
+        "wins": 5,
+        "market": 0.12204169223852986,
+        "observed": 0.1,
+        "gap_interval": [
+          -0.100661,
+          0.067001
+        ]
+      },
+      "0.15-0.25": {
+        "fights": 273,
+        "wins": 44,
+        "market": 0.2047538555712449,
+        "observed": 0.16117216117216118,
+        "gap_interval": [
+          -0.084929,
+          0.001552
+        ]
+      },
+      "0.25-0.35": {
+        "fights": 487,
+        "wins": 157,
+        "market": 0.30311087727454905,
+        "observed": 0.32238193018480493,
+        "gap_interval": [
+          -0.019238,
+          0.058439
+        ]
+      },
+      "0.35-0.5": {
+        "fights": 834,
+        "wins": 336,
+        "market": 0.42469324656375934,
+        "observed": 0.4028776978417266,
+        "gap_interval": [
+          -0.056216,
+          0.011466
+        ]
+      },
+      "0-0.25": {
+        "fights": 323,
+        "wins": 49,
+        "market": 0.19195011511726423,
+        "observed": 0.15170278637770898,
+        "gap_interval": [
+          -0.078121,
+          -0.001197
+        ]
+      }
+    }
+  },
+  "excluding_prior_fights": {
+    "fights": 486,
+    "methods": {
+      "proportional": {
+        "log_loss": 0.589725246316525,
+        "difference_interval": null,
+        "brier": 0.2021151902621889,
+        "bets": 26,
+        "wins": 3,
+        "cards": 23,
+        "roi": -0.1980769230769231,
+        "roi_interval": [
+          -1.0,
+          0.778238
+        ],
+        "roi_without_largest_payout": -0.526
+      },
+      "additive": {
+        "log_loss": 0.588355776117888,
+        "difference_interval": [
+          -0.003184,
+          0.000497
+        ],
+        "brier": 0.20169785281732727,
+        "bets": 4,
+        "wins": 0,
+        "cards": 4,
+        "roi": -1.0,
+        "roi_interval": null,
+        "roi_without_largest_payout": null
+      },
+      "power": {
+        "log_loss": 0.5877546642513171,
+        "difference_interval": [
+          -0.004919,
+          0.001063
+        ],
+        "brier": 0.201534476865083,
+        "bets": 2,
+        "wins": 0,
+        "cards": 2,
+        "roi": -1.0,
+        "roi_interval": null,
+        "roi_without_largest_payout": null
+      },
+      "slope": {
+        "log_loss": 0.5880410416613319,
+        "difference_interval": [
+          -0.005828,
+          0.002384
+        ],
+        "brier": 0.20160818123242708,
+        "bets": 3,
+        "wins": 1,
+        "cards": 3,
+        "roi": -0.5233333333333333,
+        "roi_interval": [
+          -1.0,
+          0.43
+        ],
+        "roi_without_largest_payout": -1.0
+      },
+      "context": {
+        "log_loss": 0.5921404121406133,
+        "difference_interval": [
+          -0.003891,
+          0.009037
+        ],
+        "brier": 0.2032951757998288,
+        "bets": 63,
+        "wins": 23,
+        "cards": 36,
+        "roi": -0.27358857142857146,
+        "roi_interval": [
+          -0.521501,
+          -0.007782
+        ],
+        "roi_without_largest_payout": -0.31671096774193547
+      }
+    },
+    "longshots": {
+      "fights": 108,
+      "cards": 51,
+      "wins": 13,
+      "observed": 0.12037037037037036,
+      "win_rate_interval": [
+        0.064807,
+        0.181818
+      ],
+      "predicted": {
+        "proportional": 0.19232474690214227,
+        "additive": 0.1774591922939899,
+        "power": 0.16859027082233013,
+        "slope": 0.16427811343429036,
+        "context": 0.16611946526803276
+      },
+      "gap_interval": [
+        -0.129798,
+        -0.008094
+      ]
+    }
+  },
+  "all_archive_methods": {
+    "proportional": {
+      "log_loss": 0.6069060215899074,
+      "difference_interval": null,
+      "brier": 0.2095661945513721,
+      "bets": 49,
+      "wins": 8,
+      "cards": 42,
+      "roi": 0.04714285714285715,
+      "roi_interval": [
+        -0.632653,
+        0.93105
+      ],
+      "roi_without_largest_payout": -0.201875
+    },
+    "additive": {
+      "log_loss": 0.6061784456070376,
+      "difference_interval": [
+        -0.001839,
+        0.000469
+      ],
+      "brier": 0.2093007720763789,
+      "bets": 9,
+      "wins": 1,
+      "cards": 9,
+      "roi": -0.7488888888888889,
+      "roi_interval": [
+        -1.0,
+        -0.246667
+      ],
+      "roi_without_largest_payout": -1.0
+    },
+    "power": {
+      "log_loss": 0.6060200691869769,
+      "difference_interval": [
+        -0.002723,
+        0.00107
+      ],
+      "brier": 0.2092231967608956,
+      "bets": 8,
+      "wins": 2,
+      "cards": 8,
+      "roi": -0.52601125,
+      "roi_interval": [
+        -1.0,
+        0.139466
+      ],
+      "roi_without_largest_payout": -0.7811557142857143
+    }
+  },
+  "all_book_coverage": {
+    "FanDuel": 1236,
+    "BetRivers": 1079,
+    "DraftKings": 1009,
+    "BetMGM": 843,
+    "Caesars": 698,
+    "Unibet": 588,
+    "BetWay": 569,
+    "BetOnline.ag": 297,
+    "BetUS": 197,
+    "BetAnySports": 14
+  },
+  "daily_only": {
+    "fights": 387,
+    "cards": 41,
+    "dates": [
+      "2025-08-02",
+      "2026-12-12"
+    ],
+    "methods": {
+      "proportional": {
+        "log_loss": 0.6217147110475785,
+        "difference_interval": null,
+        "brier": 0.2156629964623687,
+        "bets": 23,
+        "wins": 5,
+        "cards": 20,
+        "roi": 0.6847826086956522,
+        "roi_interval": [
+          -0.521846,
+          2.307182
+        ],
+        "roi_without_largest_payout": 0.17045454545454544
+      },
+      "additive": {
+        "log_loss": 0.6228442135887136,
+        "difference_interval": [
+          -0.001502,
+          0.003967
+        ],
+        "brier": 0.21591635625245006,
+        "bets": 0,
+        "wins": 0,
+        "cards": 0,
+        "roi": null,
+        "roi_interval": null,
+        "roi_without_largest_payout": null
+      },
+      "power": {
+        "log_loss": 0.6240443107421199,
+        "difference_interval": [
+          -0.002114,
+          0.007244
+        ],
+        "brier": 0.21615452049722167,
+        "bets": 0,
+        "wins": 0,
+        "cards": 0,
+        "roi": null,
+        "roi_interval": null,
+        "roi_without_largest_payout": null
+      },
+      "slope": {
+        "log_loss": 0.624706134302105,
+        "difference_interval": [
+          -0.002689,
+          0.009141
+        ],
+        "brier": 0.2165305737474809,
+        "bets": 2,
+        "wins": 2,
+        "cards": 2,
+        "roi": 0.46499999999999997,
+        "roi_interval": [
+          0.43,
+          0.5
+        ],
+        "roi_without_largest_payout": 0.42999999999999994
+      },
+      "context": {
+        "log_loss": 0.627382682625531,
+        "difference_interval": [
+          -0.001789,
+          0.013342
+        ],
+        "brier": 0.21766127673834318,
+        "bets": 34,
+        "wins": 18,
+        "cards": 22,
+        "roi": 0.09441176470588236,
+        "roi_interval": [
+          -0.340267,
+          0.559097
+        ],
+        "roi_without_largest_payout": 0.02454545454545456
+      }
+    },
+    "probability_bands": {
+      "(-0.001, 0.1]": {
+        "fights": 3,
+        "cards": 3,
+        "wins": 1,
+        "observed": 0.3333333333333333,
+        "win_rate_interval": [
+          0.0,
+          1.0
+        ],
+        "predicted": {
+          "proportional": 0.08752557449457317,
+          "additive": 0.06745463186464841,
+          "power": 0.05251047992809421,
+          "slope": 0.06213167205026219,
+          "context": 0.06264417834241766
+        },
+        "gap_interval": [
+          -0.096464,
+          0.914006
+        ]
+      },
+      "(0.1, 0.15]": {
+        "fights": 8,
+        "cards": 8,
+        "wins": 2,
+        "observed": 0.25,
+        "win_rate_interval": [
+          0.0,
+          0.625
+        ],
+        "predicted": {
+          "proportional": 0.12773855773098486,
+          "additive": 0.1098111226344079,
+          "power": 0.09812848045029007,
+          "slope": 0.09847060939507761,
+          "context": 0.09985382197466011
+        },
+        "gap_interval": [
+          -0.131709,
+          0.493916
+        ]
+      },
+      "(0.15, 0.2]": {
+        "fights": 29,
+        "cards": 21,
+        "wins": 6,
+        "observed": 0.20689655172413793,
+        "win_rate_interval": [
+          0.071429,
+          0.357143
+        ],
+        "predicted": {
+          "proportional": 0.17352043207077353,
+          "additive": 0.1573915782612189,
+          "power": 0.14764573848817,
+          "slope": 0.14181792112563782,
+          "context": 0.1411355756843572
+        },
+        "gap_interval": [
+          -0.101771,
+          0.184763
+        ]
+      },
+      "(0.2, 0.25]": {
+        "fights": 39,
+        "cards": 27,
+        "wins": 2,
+        "observed": 0.05128205128205128,
+        "win_rate_interval": [
+          0.0,
+          0.138889
+        ],
+        "predicted": {
+          "proportional": 0.2257113549512757,
+          "additive": 0.21254993957798313,
+          "power": 0.2050904107830561,
+          "slope": 0.19637168997277,
+          "context": 0.20028067387244827
+        },
+        "gap_interval": [
+          -0.227409,
+          -0.087534
+        ]
+      },
+      "(0.25, 0.35]": {
+        "fights": 117,
+        "cards": 37,
+        "wins": 44,
+        "observed": 0.37606837606837606,
+        "win_rate_interval": [
+          0.288136,
+          0.465122
+        ],
+        "predicted": {
+          "proportional": 0.2994077918544379,
+          "additive": 0.2898646872741975,
+          "power": 0.2847162964427511,
+          "slope": 0.2738280097787631,
+          "context": 0.2810692285636739
+        },
+        "gap_interval": [
+          -0.012947,
+          0.166898
+        ]
+      },
+      "(0.35, 0.5]": {
+        "fights": 114,
+        "cards": 39,
+        "wins": 42,
+        "observed": 0.3684210526315789,
+        "win_rate_interval": [
+          0.3,
+          0.43956
+        ],
+        "predicted": {
+          "proportional": 0.4138121429077238,
+          "additive": 0.4097163699512123,
+          "power": 0.40758705221313085,
+          "slope": 0.40169920615891164,
+          "context": 0.4130844965730499
+        },
+        "gap_interval": [
+          -0.113262,
+          0.023926
+        ]
+      },
+      "(0.5, 1.0]": {
+        "fights": 77,
+        "cards": 33,
+        "wins": 48,
+        "observed": 0.6233766233766234,
+        "win_rate_interval": [
+          0.5,
+          0.724638
+        ],
+        "predicted": {
+          "proportional": 0.5953886050848988,
+          "additive": 0.5999889524280281,
+          "power": 0.6024516138520363,
+          "slope": 0.6080953103714951,
+          "context": 0.6201363790339718
+        },
+        "gap_interval": [
+          -0.087671,
+          0.12719
+        ]
+      }
+    },
+    "longshots": {
+      "fights": 79,
+      "cards": 32,
+      "wins": 11,
+      "observed": 0.13924050632911392,
+      "win_rate_interval": [
+        0.067568,
+        0.220779
+      ],
+      "predicted": {
+        "proportional": 0.1913838045377694,
+        "additive": 0.1763880543010873,
+        "power": 0.16737736354535088,
+        "slope": 0.1613338672518093,
+        "context": 0.16317267198349839
+      },
+      "gap_interval": [
+        -0.127044,
+        0.032584
+      ]
+    },
+    "by_longshot_book": {
+      "BetMGM": {
+        "fights": 24,
+        "cards": 16,
+        "wins": 3,
+        "observed": 0.125,
+        "win_rate_interval": [
+          0.0,
+          0.26087
+        ],
+        "predicted": {
+          "proportional": 0.18430899408654858,
+          "additive": 0.16911654420280145,
+          "power": 0.16001737334993818,
+          "slope": 0.153140503881202,
+          "context": 0.15547578399321973
+        },
+        "gap_interval": [
+          -0.184179,
+          0.08276
+        ]
+      },
+      "BetOnline.ag": {
+        "fights": 23,
+        "cards": 16,
+        "wins": 2,
+        "observed": 0.08695652173913043,
+        "win_rate_interval": [
+          0.0,
+          0.2
+        ],
+        "predicted": {
+          "proportional": 0.1971962466691287,
+          "additive": 0.1823298717563203,
+          "power": 0.173424016668698,
+          "slope": 0.16814851104671394,
+          "context": 0.16609144746833468
+        },
+        "gap_interval": [
+          -0.20809,
+          0.008389
+        ]
+      },
+      "BetRivers": {
+        "fights": 9,
+        "cards": 9,
+        "wins": 2,
+        "observed": 0.2222222222222222,
+        "win_rate_interval": [
+          0.0,
+          0.555556
+        ],
+        "predicted": {
+          "proportional": 0.17751813867039465,
+          "additive": 0.1621119733413429,
+          "power": 0.15270129348434092,
+          "slope": 0.148687189015969,
+          "context": 0.14280849602330775
+        },
+        "gap_interval": [
+          -0.190588,
+          0.371123
+        ]
+      },
+      "BetUS": {
+        "fights": 2,
+        "cards": 2,
+        "wins": 0,
+        "observed": 0.0,
+        "win_rate_interval": null,
+        "predicted": {
+          "proportional": 0.17056905872556732,
+          "additive": 0.15412116932843328,
+          "power": 0.14409007570931665,
+          "slope": 0.13826967307360266,
+          "context": 0.1320636067200052
+        },
+        "gap_interval": [
+          -0.190693,
+          -0.150445
+        ]
+      },
+      "DraftKings": {
+        "fights": 16,
+        "cards": 12,
+        "wins": 3,
+        "observed": 0.1875,
+        "win_rate_interval": [
+          0.0,
+          0.428571
+        ],
+        "predicted": {
+          "proportional": 0.19166240498631143,
+          "additive": 0.1762253577618751,
+          "power": 0.16680320321066833,
+          "slope": 0.1610601257857854,
+          "context": 0.16585909256433629
+        },
+        "gap_interval": [
+          -0.185563,
+          0.230017
+        ]
+      },
+      "FanDuel": {
+        "fights": 5,
+        "cards": 4,
+        "wins": 1,
+        "observed": 0.2,
+        "win_rate_interval": [
+          0.0,
+          0.75
+        ],
+        "predicted": {
+          "proportional": 0.2309982363501979,
+          "additive": 0.21908327112086842,
+          "power": 0.21245986643115106,
+          "slope": 0.20218032116123452,
+          "context": 0.22719396408164833
+        },
+        "gap_interval": [
+          -0.240899,
+          0.522715
+        ]
+      }
+    },
+    "longshot_subgroups": {
+      "low_experience": {
+        "fights": 38,
+        "cards": 24,
+        "wins": 3,
+        "observed": 0.07894736842105263,
+        "win_rate_interval": [
+          0.0,
+          0.184211
+        ],
+        "predicted": {
+          "proportional": 0.17902152258110002,
+          "additive": 0.1635356999193489,
+          "power": 0.1539983440093947,
+          "slope": 0.14885876652553473,
+          "context": 0.16045193105355518
+        },
+        "gap_interval": [
+          -0.178144,
+          0.00885
+        ]
+      },
+      "experienced": {
+        "fights": 41,
+        "cards": 25,
+        "wins": 8,
+        "observed": 0.1951219512195122,
+        "win_rate_interval": [
+          0.071429,
+          0.333511
+        ],
+        "predicted": {
+          "proportional": 0.20284152927809715,
+          "additive": 0.1882999925085522,
+          "power": 0.1797774304323347,
+          "slope": 0.17289615572981984,
+          "context": 0.16569433430881164
+        },
+        "gap_interval": [
+          -0.138702,
+          0.143319
+        ]
+      },
+      "spread_below_2pp": {
+        "fights": 61,
+        "cards": 29,
+        "wins": 10,
+        "observed": 0.16393442622950818,
+        "win_rate_interval": [
+          0.079365,
+          0.263158
+        ],
+        "predicted": {
+          "proportional": 0.18915948172270466,
+          "additive": 0.17413693166429864,
+          "power": 0.16506822040749022,
+          "slope": 0.15884166649777354,
+          "context": 0.16065322150032624
+        },
+        "gap_interval": [
+          -0.112095,
+          0.076835
+        ]
+      },
+      "spread_at_least_2pp": {
+        "fights": 18,
+        "cards": 14,
+        "wins": 1,
+        "observed": 0.05555555555555555,
+        "win_rate_interval": [
+          0.0,
+          0.2
+        ],
+        "predicted": {
+          "proportional": 0.19892178741104435,
+          "additive": 0.18401685879242674,
+          "power": 0.17520279306810085,
+          "slope": 0.1697796586960415,
+          "context": 0.17171080973202624
+        },
+        "gap_interval": [
+          -0.212637,
+          0.007544
+        ]
+      }
+    },
+    "original_selections": {
+      "fights": 23,
+      "cards": 20,
+      "wins": 5,
+      "observed": 0.21739130434782608,
+      "win_rate_interval": [
+        0.08,
+        0.4
+      ],
+      "predicted": {
+        "proportional": 0.16721081554196585,
+        "additive": 0.15098280544278336,
+        "power": 0.14067516975223218,
+        "slope": 0.13850650301362794,
+        "context": 0.13805806137393511
+      },
+      "gap_interval": [
+        -0.101218,
+        0.242178
+      ]
+    },
+    "by_selected_book": {
+      "BetMGM": {
+        "fights": 4,
+        "cards": 4,
+        "wins": 0,
+        "observed": 0.0,
+        "win_rate_interval": null,
+        "predicted": {
+          "proportional": 0.15209030758234324,
+          "additive": 0.1354102505439085,
+          "power": 0.12503455253493895,
+          "slope": 0.12052310751358254,
+          "context": 0.1228224585859905
+        },
+        "gap_interval": [
+          -0.174028,
+          -0.130644
+        ]
+      },
+      "BetOnline.ag": {
+        "fights": 10,
+        "cards": 10,
+        "wins": 2,
+        "observed": 0.2,
+        "win_rate_interval": [
+          0.0,
+          0.5
+        ],
+        "predicted": {
+          "proportional": 0.18675944698248687,
+          "additive": 0.17134053704613028,
+          "power": 0.1616954940118084,
+          "slope": 0.15961954837329612,
+          "context": 0.1588505678378842
+        },
+        "gap_interval": [
+          -0.216317,
+          0.319422
+        ]
+      },
+      "BetRivers": {
+        "fights": 5,
+        "cards": 5,
+        "wins": 2,
+        "observed": 0.4,
+        "win_rate_interval": [
+          0.0,
+          0.8
+        ],
+        "predicted": {
+          "proportional": 0.17584586321143975,
+          "additive": 0.1606724283975803,
+          "power": 0.15128821827524605,
+          "slope": 0.14669950140033067,
+          "context": 0.14162295980267833
+        },
+        "gap_interval": [
+          -0.189534,
+          0.637842
+        ]
+      },
+      "BetUS": {
+        "fights": 1,
+        "cards": 1,
+        "wins": 0,
+        "observed": 0.0,
+        "win_rate_interval": null,
+        "predicted": {
+          "proportional": 0.15044514570365453,
+          "additive": 0.13267946857184865,
+          "power": 0.12149566702179526,
+          "slope": 0.11867760447071543,
+          "context": 0.11261472017369668
+        },
+        "gap_interval": null
+      },
+      "DraftKings": {
+        "fights": 3,
+        "cards": 3,
+        "wins": 1,
+        "observed": 0.3333333333333333,
+        "win_rate_interval": [
+          0.0,
+          1.0
+        ],
+        "predicted": {
+          "proportional": 0.1134061985167063,
+          "additive": 0.09383884732911003,
+          "power": 0.08016633188182483,
+          "slope": 0.08506218135126076,
+          "context": 0.09160345989687167
+        },
+        "gap_interval": [
+          -0.133418,
+          0.873318
+        ]
+      }
+    },
+    "years": {
+      "2025": {
+        "fights": 97,
+        "longshots": {
+          "fights": 18,
+          "cards": 9,
+          "wins": 1,
+          "observed": 0.05555555555555555,
+          "win_rate_interval": [
+            0.0,
+            0.176471
+          ],
+          "predicted": {
+            "proportional": 0.20826091179466383,
+            "additive": 0.1938207182788635,
+            "power": 0.18535611148065653,
+            "slope": 0.18393775224699696,
+            "context": 0.18701440500565747
+          },
+          "gap_interval": [
+            -0.219039,
+            -0.014756
+          ]
+        },
+        "methods": {
+          "proportional": {
+            "log_loss": 0.6010713683314999,
+            "difference_interval": null,
+            "brier": 0.20740933287500585,
+            "bets": 5,
+            "wins": 0,
+            "cards": 5,
+            "roi": -1.0,
+            "roi_interval": null,
+            "roi_without_largest_payout": null
+          },
+          "additive": {
+            "log_loss": 0.5995700236603115,
+            "difference_interval": [
+              -0.005512,
+              0.002343
+            ],
+            "brier": 0.20702156931335824,
+            "bets": 0,
+            "wins": 0,
+            "cards": 0,
+            "roi": null,
+            "roi_interval": null,
+            "roi_without_largest_payout": null
+          },
+          "power": {
+            "log_loss": 0.5987727620141198,
+            "difference_interval": [
+              -0.00851,
+              0.003666
+            ],
+            "brier": 0.2068497731403931,
+            "bets": 0,
+            "wins": 0,
+            "cards": 0,
+            "roi": null,
+            "roi_interval": null,
+            "roi_without_largest_payout": null
+          },
+          "slope": {
+            "log_loss": 0.5992953719152335,
+            "difference_interval": [
+              -0.010286,
+              0.006494
+            ],
+            "brier": 0.20701711133625836,
+            "bets": 0,
+            "wins": 0,
+            "cards": 0,
+            "roi": null,
+            "roi_interval": null,
+            "roi_without_largest_payout": null
+          },
+          "context": {
+            "log_loss": 0.6018034923111569,
+            "difference_interval": [
+              -0.010813,
+              0.012725
+            ],
+            "brier": 0.20856380154438137,
+            "bets": 17,
+            "wins": 8,
+            "cards": 8,
+            "roi": -0.04411764705882353,
+            "roi_interval": [
+              -0.631693,
+              0.655385
+            ],
+            "roi_without_largest_payout": -0.165625
+          }
+        }
+      },
+      "2026": {
+        "fights": 290,
+        "longshots": {
+          "fights": 61,
+          "cards": 23,
+          "wins": 10,
+          "observed": 0.16393442622950818,
+          "win_rate_interval": [
+            0.079365,
+            0.267857
+          ],
+          "predicted": {
+            "proportional": 0.18640367452753828,
+            "additive": 0.17124398952075992,
+            "power": 0.16207215923657217,
+            "slope": 0.1546638684007703,
+            "context": 0.15613740650154978
+          },
+          "gap_interval": [
+            -0.110547,
+            0.085233
+          ]
+        },
+        "methods": {
+          "proportional": {
+            "log_loss": 0.6286195532664047,
+            "difference_interval": null,
+            "brier": 0.21842370462779698,
+            "bets": 18,
+            "wins": 5,
+            "cards": 15,
+            "roi": 1.1527777777777777,
+            "roi_interval": [
+              -0.407576,
+              3.147292
+            ],
+            "roi_without_largest_payout": 0.5147058823529411
+          },
+          "additive": {
+            "log_loss": 0.6306290288406273,
+            "difference_interval": [
+              -0.001126,
+              0.005577
+            ],
+            "brier": 0.21889150912518077,
+            "bets": 0,
+            "wins": 0,
+            "cards": 0,
+            "roi": null,
+            "roi_interval": null,
+            "roi_without_largest_payout": null
+          },
+          "power": {
+            "log_loss": 0.6324972080752784,
+            "difference_interval": [
+              -0.001481,
+              0.010065
+            ],
+            "brier": 0.21926679806140228,
+            "bets": 0,
+            "wins": 0,
+            "cards": 0,
+            "roi": null,
+            "roi_interval": null,
+            "roi_without_largest_payout": null
+          },
+          "slope": {
+            "log_loss": 0.6332055962039207,
+            "difference_interval": [
+              -0.002395,
+              0.012167
+            ],
+            "brier": 0.21971266289882088,
+            "bets": 2,
+            "wins": 2,
+            "cards": 2,
+            "roi": 0.46499999999999997,
+            "roi_interval": [
+              0.43,
+              0.5
+            ],
+            "roi_without_largest_payout": 0.42999999999999994
+          },
+          "context": {
+            "log_loss": 0.6359384807651663,
+            "difference_interval": [
+              -0.00154,
+              0.016739
+            ],
+            "brier": 0.2207042253377028,
+            "bets": 17,
+            "wins": 10,
+            "cards": 14,
+            "roi": 0.23294117647058823,
+            "roi_interval": [
+              -0.342857,
+              0.776703
+            ],
+            "roi_without_largest_payout": 0.0975
+          }
+        }
+      }
+    }
+  },
+  "hours_72_max_age_24": {
+    "archive": 958,
+    "extended": 959,
+    "daily": 370,
+    "daily_added": 298,
+    "total": 1256,
+    "all_longshots": {
+      "fights": 188,
+      "cards": 115,
+      "wins": 28,
+      "observed": 0.14893617021276595,
+      "win_rate_interval": [
+        0.099476,
+        0.19898
+      ],
+      "predicted": {
+        "proportional": 0.19445991685400102,
+        "additive": 0.1795256538648573,
+        "power": 0.17064418489005612
+      },
+      "gap_interval": [
+        -0.095062,
+        0.004638
+      ]
+    },
+    "extra_added": 0,
+    "market_bands": {
+      "0-0.15": {
+        "fights": 26,
+        "wins": 4,
+        "market": 0.1230342542770503,
+        "observed": 0.15384615384615385,
+        "gap_interval": [
+          -0.088326,
+          0.192135
+        ],
+        "additive": 0.10562136542295972,
+        "power": 0.09419392711875901
+      },
+      "0.15-0.25": {
+        "fights": 172,
+        "wins": 24,
+        "market": 0.20560296634989328,
+        "observed": 0.13953488372093023,
+        "gap_interval": [
+          -0.11409,
+          -0.015005
+        ],
+        "additive": 0.19135821358844946,
+        "power": 0.18308680874492098
+      },
+      "0.25-0.35": {
+        "fights": 372,
+        "wins": 111,
+        "market": 0.3029053295918693,
+        "observed": 0.29838709677419356,
+        "gap_interval": [
+          -0.048003,
+          0.041689
+        ],
+        "additive": 0.2932418744639756,
+        "power": 0.28801496104295715
+      },
+      "0.35-0.5": {
+        "fights": 686,
+        "wins": 290,
+        "market": 0.42237349818004744,
+        "observed": 0.4227405247813411,
+        "gap_interval": [
+          -0.038479,
+          0.038238
+        ],
+        "additive": 0.41855381698923216,
+        "power": 0.41655987055218013
+      },
+      "0-0.25": {
+        "fights": 198,
+        "wins": 28,
+        "market": 0.19476061021911587,
+        "observed": 0.1414141414141414,
+        "gap_interval": [
+          -0.099213,
+          -0.005554
+        ],
+        "additive": 0.18009983958692052,
+        "power": 0.17141400610714214
+      }
+    },
+    "later": {
+      "fights": 755,
+      "cards": 114,
+      "dates": [
+        "2024-01-13",
+        "2026-12-12"
+      ],
+      "methods": {
+        "proportional": {
+          "log_loss": 0.6136505136458738,
+          "difference_interval": null,
+          "brier": 0.21258732260934343,
+          "bets": 39,
+          "wins": 5,
+          "cards": 31,
+          "roi": -0.17282051282051283,
+          "roi_interval": [
+            -0.845238,
+            0.647716
+          ],
+          "roi_without_largest_payout": -0.34842105263157896
+        },
+        "additive": {
+          "log_loss": 0.6132276839286758,
+          "difference_interval": [
+            -0.001977,
+            0.00114
+          ],
+          "brier": 0.21242146595558656,
+          "bets": 4,
+          "wins": 1,
+          "cards": 4,
+          "roi": 0.625,
+          "roi_interval": [
+            -1.0,
+            3.875
+          ],
+          "roi_without_largest_payout": -1.0
+        },
+        "power": {
+          "log_loss": 0.613273928227376,
+          "difference_interval": [
+            -0.002895,
+            0.002224
+          ],
+          "brier": 0.21239889765532166,
+          "bets": 1,
+          "wins": 0,
+          "cards": 1,
+          "roi": -1.0,
+          "roi_interval": null,
+          "roi_without_largest_payout": null
+        },
+        "slope": {
+          "log_loss": 0.6137848193022053,
+          "difference_interval": [
+            -0.003801,
+            0.004027
+          ],
+          "brier": 0.2126968524760468,
+          "bets": 0,
+          "wins": 0,
+          "cards": 0,
+          "roi": null,
+          "roi_interval": null,
+          "roi_without_largest_payout": null
+        },
+        "context": {
+          "log_loss": 0.6149762267162783,
+          "difference_interval": [
+            -0.004112,
+            0.006635
+          ],
+          "brier": 0.21333342712616493,
+          "bets": 4,
+          "wins": 0,
+          "cards": 4,
+          "roi": -1.0,
+          "roi_interval": null,
+          "roi_without_largest_payout": null
+        }
+      },
+      "probability_bands": {
+        "(-0.001, 0.1]": {
+          "fights": 2,
+          "cards": 2,
+          "wins": 1,
+          "observed": 0.5,
+          "win_rate_interval": [
+            0.0,
+            1.0
+          ],
+          "predicted": {
+            "proportional": 0.08608745082814231,
+            "additive": 0.06506277421168773,
+            "power": 0.049201714989267814,
+            "slope": 0.05871927422024839,
+            "context": 0.05524964229274788
+          },
+          "gap_interval": [
+            -0.077351,
+            0.905176
+          ]
+        },
+        "(0.1, 0.15]": {
+          "fights": 14,
+          "cards": 12,
+          "wins": 2,
+          "observed": 0.14285714285714285,
+          "win_rate_interval": [
+            0.0,
+            0.357143
+          ],
+          "predicted": {
+            "proportional": 0.12867980537390647,
+            "additive": 0.11117922841013805,
+            "power": 0.09986396459472183,
+            "slope": 0.09748181430204875,
+            "context": 0.09357626643816357
+          },
+          "gap_interval": [
+            -0.128536,
+            0.226333
+          ]
+        },
+        "(0.15, 0.2]": {
+          "fights": 48,
+          "cards": 36,
+          "wins": 8,
+          "observed": 0.16666666666666666,
+          "win_rate_interval": [
+            0.069767,
+            0.266667
+          ],
+          "predicted": {
+            "proportional": 0.1779569618660987,
+            "additive": 0.16205745358883053,
+            "power": 0.15251758600693308,
+            "slope": 0.14443054598604685,
+            "context": 0.1421458076248435
+          },
+          "gap_interval": [
+            -0.105984,
+            0.088728
+          ]
+        },
+        "(0.2, 0.25]": {
+          "fights": 62,
+          "cards": 49,
+          "wins": 7,
+          "observed": 0.11290322580645161,
+          "win_rate_interval": [
+            0.044776,
+            0.20339
+          ],
+          "predicted": {
+            "proportional": 0.22540382180029256,
+            "additive": 0.21183917164804072,
+            "power": 0.2041159491890517,
+            "slope": 0.19247004891595093,
+            "context": 0.18554772139877385
+          },
+          "gap_interval": [
+            -0.180762,
+            -0.022644
+          ]
+        },
+        "(0.25, 0.35]": {
+          "fights": 225,
+          "cards": 90,
+          "wins": 69,
+          "observed": 0.30666666666666664,
+          "win_rate_interval": [
+            0.246635,
+            0.367442
+          ],
+          "predicted": {
+            "proportional": 0.3011724383460776,
+            "additive": 0.29142978357211785,
+            "power": 0.28615469020123785,
+            "slope": 0.2730120938481499,
+            "context": 0.2682200097772389
+          },
+          "gap_interval": [
+            -0.054276,
+            0.064477
+          ]
+        },
+        "(0.35, 0.5]": {
+          "fights": 254,
+          "cards": 97,
+          "wins": 107,
+          "observed": 0.421259842519685,
+          "win_rate_interval": [
+            0.359848,
+            0.483019
+          ],
+          "predicted": {
+            "proportional": 0.41192540384941684,
+            "additive": 0.40757608729781414,
+            "power": 0.4053008052875458,
+            "slope": 0.39841714732257355,
+            "context": 0.3861473294364578
+          },
+          "gap_interval": [
+            -0.051133,
+            0.071115
+          ]
+        },
+        "(0.5, 1.0]": {
+          "fights": 150,
+          "cards": 82,
+          "wins": 82,
+          "observed": 0.5466666666666666,
+          "win_rate_interval": [
+            0.470578,
+            0.622655
+          ],
+          "predicted": {
+            "proportional": 0.5780901091456115,
+            "additive": 0.5821562885720145,
+            "power": 0.5843154187043527,
+            "slope": 0.5897572012448999,
+            "context": 0.5722941962088302
+          },
+          "gap_interval": [
+            -0.105824,
+            0.041983
+          ]
+        }
+      },
+      "longshots": {
+        "fights": 126,
+        "cards": 69,
+        "wins": 18,
+        "observed": 0.14285714285714285,
+        "win_rate_interval": [
+          0.089549,
+          0.20354
+        ],
+        "predicted": {
+          "proportional": 0.19437034363557026,
+          "additive": 0.17936048540164837,
+          "power": 0.17041691993935423,
+          "slope": 0.1614920094348285,
+          "context": 0.15672638497965283
+        },
+        "gap_interval": [
+          -0.106267,
+          0.010334
+        ]
+      },
+      "by_longshot_book": {
+        "BetMGM": {
+          "fights": 23,
+          "cards": 18,
+          "wins": 6,
+          "observed": 0.2608695652173913,
+          "win_rate_interval": [
+            0.1,
+            0.4
+          ],
+          "predicted": {
+            "proportional": 0.18972479823224148,
+            "additive": 0.17497251896434338,
+            "power": 0.16621123551836028,
+            "slope": 0.1568144040778741,
+            "context": 0.16505061740794935
+          },
+          "gap_interval": [
+            -0.088149,
+            0.212077
+          ]
+        },
+        "BetOnline.ag": {
+          "fights": 13,
+          "cards": 13,
+          "wins": 2,
+          "observed": 0.15384615384615385,
+          "win_rate_interval": [
+            0.0,
+            0.384615
+          ],
+          "predicted": {
+            "proportional": 0.19994014126889478,
+            "additive": 0.1849987218723794,
+            "power": 0.17619986998099688,
+            "slope": 0.16456076372902662,
+            "context": 0.16948584026970925
+          },
+          "gap_interval": [
+            -0.203827,
+            0.18321
+          ]
+        },
+        "BetRivers": {
+          "fights": 27,
+          "cards": 24,
+          "wins": 4,
+          "observed": 0.14814814814814814,
+          "win_rate_interval": [
+            0.034483,
+            0.296296
+          ],
+          "predicted": {
+            "proportional": 0.18762934511313192,
+            "additive": 0.17249260630605023,
+            "power": 0.1633393775383148,
+            "slope": 0.15493259192068193,
+            "context": 0.14924384195957238
+          },
+          "gap_interval": [
+            -0.152595,
+            0.103125
+          ]
+        },
+        "BetUS": {
+          "fights": 1,
+          "cards": 1,
+          "wins": 0,
+          "observed": 0.0,
+          "win_rate_interval": null,
+          "predicted": {
+            "proportional": 0.23638340856548457,
+            "additive": 0.22375146415051328,
+            "power": 0.21664803202230853,
+            "slope": 0.2013433637688435,
+            "context": 0.194010618989458
+          },
+          "gap_interval": null
+        },
+        "BetWay": {
+          "fights": 5,
+          "cards": 5,
+          "wins": 0,
+          "observed": 0.0,
+          "win_rate_interval": null,
+          "predicted": {
+            "proportional": 0.2050172639217176,
+            "additive": 0.1898442633961102,
+            "power": 0.18094942732804853,
+            "slope": 0.17229303749069153,
+            "context": 0.16724146500688958
+          },
+          "gap_interval": [
+            -0.22781,
+            -0.188498
+          ]
+        },
+        "Caesars": {
+          "fights": 21,
+          "cards": 19,
+          "wins": 2,
+          "observed": 0.09523809523809523,
+          "win_rate_interval": [
+            0.0,
+            0.227273
+          ],
+          "predicted": {
+            "proportional": 0.19705884658888978,
+            "additive": 0.18208036047581005,
+            "power": 0.17321869119180638,
+            "slope": 0.1644432083981338,
+            "context": 0.14539093699215366
+          },
+          "gap_interval": [
+            -0.205588,
+            0.032753
+          ]
+        },
+        "DraftKings": {
+          "fights": 30,
+          "cards": 21,
+          "wins": 3,
+          "observed": 0.1,
+          "win_rate_interval": [
+            0.0,
+            0.206897
+          ],
+          "predicted": {
+            "proportional": 0.1914480420113719,
+            "additive": 0.17586309170130923,
+            "power": 0.1664768773118739,
+            "slope": 0.1594900147055724,
+            "context": 0.1502919264670421
+          },
+          "gap_interval": [
+            -0.194355,
+            0.019157
+          ]
+        },
+        "FanDuel": {
+          "fights": 4,
+          "cards": 4,
+          "wins": 1,
+          "observed": 0.25,
+          "win_rate_interval": [
+            0.0,
+            0.75
+          ],
+          "predicted": {
+            "proportional": 0.215855043362905,
+            "additive": 0.20286653027558657,
+            "power": 0.195455410442479,
+            "slope": 0.1828841381796668,
+            "context": 0.19287475698839635
+          },
+          "gap_interval": [
+            -0.238597,
+            0.52359
+          ]
+        },
+        "Unibet": {
+          "fights": 2,
+          "cards": 2,
+          "wins": 0,
+          "observed": 0.0,
+          "win_rate_interval": null,
+          "predicted": {
+            "proportional": 0.22760592192828477,
+            "additive": 0.21437512327940547,
+            "power": 0.2068981736661349,
+            "slope": 0.19321953159628866,
+            "context": 0.17738810390738186
+          },
+          "gap_interval": [
+            -0.232155,
+            -0.223057
+          ]
+        }
+      },
+      "longshot_subgroups": {
+        "low_experience": {
+          "fights": 60,
+          "cards": 45,
+          "wins": 6,
+          "observed": 0.1,
+          "win_rate_interval": [
+            0.034483,
+            0.175439
+          ],
+          "predicted": {
+            "proportional": 0.1902120722942494,
+            "additive": 0.17503480857118478,
+            "power": 0.16589456958640997,
+            "slope": 0.15730615986121513,
+            "context": 0.14467106875866284
+          },
+          "gap_interval": [
+            -0.158346,
+            -0.013544
+          ]
+        },
+        "experienced": {
+          "fights": 66,
+          "cards": 49,
+          "wins": 12,
+          "observed": 0.18181818181818182,
+          "win_rate_interval": [
+            0.09375,
+            0.276923
+          ],
+          "predicted": {
+            "proportional": 0.19815059030949825,
+            "additive": 0.1832929188838881,
+            "power": 0.17452814753293994,
+            "slope": 0.16529732722902243,
+            "context": 0.1676857633623709
+          },
+          "gap_interval": [
+            -0.105657,
+            0.080139
+          ]
+        },
+        "spread_below_2pp": {
+          "fights": 100,
+          "cards": 61,
+          "wins": 15,
+          "observed": 0.15,
+          "win_rate_interval": [
+            0.089103,
+            0.21507
+          ],
+          "predicted": {
+            "proportional": 0.19438782589690656,
+            "additive": 0.17943748757166106,
+            "power": 0.17052075287389537,
+            "slope": 0.16166039865968768,
+            "context": 0.1579031571400246
+          },
+          "gap_interval": [
+            -0.106672,
+            0.020586
+          ]
+        },
+        "spread_at_least_2pp": {
+          "fights": 26,
+          "cards": 24,
+          "wins": 3,
+          "observed": 0.11538461538461539,
+          "win_rate_interval": [
+            0.0,
+            0.285714
+          ],
+          "predicted": {
+            "proportional": 0.1943031041688921,
+            "additive": 0.17906432320929194,
+            "power": 0.1700175624988113,
+            "slope": 0.1608443585699854,
+            "context": 0.15220033820899204
+          },
+          "gap_interval": [
+            -0.200981,
+            0.097765
+          ]
+        }
+      },
+      "original_selections": {
+        "fights": 39,
+        "cards": 31,
+        "wins": 5,
+        "observed": 0.1282051282051282,
+        "win_rate_interval": [
+          0.025,
+          0.250145
+        ],
+        "predicted": {
+          "proportional": 0.20163479705757972,
+          "additive": 0.1868915568951983,
+          "power": 0.17811620518511417,
+          "slope": 0.1687932937051058,
+          "context": 0.16140683452295665
+        },
+        "gap_interval": [
+          -0.186392,
+          0.055025
+        ]
+      },
+      "by_selected_book": {
+        "BetMGM": {
+          "fights": 4,
+          "cards": 4,
+          "wins": 1,
+          "observed": 0.25,
+          "win_rate_interval": [
+            0.0,
+            0.75
+          ],
+          "predicted": {
+            "proportional": 0.17111597242936466,
+            "additive": 0.15557290975489146,
+            "power": 0.14606985684425605,
+            "slope": 0.13675483406246872,
+            "context": 0.1436346451515419
+          },
+          "gap_interval": [
+            -0.207552,
+            0.581394
+          ]
+        },
+        "BetOnline.ag": {
+          "fights": 4,
+          "cards": 4,
+          "wins": 1,
+          "observed": 0.25,
+          "win_rate_interval": [
+            0.0,
+            0.75
+          ],
+          "predicted": {
+            "proportional": 0.20166435224357038,
+            "additive": 0.18663898410060695,
+            "power": 0.17773664916324855,
+            "slope": 0.1666741820641255,
+            "context": 0.17612107042128644
+          },
+          "gap_interval": [
+            -0.245263,
+            0.56447
+          ]
+        },
+        "BetRivers": {
+          "fights": 9,
+          "cards": 8,
+          "wins": 0,
+          "observed": 0.0,
+          "win_rate_interval": null,
+          "predicted": {
+            "proportional": 0.18817392445055656,
+            "additive": 0.1730882512194744,
+            "power": 0.1639249405061038,
+            "slope": 0.15478031177071017,
+            "context": 0.1481462273801172
+          },
+          "gap_interval": [
+            -0.225384,
+            -0.144695
+          ]
+        },
+        "BetWay": {
+          "fights": 3,
+          "cards": 3,
+          "wins": 0,
+          "observed": 0.0,
+          "win_rate_interval": null,
+          "predicted": {
+            "proportional": 0.26693878723395714,
+            "additive": 0.2553773124570377,
+            "power": 0.24899779423510845,
+            "slope": 0.23848376210012867,
+            "context": 0.22929471318352312
+          },
+          "gap_interval": [
+            -0.293532,
+            -0.244493
+          ]
+        },
+        "Caesars": {
+          "fights": 11,
+          "cards": 10,
+          "wins": 2,
+          "observed": 0.18181818181818182,
+          "win_rate_interval": [
+            0.0,
+            0.4
+          ],
+          "predicted": {
+            "proportional": 0.20766411888408615,
+            "additive": 0.19281231912317603,
+            "power": 0.18405007588762715,
+            "slope": 0.1750039944194236,
+            "context": 0.15546294915329428
+          },
+          "gap_interval": [
+            -0.226894,
+            0.19711
+          ]
+        },
+        "DraftKings": {
+          "fights": 6,
+          "cards": 6,
+          "wins": 1,
+          "observed": 0.16666666666666666,
+          "win_rate_interval": [
+            0.0,
+            0.5
+          ],
+          "predicted": {
+            "proportional": 0.1819016665506128,
+            "additive": 0.16581803486769567,
+            "power": 0.15610180421496275,
+            "slope": 0.14997704714635354,
+            "context": 0.1396945334074732
+          },
+          "gap_interval": [
+            -0.206529,
+            0.337965
+          ]
+        },
+        "FanDuel": {
+          "fights": 1,
+          "cards": 1,
+          "wins": 0,
+          "observed": 0.0,
+          "win_rate_interval": null,
+          "predicted": {
+            "proportional": 0.279481653458119,
+            "additive": 0.26990330977408644,
+            "power": 0.2647792065156775,
+            "slope": 0.24734042167212603,
+            "context": 0.27393507326793487
+          },
+          "gap_interval": null
+        },
+        "Unibet": {
+          "fights": 1,
+          "cards": 1,
+          "wins": 0,
+          "observed": 0.0,
+          "win_rate_interval": null,
+          "predicted": {
+            "proportional": 0.22305714431024393,
+            "additive": 0.21024991580915958,
+            "power": 0.20304726435982176,
+            "slope": 0.18850165459206447,
+            "context": 0.17244878373336048
+          },
+          "gap_interval": null
+        }
+      },
+      "years": {
+        "2024": {
+          "fights": 235,
+          "longshots": {
+            "fights": 37,
+            "cards": 21,
+            "wins": 4,
+            "observed": 0.10810810810810811,
+            "win_rate_interval": [
+              0.026316,
+              0.210526
+            ],
+            "predicted": {
+              "proportional": 0.19581355830545522,
+              "additive": 0.18103224714986663,
+              "power": 0.1722939397139191,
+              "slope": 0.16741573647068414,
+              "context": 0.16151923638939203
+            },
+            "gap_interval": [
+              -0.173983,
+              0.015937
+            ]
+          },
+          "methods": {
+            "proportional": {
+              "log_loss": 0.6001547064319139,
+              "difference_interval": null,
+              "brier": 0.20672371917760263,
+              "bets": 8,
+              "wins": 0,
+              "cards": 8,
+              "roi": -1.0,
+              "roi_interval": null,
+              "roi_without_largest_payout": null
+            },
+            "additive": {
+              "log_loss": 0.5983663454764796,
+              "difference_interval": [
+                -0.00373,
+                0.000212
+              ],
+              "brier": 0.2061288914347907,
+              "bets": 3,
+              "wins": 0,
+              "cards": 3,
+              "roi": -1.0,
+              "roi_interval": null,
+              "roi_without_largest_payout": null
+            },
+            "power": {
+              "log_loss": 0.5974759118758911,
+              "difference_interval": [
+                -0.00572,
+                0.000454
+              ],
+              "brier": 0.20585599260101797,
+              "bets": 1,
+              "wins": 0,
+              "cards": 1,
+              "roi": -1.0,
+              "roi_interval": null,
+              "roi_without_largest_payout": null
+            },
+            "slope": {
+              "log_loss": 0.5970397035702214,
+              "difference_interval": [
+                -0.007559,
+                0.001699
+              ],
+              "brier": 0.20568890434447676,
+              "bets": 0,
+              "wins": 0,
+              "cards": 0,
+              "roi": null,
+              "roi_interval": null,
+              "roi_without_largest_payout": null
+            },
+            "context": {
+              "log_loss": 0.5931060607193043,
+              "difference_interval": [
+                -0.014181,
+                0.000343
+              ],
+              "brier": 0.20420550085404476,
+              "bets": 0,
+              "wins": 0,
+              "cards": 0,
+              "roi": null,
+              "roi_interval": null,
+              "roi_without_largest_payout": null
+            }
+          }
+        },
+        "2025": {
+          "fights": 206,
+          "longshots": {
+            "fights": 32,
+            "cards": 24,
+            "wins": 4,
+            "observed": 0.125,
+            "win_rate_interval": [
+              0.030281,
+              0.242424
+            ],
+            "predicted": {
+              "proportional": 0.20651504061329506,
+              "additive": 0.1920336644538812,
+              "power": 0.183582450735211,
+              "slope": 0.17204984764218828,
+              "context": 0.1638132013404977
+            },
+            "gap_interval": [
+              -0.179396,
+              0.03702
+            ]
+          },
+          "methods": {
+            "proportional": {
+              "log_loss": 0.6063808475145914,
+              "difference_interval": null,
+              "brier": 0.20957135577182365,
+              "bets": 13,
+              "wins": 1,
+              "cards": 10,
+              "roi": -0.5,
+              "roi_interval": [
+                -1.0,
+                0.772727
+              ],
+              "roi_without_largest_payout": -1.0
+            },
+            "additive": {
+              "log_loss": 0.6049765260972672,
+              "difference_interval": [
+                -0.003862,
+                0.00123
+              ],
+              "brier": 0.20914580261062485,
+              "bets": 0,
+              "wins": 0,
+              "cards": 0,
+              "roi": null,
+              "roi_interval": null,
+              "roi_without_largest_payout": null
+            },
+            "power": {
+              "log_loss": 0.6042995213114355,
+              "difference_interval": [
+                -0.005932,
+                0.002076
+              ],
+              "brier": 0.2089588707652563,
+              "bets": 0,
+              "wins": 0,
+              "cards": 0,
+              "roi": null,
+              "roi_interval": null,
+              "roi_without_largest_payout": null
+            },
+            "slope": {
+              "log_loss": 0.6042529518232057,
+              "difference_interval": [
+                -0.009093,
+                0.005224
+              ],
+              "brier": 0.2090913900065897,
+              "bets": 0,
+              "wins": 0,
+              "cards": 0,
+              "roi": null,
+              "roi_interval": null,
+              "roi_without_largest_payout": null
+            },
+            "context": {
+              "log_loss": 0.6067643312886153,
+              "difference_interval": [
+                -0.012222,
+                0.013612
+              ],
+              "brier": 0.2101801166320946,
+              "bets": 1,
+              "wins": 0,
+              "cards": 1,
+              "roi": -1.0,
+              "roi_interval": null,
+              "roi_without_largest_payout": null
+            }
+          }
+        },
+        "2026": {
+          "fights": 314,
+          "longshots": {
+            "fights": 57,
+            "cards": 24,
+            "wins": 10,
+            "observed": 0.17543859649122806,
+            "win_rate_interval": [
+              0.087719,
+              0.276625
+            ],
+            "predicted": {
+              "proportional": 0.18661544458165907,
+              "additive": 0.17116053953576196,
+              "power": 0.16180732841082238,
+              "slope": 0.15171957569865002,
+              "context": 0.14963667224794425
+            },
+            "gap_interval": [
+              -0.100777,
+              0.091111
+            ]
+          },
+          "methods": {
+            "proportional": {
+              "log_loss": 0.6285201503284364,
+              "difference_interval": null,
+              "brier": 0.21895431616026115,
+              "bets": 18,
+              "wins": 4,
+              "cards": 13,
+              "roi": 0.4311111111111111,
+              "roi_interval": [
+                -1.0,
+                2.04642
+              ],
+              "roi_without_largest_payout": 0.07411764705882351
+            },
+            "additive": {
+              "log_loss": 0.6297632031947148,
+              "difference_interval": [
+                -0.001747,
+                0.004293
+              ],
+              "brier": 0.21927987889013795,
+              "bets": 1,
+              "wins": 1,
+              "cards": 1,
+              "roi": 5.5,
+              "roi_interval": null,
+              "roi_without_largest_payout": null
+            },
+            "power": {
+              "log_loss": 0.630984952645474,
+              "difference_interval": [
+                -0.002508,
+                0.007687
+              ],
+              "brier": 0.2195524907353052,
+              "bets": 0,
+              "wins": 0,
+              "cards": 0,
+              "roi": null,
+              "roi_interval": null,
+              "roi_without_largest_payout": null
+            },
+            "slope": {
+              "log_loss": 0.6325703826706452,
+              "difference_interval": [
+                -0.003306,
+                0.011305
+              ],
+              "brier": 0.2203070215194453,
+              "bets": 0,
+              "wins": 0,
+              "cards": 0,
+              "roi": null,
+              "roi_interval": null,
+              "roi_without_largest_payout": null
+            },
+            "context": {
+              "log_loss": 0.636731447949996,
+              "difference_interval": [
+                0.000655,
+                0.0157
+              ],
+              "brier": 0.22223356927816085,
+              "bets": 3,
+              "wins": 0,
+              "cards": 3,
+              "roi": -1.0,
+              "roi_interval": null,
+              "roi_without_largest_payout": null
+            }
+          }
+        }
+      }
+    }
+  },
+  "hours_24_max_age_168": {
+    "archive": 2366,
+    "extended": 2377,
+    "daily": 490,
+    "daily_added": 141,
+    "total": 2509,
+    "all_longshots": {
+      "fights": 458,
+      "cards": 199,
+      "wins": 61,
+      "observed": 0.1331877729257642,
+      "win_rate_interval": [
+        0.102843,
+        0.164474
+      ],
+      "predicted": {
+        "proportional": 0.1928566737806371,
+        "additive": 0.17811277842839604,
+        "power": 0.1693476331857025
+      },
+      "gap_interval": [
+        -0.090259,
+        -0.028766
+      ]
+    },
+    "extra_added": 2,
+    "market_bands": {
+      "0-0.15": {
+        "fights": 77,
+        "wins": 8,
+        "market": 0.12214988276844665,
+        "observed": 0.1038961038961039,
+        "gap_interval": [
+          -0.081168,
+          0.054276
+        ],
+        "additive": 0.10458235008077363,
+        "power": 0.09303839865782626
+      },
+      "0.15-0.25": {
+        "fights": 390,
+        "wins": 53,
+        "market": 0.20545153399545,
+        "observed": 0.1358974358974359,
+        "gap_interval": [
+          -0.102214,
+          -0.036245
+        ],
+        "additive": 0.19139175276023201,
+        "power": 0.18325508764540438
+      },
+      "0.25-0.35": {
+        "fights": 781,
+        "wins": 228,
+        "market": 0.3042491276803136,
+        "observed": 0.2919334186939821,
+        "gap_interval": [
+          -0.043957,
+          0.020243
+        ],
+        "additive": 0.29460793886318676,
+        "power": 0.28939785284375996
+      },
+      "0.35-0.5": {
+        "fights": 1261,
+        "wins": 504,
+        "market": 0.42118671894358367,
+        "observed": 0.3996827914353688,
+        "gap_interval": [
+          -0.048643,
+          0.004865
+        ],
+        "additive": 0.41736012753775176,
+        "power": 0.4153685869491289
+      },
+      "0-0.25": {
+        "fights": 467,
+        "wins": 61,
+        "market": 0.1917165722299698,
+        "observed": 0.13062098501070663,
+        "gap_interval": [
+          -0.089984,
+          -0.030081
+        ],
+        "additive": 0.17707842512357616,
+        "power": 0.16837995905430475
+      }
+    },
+    "later": {
+      "fights": 1826,
+      "cards": 165,
+      "dates": [
+        "2023-01-14",
+        "2026-12-12"
+      ],
+      "methods": {
+        "proportional": {
+          "log_loss": 0.5928746496035138,
+          "difference_interval": null,
+          "brier": 0.20334067155296437,
+          "bets": 93,
+          "wins": 12,
+          "cards": 67,
+          "roi": -0.20376344086021508,
+          "roi_interval": [
+            -0.677057,
+            0.339302
+          ],
+          "roi_without_largest_payout": -0.3364130434782609
+        },
+        "additive": {
+          "log_loss": 0.5915800134553263,
+          "difference_interval": [
+            -0.002247,
+            -0.000307
+          ],
+          "brier": 0.20290430947937854,
+          "bets": 21,
+          "wins": 2,
+          "cards": 17,
+          "roi": -0.5595238095238095,
+          "roi_interval": [
+            -1.0,
+            0.147727
+          ],
+          "roi_without_largest_payout": -0.875
+        },
+        "power": {
+          "log_loss": 0.5910751503587829,
+          "difference_interval": [
+            -0.003357,
+            -0.000171
+          ],
+          "brier": 0.20273405103505923,
+          "bets": 16,
+          "wins": 0,
+          "cards": 13,
+          "roi": -1.0,
+          "roi_interval": null,
+          "roi_without_largest_payout": null
+        },
+        "slope": {
+          "log_loss": 0.5906913892739521,
+          "difference_interval": [
+            -0.005164,
+            0.000816
+          ],
+          "brier": 0.20264019310876777,
+          "bets": 16,
+          "wins": 2,
+          "cards": 14,
+          "roi": -0.816875,
+          "roi_interval": [
+            -1.0,
+            -0.523333
+          ],
+          "roi_without_largest_payout": -0.9046666666666667
+        },
+        "context": {
+          "log_loss": 0.5924811271757523,
+          "difference_interval": [
+            -0.003853,
+            0.003008
+          ],
+          "brier": 0.20342570707101007,
+          "bets": 121,
+          "wins": 54,
+          "cards": 75,
+          "roi": -0.1848881818181818,
+          "roi_interval": [
+            -0.355131,
+            -0.006325
+          ],
+          "roi_without_largest_payout": -0.20309558333333333
+        }
+      },
+      "probability_bands": {
+        "(-0.001, 0.1]": {
+          "fights": 10,
+          "cards": 10,
+          "wins": 1,
+          "observed": 0.1,
+          "win_rate_interval": [
+            0.0,
+            0.3
+          ],
+          "predicted": {
+            "proportional": 0.0857938123647047,
+            "additive": 0.06632495595850321,
+            "power": 0.05204432477469403,
+            "slope": 0.05586418788692027,
+            "context": 0.05636966723406658
+          },
+          "gap_interval": [
+            -0.089277,
+            0.215819
+          ]
+        },
+        "(0.1, 0.15]": {
+          "fights": 51,
+          "cards": 42,
+          "wins": 4,
+          "observed": 0.0784313725490196,
+          "win_rate_interval": [
+            0.018868,
+            0.153879
+          ],
+          "predicted": {
+            "proportional": 0.12837376913259155,
+            "additive": 0.1109278477581539,
+            "power": 0.09968661532410249,
+            "slope": 0.0916785058228399,
+            "context": 0.09145174329063563
+          },
+          "gap_interval": [
+            -0.110583,
+            0.026475
+          ]
+        },
+        "(0.15, 0.2]": {
+          "fights": 131,
+          "cards": 83,
+          "wins": 17,
+          "observed": 0.1297709923664122,
+          "win_rate_interval": [
+            0.07874,
+            0.189394
+          ],
+          "predicted": {
+            "proportional": 0.17664049076226226,
+            "additive": 0.16120286379236218,
+            "power": 0.1520058918331767,
+            "slope": 0.13663349263704774,
+            "context": 0.13610281466385474
+          },
+          "gap_interval": [
+            -0.097172,
+            0.013276
+          ]
+        },
+        "(0.2, 0.25]": {
+          "fights": 183,
+          "cards": 111,
+          "wins": 27,
+          "observed": 0.14754098360655737,
+          "win_rate_interval": [
+            0.09677,
+            0.203209
+          ],
+          "predicted": {
+            "proportional": 0.22588762128843393,
+            "additive": 0.21262150558581833,
+            "power": 0.20511303177519405,
+            "slope": 0.18637157457399062,
+            "context": 0.18864569375474124
+          },
+          "gap_interval": [
+            -0.128764,
+            -0.022722
+          ]
+        },
+        "(0.25, 0.35]": {
+          "fights": 507,
+          "cards": 160,
+          "wins": 152,
+          "observed": 0.29980276134122286,
+          "win_rate_interval": [
+            0.263581,
+            0.337302
+          ],
+          "predicted": {
+            "proportional": 0.30282648296216236,
+            "additive": 0.2930276623440832,
+            "power": 0.28772426162739434,
+            "slope": 0.2697331950705419,
+            "context": 0.27523958081611105
+          },
+          "gap_interval": [
+            -0.039554,
+            0.033982
+          ]
+        },
+        "(0.35, 0.5]": {
+          "fights": 613,
+          "cards": 162,
+          "wins": 231,
+          "observed": 0.3768352365415987,
+          "win_rate_interval": [
+            0.336078,
+            0.418943
+          ],
+          "predicted": {
+            "proportional": 0.4144502539512075,
+            "additive": 0.41021033997381506,
+            "power": 0.4079971978582924,
+            "slope": 0.39860333750430643,
+            "context": 0.4076890963776119
+          },
+          "gap_interval": [
+            -0.077137,
+            0.003526
+          ]
+        },
+        "(0.5, 1.0]": {
+          "fights": 331,
+          "cards": 143,
+          "wins": 198,
+          "observed": 0.5981873111782477,
+          "win_rate_interval": [
+            0.546476,
+            0.653846
+          ],
+          "predicted": {
+            "proportional": 0.5888862577162389,
+            "additive": 0.5933673394102612,
+            "power": 0.5957392157283237,
+            "slope": 0.6050103968368378,
+            "context": 0.6184564783975189
+          },
+          "gap_interval": [
+            -0.042957,
+            0.064254
+          ]
+        }
+      },
+      "longshots": {
+        "fights": 375,
+        "cards": 148,
+        "wins": 49,
+        "observed": 0.13066666666666665,
+        "win_rate_interval": [
+          0.097881,
+          0.164981
+        ],
+        "predicted": {
+          "proportional": 0.19168623822679728,
+          "additive": 0.1769276812646802,
+          "power": 0.16814111273142088,
+          "slope": 0.15263795028887353,
+          "context": 0.1535449766886552
+        },
+        "gap_interval": [
+          -0.094082,
+          -0.026845
+        ]
+      },
+      "by_longshot_book": {
+        "BetMGM": {
+          "fights": 57,
+          "cards": 42,
+          "wins": 5,
+          "observed": 0.08771929824561403,
+          "win_rate_interval": [
+            0.019231,
+            0.160714
+          ],
+          "predicted": {
+            "proportional": 0.1924042169885624,
+            "additive": 0.17782616404498905,
+            "power": 0.1691711307959548,
+            "slope": 0.15431883295141674,
+            "context": 0.15670916251714975
+          },
+          "gap_interval": [
+            -0.168205,
+            -0.035318
+          ]
+        },
+        "BetOnline.ag": {
+          "fights": 6,
+          "cards": 5,
+          "wins": 1,
+          "observed": 0.16666666666666666,
+          "win_rate_interval": [
+            0.0,
+            0.6
+          ],
+          "predicted": {
+            "proportional": 0.17510225936032464,
+            "additive": 0.1590667569841572,
+            "power": 0.14904348112168325,
+            "slope": 0.13420752206424338,
+            "context": 0.1325629920621936
+          },
+          "gap_interval": [
+            -0.217022,
+            0.459876
+          ]
+        },
+        "BetRivers": {
+          "fights": 103,
+          "cards": 69,
+          "wins": 17,
+          "observed": 0.1650485436893204,
+          "win_rate_interval": [
+            0.094325,
+            0.242424
+          ],
+          "predicted": {
+            "proportional": 0.18220814558698661,
+            "additive": 0.16700872760816482,
+            "power": 0.1578176146950848,
+            "slope": 0.14347715052277207,
+            "context": 0.1432956526804405
+          },
+          "gap_interval": [
+            -0.089401,
+            0.060286
+          ]
+        },
+        "BetWay": {
+          "fights": 30,
+          "cards": 28,
+          "wins": 2,
+          "observed": 0.06666666666666667,
+          "win_rate_interval": [
+            0.0,
+            0.172414
+          ],
+          "predicted": {
+            "proportional": 0.19902813654812204,
+            "additive": 0.18491061064595476,
+            "power": 0.17654133812046258,
+            "slope": 0.16094994120228806,
+            "context": 0.1656624495079593
+          },
+          "gap_interval": [
+            -0.204965,
+            -0.030059
+          ]
+        },
+        "Caesars": {
+          "fights": 98,
+          "cards": 67,
+          "wins": 14,
+          "observed": 0.14285714285714285,
+          "win_rate_interval": [
+            0.074468,
+            0.215054
+          ],
+          "predicted": {
+            "proportional": 0.197281373415716,
+            "additive": 0.18255448873303806,
+            "power": 0.17388252256188422,
+            "slope": 0.1571571458475188,
+            "context": 0.15334613202575378
+          },
+          "gap_interval": [
+            -0.121296,
+            0.017619
+          ]
+        },
+        "DraftKings": {
+          "fights": 39,
+          "cards": 35,
+          "wins": 4,
+          "observed": 0.10256410256410256,
+          "win_rate_interval": [
+            0.02439,
+            0.216216
+          ],
+          "predicted": {
+            "proportional": 0.19270809707289488,
+            "additive": 0.17771217922858445,
+            "power": 0.168775569033771,
+            "slope": 0.15349254986200925,
+            "context": 0.1600967555303434
+          },
+          "gap_interval": [
+            -0.172625,
+            0.020876
+          ]
+        },
+        "FanDuel": {
+          "fights": 37,
+          "cards": 32,
+          "wins": 6,
+          "observed": 0.16216216216216217,
+          "win_rate_interval": [
+            0.051282,
+            0.3
+          ],
+          "predicted": {
+            "proportional": 0.19801760439792782,
+            "additive": 0.1840793277510682,
+            "power": 0.17595364504745378,
+            "slope": 0.15933260135782007,
+            "context": 0.16410917629012664
+          },
+          "gap_interval": [
+            -0.152648,
+            0.105556
+          ]
+        },
+        "Unibet": {
+          "fights": 5,
+          "cards": 4,
+          "wins": 0,
+          "observed": 0.0,
+          "win_rate_interval": null,
+          "predicted": {
+            "proportional": 0.19011211506586048,
+            "additive": 0.17522426124481835,
+            "power": 0.16628564096763596,
+            "slope": 0.14965040397653,
+            "context": 0.15570128082577916
+          },
+          "gap_interval": [
+            -0.231558,
+            -0.162482
+          ]
+        }
+      },
+      "longshot_subgroups": {
+        "low_experience": {
+          "fights": 201,
+          "cards": 118,
+          "wins": 24,
+          "observed": 0.11940298507462686,
+          "win_rate_interval": [
+            0.077285,
+            0.164255
+          ],
+          "predicted": {
+            "proportional": 0.1867083231927739,
+            "additive": 0.17175692947600735,
+            "power": 0.16275501170114792,
+            "slope": 0.14787448170679596,
+            "context": 0.15237019211460134
+          },
+          "gap_interval": [
+            -0.109682,
+            -0.022152
+          ]
+        },
+        "experienced": {
+          "fights": 174,
+          "cards": 115,
+          "wins": 25,
+          "observed": 0.14367816091954022,
+          "win_rate_interval": [
+            0.093918,
+            0.197605
+          ],
+          "predicted": {
+            "proportional": 0.19743658835230707,
+            "additive": 0.18290079108952642,
+            "power": 0.17436298805949482,
+            "slope": 0.15814057778885968,
+            "context": 0.15490205542075186
+          },
+          "gap_interval": [
+            -0.103871,
+            0.001201
+          ]
+        },
+        "spread_below_2pp": {
+          "fights": 268,
+          "cards": 132,
+          "wins": 31,
+          "observed": 0.11567164179104478,
+          "win_rate_interval": [
+            0.080584,
+            0.15163
+          ],
+          "predicted": {
+            "proportional": 0.19035265960746076,
+            "additive": 0.17556929120228404,
+            "power": 0.16675554415981542,
+            "slope": 0.15144521784798465,
+            "context": 0.1527771186835611
+          },
+          "gap_interval": [
+            -0.109994,
+            -0.037818
+          ]
+        },
+        "spread_at_least_2pp": {
+          "fights": 107,
+          "cards": 82,
+          "wins": 18,
+          "observed": 0.16822429906542055,
+          "win_rate_interval": [
+            0.099099,
+            0.244898
+          ],
+          "predicted": {
+            "proportional": 0.1950264164509299,
+            "additive": 0.1803300040377846,
+            "power": 0.17161150877992795,
+            "slope": 0.15562535490717472,
+            "context": 0.15546820982290957
+          },
+          "gap_interval": [
+            -0.094646,
+            0.048171
+          ]
+        }
+      },
+      "original_selections": {
+        "fights": 93,
+        "cards": 67,
+        "wins": 12,
+        "observed": 0.12903225806451613,
+        "win_rate_interval": [
+          0.056818,
+          0.208804
+        ],
+        "predicted": {
+          "proportional": 0.20016254872209824,
+          "additive": 0.1855294027719833,
+          "power": 0.1765332013108302,
+          "slope": 0.16331375590129124,
+          "context": 0.16261120237529178
+        },
+        "gap_interval": [
+          -0.143297,
+          0.005837
+        ]
+      },
+      "by_selected_book": {
+        "BetMGM": {
+          "fights": 2,
+          "cards": 2,
+          "wins": 0,
+          "observed": 0.0,
+          "win_rate_interval": null,
+          "predicted": {
+            "proportional": 0.20445366583371494,
+            "additive": 0.1892900459286308,
+            "power": 0.18022871745989605,
+            "slope": 0.16274538703023106,
+            "context": 0.16898681644748637
+          },
+          "gap_interval": [
+            -0.257195,
+            -0.151713
+          ]
+        },
+        "BetOnline.ag": {
+          "fights": 2,
+          "cards": 2,
+          "wins": 1,
+          "observed": 0.5,
+          "win_rate_interval": [
+            0.0,
+            1.0
+          ],
+          "predicted": {
+            "proportional": 0.1258747800311524,
+            "additive": 0.10705259137593943,
+            "power": 0.09416221775868153,
+            "slope": 0.08827041961561902,
+            "context": 0.08574750404236535
+          },
+          "gap_interval": [
+            -0.165756,
+            0.914006
+          ]
+        },
+        "BetRivers": {
+          "fights": 32,
+          "cards": 27,
+          "wins": 5,
+          "observed": 0.15625,
+          "win_rate_interval": [
+            0.03125,
+            0.305609
+          ],
+          "predicted": {
+            "proportional": 0.1608255144700636,
+            "additive": 0.14440436414401148,
+            "power": 0.13408711202745782,
+            "slope": 0.1225256535739215,
+            "context": 0.11740503223250083
+          },
+          "gap_interval": [
+            -0.136201,
+            0.147443
+          ]
+        },
+        "BetWay": {
+          "fights": 14,
+          "cards": 14,
+          "wins": 2,
+          "observed": 0.14285714285714285,
+          "win_rate_interval": [
+            0.0,
+            0.357143
+          ],
+          "predicted": {
+            "proportional": 0.3090266924814012,
+            "additive": 0.29960471224276064,
+            "power": 0.2941336045589303,
+            "slope": 0.28006335980398284,
+            "context": 0.2861977460366486
+          },
+          "gap_interval": [
+            -0.317436,
+            0.027
+          ]
+        },
+        "Caesars": {
+          "fights": 26,
+          "cards": 24,
+          "wins": 2,
+          "observed": 0.07692307692307693,
+          "win_rate_interval": [
+            0.0,
+            0.2
+          ],
+          "predicted": {
+            "proportional": 0.21531350576240582,
+            "additive": 0.20123525228255998,
+            "power": 0.1928366363973914,
+            "slope": 0.17679100066565903,
+            "context": 0.17316019820371514
+          },
+          "gap_interval": [
+            -0.225832,
+            -0.014249
+          ]
+        },
+        "DraftKings": {
+          "fights": 10,
+          "cards": 10,
+          "wins": 1,
+          "observed": 0.1,
+          "win_rate_interval": [
+            0.0,
+            0.3
+          ],
+          "predicted": {
+            "proportional": 0.1401685749226143,
+            "additive": 0.12299988908860397,
+            "power": 0.11202326696334142,
+            "slope": 0.10356977988754683,
+            "context": 0.10644289540523375
+          },
+          "gap_interval": [
+            -0.157412,
+            0.169898
+          ]
+        },
+        "FanDuel": {
+          "fights": 5,
+          "cards": 5,
+          "wins": 1,
+          "observed": 0.2,
+          "win_rate_interval": [
+            0.0,
+            0.6
+          ],
+          "predicted": {
+            "proportional": 0.24207538842894846,
+            "additive": 0.22941615822832562,
+            "power": 0.22226369854082942,
+            "slope": 0.20423992410443428,
+            "context": 0.21648288111989533
+          },
+          "gap_interval": [
+            -0.243456,
+            0.320602
+          ]
+        },
+        "Unibet": {
+          "fights": 2,
+          "cards": 2,
+          "wins": 0,
+          "observed": 0.0,
+          "win_rate_interval": null,
+          "predicted": {
+            "proportional": 0.13572807022515415,
+            "additive": 0.1184736589020317,
+            "power": 0.10742204704831951,
+            "slope": 0.09548814860118154,
+            "context": 0.10031759551045896
+          },
+          "gap_interval": [
+            -0.158096,
+            -0.11336
+          ]
+        }
+      },
+      "years": {
+        "2023": {
+          "fights": 449,
+          "longshots": {
+            "fights": 81,
+            "cards": 38,
+            "wins": 13,
+            "observed": 0.16049382716049382,
+            "win_rate_interval": [
+              0.092303,
+              0.228571
+            ],
+            "predicted": {
+              "proportional": 0.19655776622918336,
+              "additive": 0.18217464351522122,
+              "power": 0.173689886138891,
+              "slope": 0.16186952643684305,
+              "context": 0.1668751334635541
+            },
+            "gap_interval": [
+              -0.105283,
+              0.032937
+            ]
+          },
+          "methods": {
+            "proportional": {
+              "log_loss": 0.6049354010780509,
+              "difference_interval": null,
+              "brier": 0.2086558019568816,
+              "bets": 14,
+              "wins": 2,
+              "cards": 11,
+              "roi": -0.37142857142857144,
+              "roi_interval": [
+                -1.0,
+                0.700417
+              ],
+              "roi_without_largest_payout": -0.7692307692307693
+            },
+            "additive": {
+              "log_loss": 0.6038779038353662,
+              "difference_interval": [
+                -0.002815,
+                0.000811
+              ],
+              "brier": 0.20829318235265162,
+              "bets": 5,
+              "wins": 0,
+              "cards": 4,
+              "roi": -1.0,
+              "roi_interval": null,
+              "roi_without_largest_payout": null
+            },
+            "power": {
+              "log_loss": 0.6034397003877618,
+              "difference_interval": [
+                -0.004225,
+                0.001447
+              ],
+              "brier": 0.20815757475930236,
+              "bets": 5,
+              "wins": 0,
+              "cards": 4,
+              "roi": -1.0,
+              "roi_interval": null,
+              "roi_without_largest_payout": null
+            },
+            "slope": {
+              "log_loss": 0.6031224998606988,
+              "difference_interval": [
+                -0.007039,
+                0.003622
+              ],
+              "brier": 0.207997006218655,
+              "bets": 4,
+              "wins": 0,
+              "cards": 3,
+              "roi": -1.0,
+              "roi_interval": null,
+              "roi_without_largest_payout": null
+            },
+            "context": {
+              "log_loss": 0.6034301325432075,
+              "difference_interval": [
+                -0.007437,
+                0.004574
+              ],
+              "brier": 0.20820250786580805,
+              "bets": 49,
+              "wins": 24,
+              "cards": 27,
+              "roi": -0.04107632653061224,
+              "roi_interval": [
+                -0.342092,
+                0.262088
+              ],
+              "roi_without_largest_payout": -0.08359874999999999
+            }
+          }
+        },
+        "2024": {
+          "fights": 472,
+          "longshots": {
+            "fights": 87,
+            "cards": 35,
+            "wins": 9,
+            "observed": 0.10344827586206896,
+            "win_rate_interval": [
+              0.043956,
+              0.172414
+            ],
+            "predicted": {
+              "proportional": 0.19119616454952962,
+              "additive": 0.17679664116512456,
+              "power": 0.16825376931702146,
+              "slope": 0.15608249854549353,
+              "context": 0.1577660150429562
+            },
+            "gap_interval": [
+              -0.146467,
+              -0.020116
+            ]
+          },
+          "methods": {
+            "proportional": {
+              "log_loss": 0.5835355181943797,
+              "difference_interval": null,
+              "brier": 0.19936085336400078,
+              "bets": 12,
+              "wins": 0,
+              "cards": 9,
+              "roi": -1.0,
+              "roi_interval": null,
+              "roi_without_largest_payout": null
+            },
+            "additive": {
+              "log_loss": 0.5813345097858663,
+              "difference_interval": [
+                -0.003697,
+                -0.000707
+              ],
+              "brier": 0.19865163866858082,
+              "bets": 3,
+              "wins": 0,
+              "cards": 3,
+              "roi": -1.0,
+              "roi_interval": null,
+              "roi_without_largest_payout": null
+            },
+            "power": {
+              "log_loss": 0.5801981521029465,
+              "difference_interval": [
+                -0.005692,
+                -0.000989
+              ],
+              "brier": 0.19831790120627146,
+              "bets": 3,
+              "wins": 0,
+              "cards": 3,
+              "roi": -1.0,
+              "roi_interval": null,
+              "roi_without_largest_payout": null
+            },
+            "slope": {
+              "log_loss": 0.5786694210587382,
+              "difference_interval": [
+                -0.009404,
+                -0.000425
+              ],
+              "brier": 0.19776905265402428,
+              "bets": 3,
+              "wins": 0,
+              "cards": 3,
+              "roi": -1.0,
+              "roi_interval": null,
+              "roi_without_largest_payout": null
+            },
+            "context": {
+              "log_loss": 0.5834303331635328,
+              "difference_interval": [
+                -0.006155,
+                0.005953
+              ],
+              "brier": 0.19975381274278242,
+              "bets": 44,
+              "wins": 18,
+              "cards": 25,
+              "roi": -0.26326636363636363,
+              "roi_interval": [
+                -0.529662,
+                0.026746
+              ],
+              "roi_without_largest_payout": -0.3124120930232558
+            }
+          }
+        },
+        "2025": {
+          "fights": 453,
+          "longshots": {
+            "fights": 106,
+            "cards": 39,
+            "wins": 15,
+            "observed": 0.14150943396226415,
+            "win_rate_interval": [
+              0.072163,
+              0.214953
+            ],
+            "predicted": {
+              "proportional": 0.1959936472222703,
+              "additive": 0.18137353512509644,
+              "power": 0.1727228783878004,
+              "slope": 0.1532453067990459,
+              "context": 0.15329877845988116
+            },
+            "gap_interval": [
+              -0.123308,
+              0.01833
+            ]
+          },
+          "methods": {
+            "proportional": {
+              "log_loss": 0.5857794622605382,
+              "difference_interval": null,
+              "brier": 0.20018518731863982,
+              "bets": 24,
+              "wins": 1,
+              "cards": 19,
+              "roi": -0.7083333333333334,
+              "roi_interval": [
+                -1.0,
+                0.0
+              ],
+              "roi_without_largest_payout": -1.0
+            },
+            "additive": {
+              "log_loss": 0.5842007691619934,
+              "difference_interval": [
+                -0.003599,
+                0.00052
+              ],
+              "brier": 0.19968586908595454,
+              "bets": 4,
+              "wins": 0,
+              "cards": 4,
+              "roi": -1.0,
+              "roi_interval": null,
+              "roi_without_largest_payout": null
+            },
+            "power": {
+              "log_loss": 0.5834788008870666,
+              "difference_interval": [
+                -0.005549,
+                0.001059
+              ],
+              "brier": 0.19947715628081658,
+              "bets": 2,
+              "wins": 0,
+              "cards": 2,
+              "roi": -1.0,
+              "roi_interval": null,
+              "roi_without_largest_payout": null
+            },
+            "slope": {
+              "log_loss": 0.5831503531000914,
+              "difference_interval": [
+                -0.009698,
+                0.004344
+              ],
+              "brier": 0.1994440555459616,
+              "bets": 2,
+              "wins": 0,
+              "cards": 2,
+              "roi": -1.0,
+              "roi_interval": null,
+              "roi_without_largest_payout": null
+            },
+            "context": {
+              "log_loss": 0.5817958870347683,
+              "difference_interval": [
+                -0.01084,
+                0.002876
+              ],
+              "brier": 0.1989211571327563,
+              "bets": 8,
+              "wins": 4,
+              "cards": 8,
+              "roi": -0.20528625,
+              "roi_interval": [
+                -0.79054,
+                0.376406
+              ],
+              "roi_without_largest_payout": -0.3352171428571428
+            }
+          }
+        },
+        "2026": {
+          "fights": 452,
+          "longshots": {
+            "fights": 101,
+            "cards": 36,
+            "wins": 12,
+            "observed": 0.1188118811881188,
+            "win_rate_interval": [
+              0.061947,
+              0.178947
+            ],
+            "predicted": {
+              "proportional": 0.18368086484272672,
+              "additive": 0.16816665192966437,
+              "power": 0.1587854797756925,
+              "slope": 0.14162989923550975,
+              "context": 0.13947689724963586
+            },
+            "gap_interval": [
+              -0.123299,
+              -0.002732
+            ]
+          },
+          "methods": {
+            "proportional": {
+              "log_loss": 0.597757199336726,
+              "difference_interval": null,
+              "brier": 0.20537920029628506,
+              "bets": 43,
+              "wins": 9,
+              "cards": 28,
+              "roi": 0.3546511627906977,
+              "roi_interval": [
+                -0.539761,
+                1.458056
+              ],
+              "roi_without_largest_payout": 0.07738095238095238
+            },
+            "additive": {
+              "log_loss": 0.5974581608363593,
+              "difference_interval": [
+                -0.002698,
+                0.002278
+              ],
+              "brier": 0.20521760638384307,
+              "bets": 9,
+              "wins": 2,
+              "cards": 6,
+              "roi": 0.027777777777777776,
+              "roi_interval": [
+                -1.0,
+                1.3125
+              ],
+              "roi_without_largest_payout": -0.6875
+            },
+            "power": {
+              "log_loss": 0.597764102846462,
+              "difference_interval": [
+                -0.004048,
+                0.004419
+              ],
+              "brier": 0.20522217911177285,
+              "bets": 6,
+              "wins": 0,
+              "cards": 4,
+              "roi": -1.0,
+              "roi_interval": null,
+              "roi_without_largest_payout": null
+            },
+            "slope": {
+              "log_loss": 0.598454419652029,
+              "difference_interval": [
+                -0.006526,
+                0.008187
+              ],
+              "brier": 0.20560882037480935,
+              "bets": 7,
+              "wins": 2,
+              "cards": 6,
+              "roi": -0.5814285714285715,
+              "roi_interval": [
+                -1.0,
+                -0.011667
+              ],
+              "roi_without_largest_payout": -0.7616666666666667
+            },
+            "context": {
+              "log_loss": 0.6017649438740841,
+              "difference_interval": [
+                -0.004365,
+                0.01293
+              ],
+              "brier": 0.20702949399155904,
+              "bets": 20,
+              "wins": 8,
+              "cards": 15,
+              "roi": -0.356636,
+              "roi_interval": [
+                -0.675909,
+                -0.004275
+              ],
+              "roi_without_largest_payout": -0.44066947368421056
+            }
+          }
+        }
+      }
+    }
+  }
+}
