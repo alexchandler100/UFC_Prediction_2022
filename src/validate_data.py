@@ -275,6 +275,26 @@ def _report_metrics_match(stored: object, rebuilt: object) -> bool:
     return stored == rebuilt
 
 
+def _bayesian_filter_reproduces(stored, rebuilt) -> bool:
+    """The normal CDF can differ by a few last bits across platforms."""
+    try:
+        stored.validate_integrity()
+        rebuilt.validate_integrity()
+    except (MarketDataError, StoreIntegrityError, ValueError):
+        return False
+    left, right = stored.to_mapping(), rebuilt.to_mapping()
+    # Each hash was checked against its own contents above.
+    for record in (left, right):
+        record.pop("filtered_decision_id")
+    key = "candidate_probability_positive_expected_return"
+    a, b = left.pop(key), right.pop(key)
+    exact = all(type(v) is type(right[k]) and v == right[k] for k, v in left.items())
+    return exact and ((a is None and b is None) or (
+        isinstance(a, float) and isinstance(b, float)
+        and math.isclose(a, b, rel_tol=0, abs_tol=1e-15)
+    ))
+
+
 def _paper_decision_reproduces(stored, rebuilt) -> bool:
     """Check exact frozen inputs/actions and hashes; allow derived math rounding."""
     try:
@@ -2272,7 +2292,7 @@ def validate_market_data(
                 ),
             )
             report.require(
-                rebuilt == filtered,
+                _bayesian_filter_reproduces(filtered, rebuilt),
                 "Bayesian filter cannot be reproduced from its frozen inputs",
             )
         except (MarketDataError, StoreIntegrityError, ValueError) as error:

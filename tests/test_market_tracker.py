@@ -671,6 +671,26 @@ class MarketTrackerTests(unittest.TestCase):
         )
         self.assertEqual(probability_veto.base_paper_action, "fighter")
 
+        from dataclasses import replace
+        from market_tracker._common import canonical_hash
+        from validate_data import _bayesian_filter_reproduces
+
+        def reseal(**changes):
+            body = {**probability_veto.to_mapping(), **changes}
+            body.pop("filtered_decision_id")
+            return replace(probability_veto, **changes, filtered_decision_id=canonical_hash(body))
+
+        p = probability_veto.candidate_probability_positive_expected_return
+        rounded = reseal(candidate_probability_positive_expected_return=p + 2e-16)
+        self.assertTrue(_bayesian_filter_reproduces(probability_veto, rounded))
+        for invalid in (
+            replace(rounded, filtered_decision_id=probability_veto.filtered_decision_id),
+            reseal(candidate_probability_positive_expected_return=p + 1e-12),
+            reseal(credible_level=0.9000000000000001),
+            qualified,
+        ):
+            self.assertFalse(_bayesian_filter_reproduces(probability_veto, invalid))
+
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             store = BayesianFilteredDecisionStore(
