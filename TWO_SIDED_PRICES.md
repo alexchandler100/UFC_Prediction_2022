@@ -75,6 +75,38 @@ These comparisons explore several rules on limited samples. Positive
 historical results alone do not warrant reducing the live threshold.
 No website selection or staking rules changed.
 
+## Prospective comparison starting December 15, 2026 UTC
+
+The capture and data refresh workflows maintain three separate paper records
+in `margin_tracking.strategy_comparison` in `research_monitor.json`.
+Each rule risks one unit on a settled pick. A void has zero risk. The same
+fight can appear under multiple rules, sometimes on opposite sides. Never
+add these results together.
+
+| Rule | Pre-fight selection |
+| --- | --- |
+| Market | Preserve the original locked moneyline pick or pass and its sportsbook. |
+| Favorite 15–25 | Take the best listed favorite payout when the underdog's market probability is above 15% and at most 25%. |
+| Calibrated favorite | Across all favorites, choose the book with the highest strictly positive estimated return. Pass if none qualifies. |
+
+Both new rules require four distinct books with fresh prices at the same
+locked capture about 24 hours before the card. Average the proportional
+probabilities across those books to identify the favorite. Exclude the
+offering book when evaluating its price. For the calibrated rule, raise
+the other books' consensus win odds (probability divided by its complement)
+to the power 1.0972146488150378 and convert back to a probability. This
+coefficient is frozen from the primary 1,324 fights through December 12,
+2026 using the overall adjustment in `evaluate_two_sided_prices.adjusted`.
+The subsequent backfill does not refit it. The separate `against_longshots`
+breakdown restricts both favorite rules to opponents at 25% or below.
+
+Each row's `entry.comparison` fixes the quote IDs, prices and selections
+before the card. Later results and same-book comparisons are stored in
+`strategy_results`. The final-price retry considers every selected book,
+including on market passes. Replays of historical data are excluded.
+Run `python src/update_research_monitor.py --validate-only` to check the
+monitor against the odds, decisions and settlements.
+
 ## Data and reproduction
 
 Run `python src/evaluate_two_sided_prices.py` in the project environment.

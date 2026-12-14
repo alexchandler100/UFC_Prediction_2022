@@ -2318,14 +2318,29 @@ def _recover_final_prices(path):
 
 
 def _missing_final_references(event_id, quotes, metadata, decisions, observed_at):
-    """Count locked picks still lacking their book or three comparison books."""
-    picks = [d.to_mapping() for d in decisions
-             if d.event_id == event_id and d.paper_action != "pass"]
+    """Count missing matchup/book pairs once across the three paper rules."""
+    current = {d.decision_id: d.to_mapping() for d in decisions if d.event_id == event_id}
+    picks = {d["reference_quote_id"]: d for d in current.values() if d["paper_action"] != "pass"}
+    monitor = REPORT_PATH.with_name("research_monitor.json")
+    if current and monitor.is_file():
+        tracking = _json_object(_read_bytes(monitor), monitor).get("margin_tracking", {})
+        for row in tracking.get("records", []):
+            entry = row["entry"]
+            d = current.get(entry["decision_id"])
+            if d is None:
+                continue
+            for pick in entry.get("comparison", {}).get("picks", {}).values():
+                if pick is None:
+                    continue
+                side = pick["side"]
+                picks.setdefault(pick["quote_id"], dict(
+                    d, reference_quote_id=pick["quote_id"], paper_action=side,
+                    action_reference_moneyline=pick["prices"][int(side == "opponent")]))
     if not picks:
         return 0
     report = price_window_report(
         {"moneyline": [q.to_mapping() for q in quotes if q.event_id == event_id]},
-        [m.to_mapping() for m in metadata if m.event_id == event_id], [], picks, observed_at,
+        [m.to_mapping() for m in metadata if m.event_id == event_id], [], list(picks.values()), observed_at,
     )
     return sum(r["status"] != "available" for r in report["moneyline_references"])
 

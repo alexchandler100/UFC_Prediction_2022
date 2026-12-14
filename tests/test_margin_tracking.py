@@ -1,9 +1,14 @@
 import sys
 import unittest
+import json
+import tempfile
+from types import SimpleNamespace
+from unittest.mock import patch
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 from market_tracker.margin_tracking import METHODS, probabilities, track, utc
+import capture_market_snapshot as collector
 
 ISSUED = "2027-01-15T20:00:00Z"
 START = "2027-01-16T20:00:00Z"
@@ -38,6 +43,55 @@ class MarginTest(unittest.TestCase):
 
     def report(self, now=ISSUED, prior=None):
         return track([self.d], self.results, self.quotes, self.sources, utc(now), prior)
+
+    def test_different_sides_books_and_settlements(self):
+        self.quotes[1]["opponent_moneyline"] = -300
+        self.d["market_probability"] = (2*.2/(.2 + 5/6) + .2/.95)/3
+        first = self.report()
+        picks = first["records"][0]["entry"]["comparison"]["picks"]
+        self.assertEqual(picks["market"]["fighter_id"], "a")
+        self.assertEqual(picks["market"]["book"], "A")
+        for name in ("favorite_15_25", "calibrated_favorite"):
+            self.assertEqual(picks[name]["fighter_id"], "b")
+            self.assertEqual(picks[name]["book"], "B")
+        self.assertGreater(picks["calibrated_favorite"]["expected_return"], 0)
+        self.assertEqual(first["strategy_comparison"]["strategies"]["market"]["pending"], 1)
+        done = self.report(AFTER, first)
+        summaries = done["strategy_comparison"]["strategies"]
+        self.assertEqual(summaries["market"]["profit_units"], 4.5)
+        self.assertEqual(summaries["favorite_15_25"]["roi"], -1)
+        self.assertEqual(summaries["calibrated_favorite"]["losses"], 1)
+        self.assertEqual(done["records"][0]["strategy_results"]["favorite_15_25"]["final_quote_id"], "lateB")
+        self.assertEqual(done, self.report(AFTER, done))
+        picks["favorite_15_25"]["book"] = "A"
+        with self.assertRaisesRegex(ValueError, "estimate changed"):
+            self.report(AFTER, first)
+
+    def test_no_positive_calibrated_bet_and_future_prices_excluded(self):
+        for q in self.quotes[1:4]:
+            q["opponent_moneyline"] = -600
+        self.d["market_probability"] = .2/(.2 + 6/7)
+        self.d["fighter_reference_moneyline"] = self.quotes[0]["fighter_moneyline"] = 475
+        comparison = self.report()["records"][0]["entry"]["comparison"]
+        self.assertIsNone(comparison["picks"]["calibrated_favorite"])
+        self.sources[1]["source_quote_updated_at_utc"] = "2027-01-15T20:00:01Z"
+        entry = self.report()["records"][0]["entry"]["comparison"]
+        self.assertEqual(entry["status"], "insufficient_books")
+        self.assertIsNone(entry["picks"]["favorite_15_25"])
+        self.assertIsNotNone(entry["picks"]["market"])
+
+    def test_retry_checks_favorite_even_when_market_passed(self):
+        self.d.update(fighter_reference_moneyline=400, paper_action="pass")
+        self.quotes[0]["fighter_moneyline"] = 400
+        self.quotes[1]["opponent_moneyline"] = -300
+        self.d["market_probability"] = (2*.2/(.2 + 5/6) + .2/.95)/3
+        def record(row):
+            return SimpleNamespace(**row, to_mapping=lambda: row)
+        with tempfile.TemporaryDirectory() as folder, patch.object(
+                collector, "REPORT_PATH", Path(folder)/"capture_report.json"):
+            (Path(folder)/"research_monitor.json").write_text(json.dumps({"margin_tracking": self.report()}))
+            self.assertEqual(collector._missing_final_references(
+                "e", list(map(record, self.quotes[:4])), [], [record(self.d)], utc(FINAL)), 1)
 
     def test_freezes_only_pre_card_estimates_and_settles_once(self):
         first = self.report()
@@ -94,6 +148,10 @@ class MarginTest(unittest.TestCase):
         self.assertEqual(done["decisions"], 1)
         self.assertEqual(done["original_picks"]["power"]["scored_fights"], 0)
         self.assertIsNone(done["method_picks"]["proportional"]["roi"])
+        summaries = done["strategy_comparison"]["strategies"]
+        self.assertEqual(summaries["favorite_15_25"]["void"], 1)
+        self.assertEqual(summaries["favorite_15_25"]["risk_units"], 0)
+        self.assertEqual(summaries["market"]["picks"], 0)
 
     def test_frozen_inputs_and_power_symmetry(self):
         first = self.report()

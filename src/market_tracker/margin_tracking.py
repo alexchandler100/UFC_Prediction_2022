@@ -9,6 +9,9 @@ from ._common import implied_probability
 START = "2026-12-15T00:00:00Z"
 METHODS = ("proportional", "additive", "power")
 SIDES = ("fighter", "opponent")
+STRATEGIES = ("market", "favorite_15_25", "calibrated_favorite")
+# Frozen before the first prospective entry. See TWO_SIDED_PRICES.md.
+SLOPE = 1.0972146488150378
 
 
 def probabilities(a, b):
@@ -58,6 +61,55 @@ def peers_for(ref, quotes):
     return list(peers.values())
 
 
+def select_strategies(d, fresh, ref, sources):
+    """Compare independent paper rules on the same decision capture."""
+    def offer(q, side, probability):
+        prices = list(lines(q, d))
+        ev = probability / implied_probability(prices[SIDES.index(side)]) - 1
+        return dict(side=side, fighter_id=d[side+"_id"], book=q["book"],
+                    quote_id=q["quote_id"], prices=prices, probability=round(probability, 12),
+                    expected_return=round(ev, 12))
+
+    picks = dict.fromkeys(STRATEGIES)
+    action = d["paper_action"]
+    if action != "pass":
+        p = d["market_probability"]
+        picks["market"] = offer(ref, action, p if action == "fighter" else 1-p)
+
+    # As in the historical live replay, reject provider timestamps in the
+    # future for the two new rules. Preserve the original decision verbatim.
+    books = sorted((q for q in fresh if quote_rejection(
+        q, sources[q["quote_id"]], utc(d["decision_issued_at_utc"])) is None),
+        key=lambda q: (q["book"].casefold(), q["quote_id"]))
+    if len({q["book"].casefold() for q in books}) != len(books):
+        raise ValueError("Duplicate sportsbook in favorite comparison")
+    ids = [q["quote_id"] for q in books]
+    if len(books) < 4:
+        return dict(quotes=ids, status="insufficient_books", picks=picks)
+    first = round(consensus(books, d)["proportional"], 12)
+    dog = round(min(first, 1-first), 12)
+    if dog == .5:
+        return dict(quotes=ids, status="tie", picks=picks, underdog_probability=dog)
+    side = "fighter" if first > .5 else "opponent"
+    for q in books:
+        # The full market defines the favorite. Only other books estimate
+        # its value at this particular offering book.
+        p = consensus(peers_for(q, books), d)["proportional"]
+        p = p if side == "fighter" else 1-p
+        if .15 < dog <= .25:
+            candidate = offer(q, side, p)
+            best = picks["favorite_15_25"]
+            i = SIDES.index(side)
+            if best is None or implied_probability(candidate["prices"][i]) < implied_probability(best["prices"][i]):
+                picks["favorite_15_25"] = candidate
+        calibrated = 1 / (1 + ((1-p)/p)**SLOPE)
+        candidate = offer(q, side, calibrated)
+        best = picks["calibrated_favorite"]
+        if candidate["expected_return"] > (best["expected_return"] if best else 0):
+            picks["calibrated_favorite"] = candidate
+    return dict(quotes=ids, status="eligible", picks=picks, underdog_probability=dog)
+
+
 def freeze(d, quotes, sources):
     issued = utc(d["decision_issued_at_utc"])
     if window_for((utc(d["event_start_utc"]) - issued).total_seconds()) != "t24":
@@ -99,7 +151,7 @@ def freeze(d, quotes, sources):
                 issued_at=d["decision_issued_at_utc"], start=d["event_start_utc"],
                 fighters=[d[s + "_id"] for s in SIDES], book=ref["book"], prices=list(prices),
                 reference_quote_id=ref["quote_id"], peer_ids=sorted(q["quote_id"] for q in peers),
-                methods=methods)
+                methods=methods, comparison=select_strategies(d, fresh, ref, sources))
 
 
 def final_reference(entry, d, quotes, sources, now):
@@ -167,6 +219,41 @@ def summarize(rows, name, selection):
                 scored_fights=len(losses), all_fight_log_loss=average(losses))
 
 
+def score_strategies(entry, d, quotes, sources, now, settlement):
+    results = {}
+    for name, pick in entry["comparison"]["picks"].items():
+        if pick is None:
+            continue
+        final = final_reference({**entry, **pick}, d, quotes, sources, now)
+        side = pick["side"]
+        result = dict(status="pending", profit_units=None, final_status=final["status"],
+                      final_quote_id=final.get("quote_id"),
+                      probability_move=final.get("movement", {}).get(side))
+        if settlement:
+            target = settlement["target"]
+            if target is None:
+                result.update(status="void", profit_units=0)
+            else:
+                won = target == int(side == "fighter")
+                price = pick["prices"][SIDES.index(side)]
+                result.update(status="win" if won else "loss",
+                              profit_units=round(1/implied_probability(price)-1, 12) if won else -1)
+        results[name] = result
+    return results
+
+
+def strategy_summary(rows, name):
+    results = [r["strategy_results"][name] for r in rows if name in r["strategy_results"]]
+    counts = Counter(r["status"] for r in results)
+    settled = [r["profit_units"] for r in results if r["status"] in ("win", "loss")]
+    moves = [r["probability_move"] for r in results if r["probability_move"] is not None]
+    return dict(picks=len(results), wins=counts["win"], losses=counts["loss"],
+                pending=counts["pending"], void=counts["void"], risk_units=len(settled),
+                profit_units=sum(settled), roi=average(settled), comparable_prices=len(moves),
+                better_prices=sum(v > 0 for v in moves), unchanged_prices=sum(v == 0 for v in moves),
+                mean_probability_move=average(moves))
+
+
 def track(decisions, settlements, quotes, metadata, now, previous=None):
     sources = {m["quote_id"]: m for m in metadata}
     by_match = defaultdict(list)
@@ -195,10 +282,18 @@ def track(decisions, settlements, quotes, metadata, now, previous=None):
         final = final_reference(entry, d, match, sources, now)
         result = outcomes.get(d["decision_id"], {}) if now >= utc(entry["start"]) else {}
         rows.append(dict(entry=entry, final=final, target=result.get("target"),
+                         strategy_results=score_strategies(entry, d, match, sources, now, result),
                          settlement_id=result.get("settlement_id")))
     if prior:
         raise ValueError("Previously recorded margin decision disappeared")
-    return dict(version=1, start_utc=START, paper_only=True, execution_enabled=False,
+    longshots = [r for r in rows if r["entry"]["comparison"].get("underdog_probability", 1) <= .25]
+    comparison = dict(slope=SLOPE, trained_through="2026-12-12", training_fights=1324,
+                      eligibility=dict(Counter(r["entry"]["comparison"]["status"] for r in rows)),
+                      strategies={name: strategy_summary(rows, name) for name in STRATEGIES},
+                      against_longshots={name: strategy_summary(longshots, name)
+                                         for name in STRATEGIES[1:]})
+    return dict(version=2, start_utc=START, paper_only=True, execution_enabled=False,
+                strategy_comparison=comparison,
                 benchmark="Last fresh same-book price 15–90 minutes before the card start recorded at capture, at least 15 minutes before the original start. Positive movement means a better entry price.",
                 threshold=0.05, decisions=len(rows), missed_before_start=missed,
                 final_coverage=dict(Counter(r["final"]["status"] for r in rows)),
