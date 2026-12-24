@@ -1,7 +1,7 @@
 {
   "availability_status": "available",
   "bayesian_total_calibration": {
-    "artifact_sha256": "90a07f28f4ad5c47f373c8d884164b3fc700f024c4cee83c781be3884f91ccfd",
+    "artifact_sha256": "a90f9184f0dd1967de16f8a3f247d1fef8d719763fbbac9228f7a51d2fb32829",
     "policy_version": "bayesian-logistic-total-calibration-v1",
     "status": "available",
     "trained_through": "2026-12-12"
@@ -12,7 +12,7 @@
   "event_title": "UFC Fight Night: Rodriguez vs. Garcia",
   "event_url": "http://ufcstats.com/event-details/6bbb8dc6e128779e",
   "execution_enabled": false,
-  "forecast_issued_at_utc": "2026-12-21T02:43:26+00:00",
+  "forecast_issued_at_utc": "2026-12-24T03:40:12+00:00",
   "forecast_matchup_count": 13,
   "interval_seconds": 150,
   "matchup_count": 13,
@@ -22,10 +22,10 @@
       "division": "Featherweight",
       "fighter_id": "cbf5e6f231b55443",
       "fighter_name": "Yair Rodriguez",
-      "fighter_win_probability": 0.2917655757292993,
+      "fighter_win_probability": 0.29234561935678793,
       "forecast_status": "candidate_model",
       "joint_outcome_grid": {
-        "decision_mass_before_scheduled_end": 0.04491195056870778,
+        "decision_mass_before_scheduled_end": 0.04459558030281042,
         "execution_enabled": false,
         "limitations": [
           "interval_times_not_exact_finish_times",
@@ -37,433 +37,433 @@
           {
             "end_seconds": 150,
             "outcome": "fighter_ko_tko",
-            "probability": 0.014279505781155413,
+            "probability": 0.014311938727712333,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "fighter_submission",
-            "probability": 0.009419126431139884,
+            "probability": 0.009365051626658114,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "fighter_decision",
-            "probability": 0.00020187919613625329,
+            "probability": 0.0002002341313160576,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "fighter_other",
-            "probability": 2.9703785414671617e-05,
+            "probability": 2.8242133195466716e-05,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "opponent_ko_tko",
-            "probability": 0.06701404279889733,
+            "probability": 0.0663603889015679,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "opponent_submission",
-            "probability": 0.006363966700903452,
+            "probability": 0.006405108809834276,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "opponent_decision",
-            "probability": 0.00048338186470569204,
+            "probability": 0.0004785232509491938,
             "start_seconds": 0
           },
           {
             "end_seconds": 300,
             "outcome": "fighter_ko_tko",
-            "probability": 0.012251865725156439,
+            "probability": 0.012294688324069478,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "fighter_submission",
-            "probability": 0.008672194228170694,
+            "probability": 0.008634662178678983,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "fighter_decision",
-            "probability": 0.0002982901591333125,
+            "probability": 0.00029601940214495895,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "fighter_other",
-            "probability": 3.0005536373749566e-05,
+            "probability": 2.8549659711527584e-05,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "opponent_ko_tko",
-            "probability": 0.05748484493157037,
+            "probability": 0.05703961509757124,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "opponent_submission",
-            "probability": 0.005762996889097512,
+            "probability": 0.005809030040378639,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "opponent_decision",
-            "probability": 0.0007035590964943015,
+            "probability": 0.0006970087033995578,
             "start_seconds": 150
           },
           {
             "end_seconds": 450,
             "outcome": "fighter_ko_tko",
-            "probability": 0.010546170170217107,
+            "probability": 0.010594580399373787,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "fighter_submission",
-            "probability": 0.00801033833785294,
+            "probability": 0.007985970619516187,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "fighter_decision",
-            "probability": 0.00044217051483939207,
+            "probability": 0.00043898474485714293,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "fighter_other",
-            "probability": 3.040846407795054e-05,
+            "probability": 2.8950199273664853e-05,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "opponent_ko_tko",
-            "probability": 0.04947028404657506,
+            "probability": 0.04918032925864114,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "opponent_submission",
-            "probability": 0.00523567121230681,
+            "probability": 0.005284792193335085,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "opponent_decision",
-            "probability": 0.001027340257211646,
+            "probability": 0.0010184050392641334,
             "start_seconds": 300
           },
           {
             "end_seconds": 600,
             "outcome": "fighter_ko_tko",
-            "probability": 0.009101581822280484,
+            "probability": 0.009152282871038938,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "fighter_submission",
-            "probability": 0.007418263930811041,
+            "probability": 0.007404393675837583,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "fighter_decision",
-            "probability": 0.0006571585904744045,
+            "probability": 0.0006526165987887525,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "fighter_other",
-            "probability": 3.089705823761509e-05,
+            "probability": 2.94294140169708e-05,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "opponent_ko_tko",
-            "probability": 0.042683989124334215,
+            "probability": 0.04250947229192316,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "opponent_submission",
-            "probability": 0.004768984421675501,
+            "probability": 0.004819829142406143,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "opponent_decision",
-            "probability": 0.0015040337699901024,
+            "probability": 0.0014917028317510482,
             "start_seconds": 450
           },
           {
             "end_seconds": 750,
             "outcome": "fighter_ko_tko",
-            "probability": 0.007868364227871577,
+            "probability": 0.007919129166665753,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "fighter_submission",
-            "probability": 0.006881754510285674,
+            "probability": 0.006876280956740505,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "fighter_decision",
-            "probability": 0.000978354110928295,
+            "probability": 0.0009717826064185348,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "fighter_other",
-            "probability": 3.144743679243213e-05,
+            "probability": 2.996497990797579e-05,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "opponent_ko_tko",
-            "probability": 0.03689190416144257,
+            "probability": 0.03680292310407118,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "opponent_submission",
-            "probability": 0.004351359007018274,
+            "probability": 0.004402888531500301,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "opponent_decision",
-            "probability": 0.0022056994913730497,
+            "probability": 0.0021884992772217378,
             "start_seconds": 600
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_ko_tko",
-            "probability": 0.006805086421930635,
+            "probability": 0.006854444427784787,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_submission",
-            "probability": 0.006386717160792252,
+            "probability": 0.0063879949763505466,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_decision",
-            "probability": 0.0014571476863542287,
+            "probability": 0.0014475279839570431,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_other",
-            "probability": 3.202100706447635e-05,
+            "probability": 3.0520609886454706e-05,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "opponent_ko_tko",
-            "probability": 0.0318991238680111,
+            "probability": 0.03187320644204225,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "opponent_submission",
-            "probability": 0.003971966165959944,
+            "probability": 0.0040233756077608825,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "opponent_decision",
-            "probability": 0.0032360610828763153,
+            "probability": 0.003211865435266445,
             "start_seconds": 750
           },
           {
             "end_seconds": 1050,
             "outcome": "fighter_ko_tko",
-            "probability": 0.005876381680632249,
+            "probability": 0.0059233894068922025,
             "start_seconds": 900
           },
           {
             "end_seconds": 1050,
             "outcome": "fighter_submission",
-            "probability": 0.005918114353678967,
+            "probability": 0.005924868424052916,
             "start_seconds": 900
           },
           {
             "end_seconds": 1050,
             "outcome": "fighter_decision",
-            "probability": 0.002166896806322801,
+            "probability": 0.002152722285347686,
             "start_seconds": 900
           },
           {
             "end_seconds": 1050,
             "outcome": "fighter_other",
-            "probability": 3.2554563867670994e-05,
+            "probability": 3.103670556588026e-05,
             "start_seconds": 900
           },
           {
             "end_seconds": 1050,
             "outcome": "opponent_ko_tko",
-            "probability": 0.027539344564210845,
+            "probability": 0.027559566916060287,
             "start_seconds": 900
           },
           {
             "end_seconds": 1050,
             "outcome": "opponent_submission",
-            "probability": 0.0036200396417729232,
+            "probability": 0.0036706811217797172,
             "start_seconds": 900
           },
           {
             "end_seconds": 1050,
             "outcome": "opponent_decision",
-            "probability": 0.004740391817085561,
+            "probability": 0.004706211789575379,
             "start_seconds": 900
           },
           {
             "end_seconds": 1200,
             "outcome": "fighter_ko_tko",
-            "probability": 0.005051192148130284,
+            "probability": 0.005095263032414749,
             "start_seconds": 1050
           },
           {
             "end_seconds": 1200,
             "outcome": "fighter_submission",
-            "probability": 0.005458792217216145,
+            "probability": 0.005470048211358219,
             "start_seconds": 1050
           },
           {
             "end_seconds": 1200,
             "outcome": "fighter_decision",
-            "probability": 0.003207601663072741,
+            "probability": 0.003186745231635695,
             "start_seconds": 1050
           },
           {
             "end_seconds": 1200,
             "outcome": "fighter_other",
-            "probability": 3.294551635476415e-05,
+            "probability": 3.14163932313826e-05,
             "start_seconds": 1050
           },
           {
             "end_seconds": 1200,
             "outcome": "opponent_ko_tko",
-            "probability": 0.023666606326448944,
+            "probability": 0.023720143991232064,
             "start_seconds": 1050
           },
           {
             "end_seconds": 1200,
             "outcome": "opponent_submission",
-            "probability": 0.0032841928734073838,
+            "probability": 0.0033335044363071373,
             "start_seconds": 1050
           },
           {
             "end_seconds": 1200,
             "outcome": "opponent_decision",
-            "probability": 0.006912247991217418,
+            "probability": 0.006864104596241354,
             "start_seconds": 1050
           },
           {
             "end_seconds": 1350,
             "outcome": "fighter_ko_tko",
-            "probability": 0.0043015994426805594,
+            "probability": 0.0043423690852181325,
             "start_seconds": 1200
           },
           {
             "end_seconds": 1350,
             "outcome": "fighter_submission",
-            "probability": 0.004988407910116126,
+            "probability": 0.005003425060192078,
             "start_seconds": 1200
           },
           {
             "end_seconds": 1350,
             "outcome": "fighter_decision",
-            "probability": 0.00470408125596615,
+            "probability": 0.004673803872142249,
             "start_seconds": 1200
           },
           {
             "end_seconds": 1350,
             "outcome": "fighter_other",
-            "probability": 3.303185323406998e-05,
+            "probability": 3.150654881587548e-05,
             "start_seconds": 1200
           },
           {
             "end_seconds": 1350,
             "outcome": "opponent_ko_tko",
-            "probability": 0.020149791566537782,
+            "probability": 0.020226747593759115,
             "start_seconds": 1200
           },
           {
             "end_seconds": 1350,
             "outcome": "opponent_submission",
-            "probability": 0.002951862791939763,
+            "probability": 0.002999295238795636,
             "start_seconds": 1200
           },
           {
             "end_seconds": 1350,
             "outcome": "opponent_decision",
-            "probability": 0.009985655214526122,
+            "probability": 0.009918822522533446,
             "start_seconds": 1200
           },
           {
             "end_seconds": 1500,
             "outcome": "fighter_ko_tko",
-            "probability": 0.004100072529215861,
+            "probability": 0.004182393276488618,
             "start_seconds": 1350
           },
           {
             "end_seconds": 1500,
             "outcome": "fighter_submission",
-            "probability": 0.006318310730199718,
+            "probability": 0.006395341539540073,
             "start_seconds": 1350
           },
           {
             "end_seconds": 1500,
             "outcome": "fighter_decision",
-            "probability": 0.11977913739607628,
+            "probability": 0.119890574169574,
             "start_seconds": 1350
           },
           {
             "end_seconds": 1500,
             "outcome": "fighter_other",
-            "probability": 5.390099272593539e-05,
+            "probability": 5.182572646138419e-05,
             "start_seconds": 1350
           },
           {
             "end_seconds": 1500,
             "outcome": "opponent_ko_tko",
-            "probability": 0.014034321365529203,
+            "probability": 0.014265092207215072,
             "start_seconds": 1350
           },
           {
             "end_seconds": 1500,
             "outcome": "opponent_submission",
-            "probability": 0.003578218964864399,
+            "probability": 0.003669512421121183,
             "start_seconds": 1350
           },
           {
             "end_seconds": 1500,
             "outcome": "opponent_decision",
-            "probability": 0.24649205782006733,
+            "probability": 0.246674748706532,
             "start_seconds": 1350
           },
           {
             "end_seconds": 1500,
             "outcome": "fighter_decision",
-            "probability": 0.00788210237631805,
+            "probability": 0.00799464997395529,
             "start_seconds": 1500
           },
           {
             "end_seconds": 1500,
             "outcome": "opponent_decision",
-            "probability": 0.016220484442649886,
+            "probability": 0.016448985143175502,
             "start_seconds": 1500
           }
         ],
@@ -472,31 +472,31 @@
       },
       "matchup_id": "matchup_3659eaaad9e0158ebe78d37a7e95e50fd539c4bdc36bb4108da5c1ddb3fd1937",
       "method_probabilities": {
-        "decision": 0.4352857326038193,
-        "ko_tko": 0.451016072702828,
-        "other": 0.0003369162141433358,
-        "submission": 0.1133612784792094
+        "decision": 0.4356045382960472,
+        "ko_tko": 0.45020796452174205,
+        "other": 0.000321442370066583,
+        "submission": 0.11386605481214418
       },
       "opponent_id": "97cf1a2c7c5e7889",
       "opponent_name": "Steve Garcia",
       "schedule_basis": "ufcstats_first_listed_main_event",
       "scheduled_rounds": 5,
       "terminal_probabilities": {
-        "fighter_decision": 0.14177481975562192,
-        "fighter_ko_tko": 0.08018181994927061,
-        "fighter_other": 0.0003369162141433358,
-        "fighter_submission": 0.06947201981026344,
-        "opponent_decision": 0.2935109128481974,
-        "opponent_ko_tko": 0.3708342527535574,
+        "fighter_decision": 0.1419056610001374,
+        "fighter_ko_tko": 0.08067047871765877,
+        "fighter_other": 0.000321442370066583,
+        "fighter_submission": 0.06944803726892519,
+        "opponent_decision": 0.29369887729590977,
+        "opponent_ko_tko": 0.3695374858040833,
         "opponent_other": 0.0,
-        "opponent_submission": 0.04388925866894596
+        "opponent_submission": 0.044418017543218995
       },
       "total_round_over_probabilities": {
-        "0.5": 0.9022083934416474,
-        "1.5": 0.7422422538725701,
-        "2.5": 0.616868462209055,
-        "3.5": 0.513186615388495,
-        "4.5": 0.41845860661764667
+        "0.5": 0.9028505124187668,
+        "1.5": 0.7435189265585512,
+        "2.5": 0.6182677311102628,
+        "3.5": 0.5144703189779402,
+        "4.5": 0.41957312316406303
       },
       "total_round_over_probability_posteriors": {
         "0.5": {
@@ -510,16 +510,16 @@
           "status": "unavailable"
         },
         "2.5": {
-          "calibration_artifact_sha256": "90a07f28f4ad5c47f373c8d884164b3fc700f024c4cee83c781be3884f91ccfd",
+          "calibration_artifact_sha256": "a90f9184f0dd1967de16f8a3f247d1fef8d719763fbbac9228f7a51d2fb32829",
           "calibration_trained_through": "2026-12-12",
           "calibration_training_events": 19,
           "calibration_training_fights": 242,
-          "nominal_over_probability": 0.616868462209055,
+          "nominal_over_probability": 0.6182677311102628,
           "policy_version": "bayesian-logistic-total-calibration-v1",
           "posterior_interval_mass": 0.8,
-          "posterior_lower_over_probability": 0.5606773698505375,
-          "posterior_mean_over_probability": 0.5946957719192971,
-          "posterior_upper_over_probability": 0.630903196781354,
+          "posterior_lower_over_probability": 0.5614247388065197,
+          "posterior_mean_over_probability": 0.5958373724082263,
+          "posterior_upper_over_probability": 0.6324549457805104,
           "schedule_contract_version": "verified-pre-fight-schedule-v1",
           "status": "available"
         },
@@ -540,10 +540,10 @@
       "division": "Welterweight",
       "fighter_id": "8a1f3b5c526cd6e6",
       "fighter_name": "Daniel Rodriguez",
-      "fighter_win_probability": 0.3002849509954402,
+      "fighter_win_probability": 0.300254481248835,
       "forecast_status": "candidate_model",
       "joint_outcome_grid": {
-        "decision_mass_before_scheduled_end": 0.0401046204992305,
+        "decision_mass_before_scheduled_end": 0.04043104570206557,
         "execution_enabled": false,
         "limitations": [
           "interval_times_not_exact_finish_times",
@@ -555,265 +555,265 @@
           {
             "end_seconds": 150,
             "outcome": "fighter_ko_tko",
-            "probability": 0.026437463000471645,
+            "probability": 0.026542692704795957,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "fighter_submission",
-            "probability": 0.013771456160097121,
+            "probability": 0.013761894806692872,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "fighter_decision",
-            "probability": 0.0007653626043127413,
+            "probability": 0.0007746090675442592,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "fighter_other",
-            "probability": 5.811840574205822e-05,
+            "probability": 5.607239171391314e-05,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "opponent_ko_tko",
-            "probability": 0.0615798787780727,
+            "probability": 0.061632060427668126,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "opponent_submission",
-            "probability": 0.029303323156407136,
+            "probability": 0.02922732665168782,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "opponent_decision",
-            "probability": 0.002095554028340972,
+            "probability": 0.0021237786565679894,
             "start_seconds": 0
           },
           {
             "end_seconds": 300,
             "outcome": "fighter_ko_tko",
-            "probability": 0.021283349303592235,
+            "probability": 0.02135378409778808,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "fighter_submission",
-            "probability": 0.012115767623950975,
+            "probability": 0.01210378248009412,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "fighter_decision",
-            "probability": 0.0011869223399281863,
+            "probability": 0.0011989243790668717,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "fighter_other",
-            "probability": 5.722073150976563e-05,
+            "probability": 5.512910225125301e-05,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "opponent_ko_tko",
-            "probability": 0.04991037672597454,
+            "probability": 0.04993388328472002,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "opponent_submission",
-            "probability": 0.02523880636966949,
+            "probability": 0.025165870191617586,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "opponent_decision",
-            "probability": 0.00320051562492465,
+            "probability": 0.0032381383592101063,
             "start_seconds": 150
           },
           {
             "end_seconds": 450,
             "outcome": "fighter_ko_tko",
-            "probability": 0.017167825015468652,
+            "probability": 0.01721340921930901,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "fighter_submission",
-            "probability": 0.010680144184211595,
+            "probability": 0.010666603813540744,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "fighter_decision",
-            "probability": 0.0018443038757123972,
+            "probability": 0.0018593587157259993,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "fighter_other",
-            "probability": 5.64479569555502e-05,
+            "probability": 5.430939157853662e-05,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "opponent_ko_tko",
-            "probability": 0.04053199456329841,
+            "probability": 0.04053649312879198,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "opponent_submission",
-            "probability": 0.021780901875583323,
+            "probability": 0.02171185793829193,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "opponent_decision",
-            "probability": 0.00489774478126416,
+            "probability": 0.0049470207112736345,
             "start_seconds": 300
           },
           {
             "end_seconds": 600,
             "outcome": "fighter_ko_tko",
-            "probability": 0.013828773992284578,
+            "probability": 0.013856463832160278,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "fighter_submission",
-            "probability": 0.009401483582508497,
+            "probability": 0.009386954044270831,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "fighter_decision",
-            "probability": 0.002861776738328342,
+            "probability": 0.002879572712215035,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "fighter_other",
-            "probability": 5.56078553612597e-05,
+            "probability": 5.342720162632408e-05,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "opponent_ko_tko",
-            "probability": 0.03286988608783327,
+            "probability": 0.03286173432250906,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "opponent_submission",
-            "probability": 0.018770506890800207,
+            "probability": 0.018705766042933065,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "opponent_decision",
-            "probability": 0.007484545705713626,
+            "probability": 0.007547194262802374,
             "start_seconds": 450
           },
           {
             "end_seconds": 750,
             "outcome": "fighter_ko_tko",
-            "probability": 0.011061789283884408,
+            "probability": 0.011076572657061714,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "fighter_submission",
-            "probability": 0.008218432069886063,
+            "probability": 0.00820333954668989,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "fighter_decision",
-            "probability": 0.004409733269573444,
+            "probability": 0.004428538085521183,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "fighter_other",
-            "probability": 5.4399807819589764e-05,
+            "probability": 5.219361608911012e-05,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "opponent_ko_tko",
-            "probability": 0.026471083863661912,
+            "probability": 0.026454664301567413,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "opponent_submission",
-            "probability": 0.016063842767585143,
+            "probability": 0.01600373961932927,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "opponent_decision",
-            "probability": 0.01135816153113198,
+            "probability": 0.011433910752138121,
             "start_seconds": 600
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_ko_tko",
-            "probability": 0.009851536494050185,
+            "probability": 0.009841504751797877,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_submission",
-            "probability": 0.009905275644018793,
+            "probability": 0.009852396739909557,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_decision",
-            "probability": 0.11735788299994719,
+            "probability": 0.11715187531556535,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_other",
-            "probability": 8.615831153620212e-05,
+            "probability": 8.225030384552344e-05,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "opponent_ko_tko",
-            "probability": 0.01734774096835094,
+            "probability": 0.017322833599364814,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "opponent_submission",
-            "probability": 0.018443252612812953,
+            "probability": 0.018310640181822914,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "opponent_decision",
-            "probability": 0.2929753874004398,
+            "probability": 0.2931956517445898,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_decision",
-            "probability": 0.007767719744288793,
+            "probability": 0.007748822271980724,
             "start_seconds": 900
           },
           {
             "end_seconds": 900,
             "outcome": "opponent_decision",
-            "probability": 0.019391545272694453,
+            "probability": 0.019392954574279215,
             "start_seconds": 900
           }
         ],
@@ -822,29 +822,29 @@
       },
       "matchup_id": "matchup_77f00fb8b39fbc770314f7aee1a1a78f26cbd113f2b917fabf7b734b857c5c0b",
       "method_probabilities": {
-        "decision": 0.47759715591660074,
-        "ko_tko": 0.32834169807694347,
-        "other": 0.0003679530689244257,
-        "submission": 0.1936931929375313
+        "decision": 0.4779203496084806,
+        "ko_tko": 0.3286260963275343,
+        "other": 0.00035338200710466046,
+        "submission": 0.1931001720568806
       },
       "opponent_id": "5a229cbd9cdd28ca",
       "opponent_name": "Roberto Soldic",
       "schedule_basis": "ufc_standard_non_main_non_title",
       "scheduled_rounds": 3,
       "terminal_probabilities": {
-        "fighter_decision": 0.1361937015720911,
-        "fighter_ko_tko": 0.09963073708975172,
-        "fighter_other": 0.0003679530689244257,
-        "fighter_submission": 0.06409255926467304,
-        "opponent_decision": 0.34140345434450964,
-        "opponent_ko_tko": 0.22871096098719174,
+        "fighter_decision": 0.13604170054761944,
+        "fighter_ko_tko": 0.09988442726291291,
+        "fighter_other": 0.00035338200710466046,
+        "fighter_submission": 0.06397497143119801,
+        "opponent_decision": 0.3418786490608612,
+        "opponent_ko_tko": 0.2287416690646214,
         "opponent_other": 0.0,
-        "opponent_submission": 0.12960063367285826
+        "opponent_submission": 0.12912520062568258
       },
       "total_round_over_probabilities": {
-        "0.5": 0.8659888438665555,
-        "1.5": 0.6560365228945114,
-        "2.5": 0.49312649944813924
+        "0.5": 0.865881565293329,
+        "1.5": 0.6558430004800693,
+        "2.5": 0.4928989294831557
       },
       "total_round_over_probability_posteriors": {
         "0.5": {
@@ -858,16 +858,16 @@
           "status": "unavailable"
         },
         "2.5": {
-          "calibration_artifact_sha256": "90a07f28f4ad5c47f373c8d884164b3fc700f024c4cee83c781be3884f91ccfd",
+          "calibration_artifact_sha256": "a90f9184f0dd1967de16f8a3f247d1fef8d719763fbbac9228f7a51d2fb32829",
           "calibration_trained_through": "2026-12-12",
           "calibration_training_events": 19,
           "calibration_training_fights": 242,
-          "nominal_over_probability": 0.49312649944813924,
+          "nominal_over_probability": 0.4928989294831557,
           "policy_version": "bayesian-logistic-total-calibration-v1",
           "posterior_interval_mass": 0.8,
-          "posterior_lower_over_probability": 0.4922633773988814,
-          "posterior_mean_over_probability": 0.4944481449227025,
-          "posterior_upper_over_probability": 0.4964797730426685,
+          "posterior_lower_over_probability": 0.4920072272184435,
+          "posterior_mean_over_probability": 0.4942643174473365,
+          "posterior_upper_over_probability": 0.4963632042705266,
           "schedule_contract_version": "verified-pre-fight-schedule-v1",
           "status": "available"
         }
@@ -878,10 +878,10 @@
       "division": "Welterweight",
       "fighter_id": "c68c68efaa5ca6ef",
       "fighter_name": "Chidi Njokuani",
-      "fighter_win_probability": 0.341431571237255,
+      "fighter_win_probability": 0.34093394095389457,
       "forecast_status": "candidate_model",
       "joint_outcome_grid": {
-        "decision_mass_before_scheduled_end": 0.039932368512267946,
+        "decision_mass_before_scheduled_end": 0.040251632830179004,
         "execution_enabled": false,
         "limitations": [
           "interval_times_not_exact_finish_times",
@@ -893,265 +893,265 @@
           {
             "end_seconds": 150,
             "outcome": "fighter_ko_tko",
-            "probability": 0.023651287367966498,
+            "probability": 0.023714250172131645,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "fighter_submission",
-            "probability": 0.006672800815004313,
+            "probability": 0.006688066818956284,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "fighter_decision",
-            "probability": 0.0014886452932980753,
+            "probability": 0.0015120420415937856,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "fighter_other",
-            "probability": 5.841867822430875e-05,
+            "probability": 5.651766760123257e-05,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "opponent_ko_tko",
-            "probability": 0.07553824932561504,
+            "probability": 0.07587349083356178,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "opponent_submission",
-            "probability": 0.0432161371990853,
+            "probability": 0.04341859167149925,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "opponent_decision",
-            "probability": 0.0014899445374395486,
+            "probability": 0.0015106157982140932,
             "start_seconds": 0
           },
           {
             "end_seconds": 300,
             "outcome": "fighter_ko_tko",
-            "probability": 0.018658174966698218,
+            "probability": 0.018683474654608147,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "fighter_submission",
-            "probability": 0.0057527223415656265,
+            "probability": 0.005760522292429881,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "fighter_decision",
-            "probability": 0.0022622493630561507,
+            "probability": 0.0022918778283725163,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "fighter_other",
-            "probability": 5.636189934553103e-05,
+            "probability": 5.441698202350213e-05,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "opponent_ko_tko",
-            "probability": 0.05999473154073519,
+            "probability": 0.06020008473031588,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "opponent_submission",
-            "probability": 0.03647472812984488,
+            "probability": 0.03661145367688422,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "opponent_decision",
-            "probability": 0.002229899921399007,
+            "probability": 0.002255581653839173,
             "start_seconds": 150
           },
           {
             "end_seconds": 450,
             "outcome": "fighter_ko_tko",
-            "probability": 0.014758628046667095,
+            "probability": 0.014759819579786618,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "fighter_submission",
-            "probability": 0.004972801395805985,
+            "probability": 0.0049750594110887746,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "fighter_decision",
-            "probability": 0.003447086411084151,
+            "probability": 0.0034833267212695945,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "fighter_other",
-            "probability": 5.452327865035205e-05,
+            "probability": 5.2536341309959916e-05,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "opponent_ko_tko",
-            "probability": 0.04777731758894755,
+            "probability": 0.04789379938694258,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "opponent_submission",
-            "probability": 0.030867441317789516,
+            "probability": 0.030955182243390087,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "opponent_decision",
-            "probability": 0.003346286273513239,
+            "probability": 0.003377055796876658,
             "start_seconds": 300
           },
           {
             "end_seconds": 600,
             "outcome": "fighter_ko_tko",
-            "probability": 0.011663292031372122,
+            "probability": 0.011649462528274528,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "fighter_submission",
-            "probability": 0.004294643832092413,
+            "probability": 0.004292755165166214,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "fighter_decision",
-            "probability": 0.0052476178676955625,
+            "probability": 0.005289302406914842,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "fighter_other",
-            "probability": 5.269587773107496e-05,
+            "probability": 5.067416903556406e-05,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "opponent_ko_tko",
-            "probability": 0.038012702591846734,
+            "probability": 0.0380682504005643,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "opponent_submission",
-            "probability": 0.026098018511796425,
+            "probability": 0.026148765816033974,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "opponent_decision",
-            "probability": 0.005016942778609643,
+            "probability": 0.005051488368648955,
             "start_seconds": 450
           },
           {
             "end_seconds": 750,
             "outcome": "fighter_ko_tko",
-            "probability": 0.00915378362886672,
+            "probability": 0.009131195355407842,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "fighter_submission",
-            "probability": 0.003683473251522884,
+            "probability": 0.0036785009549757555,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "fighter_decision",
-            "probability": 0.007933714434218348,
+            "probability": 0.00797626344713604,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "fighter_other",
-            "probability": 5.057963053554381e-05,
+            "probability": 4.8541182560679994e-05,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "opponent_ko_tko",
-            "probability": 0.030035859423377814,
+            "probability": 0.030049928946941147,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "opponent_submission",
-            "probability": 0.021913854263096992,
+            "probability": 0.02193642904130789,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "opponent_decision",
-            "probability": 0.0074699816319542265,
+            "probability": 0.007504078767313352,
             "start_seconds": 600
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_ko_tko",
-            "probability": 0.007492404270188332,
+            "probability": 0.007439047279180112,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_submission",
-            "probability": 0.004080158997063935,
+            "probability": 0.004050938554361037,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_decision",
-            "probability": 0.19405215984226581,
+            "probability": 0.19347369657520733,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_other",
-            "probability": 7.362366578474894e-05,
+            "probability": 7.013972443736933e-05,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "opponent_ko_tko",
-            "probability": 0.018090611150786664,
+            "probability": 0.018042375073289693,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "opponent_submission",
-            "probability": 0.02312324656295502,
+            "probability": 0.023013441117653355,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "opponent_decision",
-            "probability": 0.1770861521061435,
+            "probability": 0.1764386352703488,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_decision",
-            "probability": 0.011819724050551239,
+            "probability": 0.011751513100065317,
             "start_seconds": 900
           },
           {
             "end_seconds": 900,
             "outcome": "opponent_decision",
-            "probability": 0.010786323907808761,
+            "probability": 0.010716810452480132,
             "start_seconds": 900
           }
         ],
@@ -1160,29 +1160,29 @@
       },
       "matchup_id": "matchup_2cf21067db836dab2fcad48a3a72222de3d4229cbcd8f54ed78f4570a91515ae",
       "method_probabilities": {
-        "decision": 0.43367672841903726,
-        "ko_tko": 0.35482704193306797,
-        "other": 0.0003462030302715595,
-        "submission": 0.21115002661762328
+        "decision": 0.4326322882282806,
+        "ko_tko": 0.3555051789410043,
+        "other": 0.00033282606696830795,
+        "submission": 0.21152970676374672
       },
       "opponent_id": "e4a47b07044ddd72",
       "opponent_name": "Ignacio Bahamondes",
       "schedule_basis": "ufc_standard_non_main_non_title",
       "scheduled_rounds": 3,
       "terminal_probabilities": {
-        "fighter_decision": 0.22625119726216933,
-        "fighter_ko_tko": 0.08537757031175898,
-        "fighter_other": 0.0003462030302715595,
-        "fighter_submission": 0.029456600633055156,
-        "opponent_decision": 0.20742553115686793,
-        "opponent_ko_tko": 0.269449471621309,
+        "fighter_decision": 0.22577802212055942,
+        "fighter_ko_tko": 0.08537724956938889,
+        "fighter_other": 0.00033282606696830795,
+        "fighter_submission": 0.029445843196977947,
+        "opponent_decision": 0.20685426610772117,
+        "opponent_ko_tko": 0.27012792937161545,
         "opponent_other": 0.0,
-        "opponent_submission": 0.1816934259845681
+        "opponent_submission": 0.18208386356676878
       },
       "total_round_over_probabilities": {
-        "0.5": 0.847884516783367,
-        "1.5": 0.6172315643082646,
-        "2.5": 0.4466044045535482
+        "0.5": 0.8472264249964417,
+        "1.5": 0.6158722336973042,
+        "2.5": 0.44499659714702305
       },
       "total_round_over_probability_posteriors": {
         "0.5": {
@@ -1196,16 +1196,16 @@
           "status": "unavailable"
         },
         "2.5": {
-          "calibration_artifact_sha256": "90a07f28f4ad5c47f373c8d884164b3fc700f024c4cee83c781be3884f91ccfd",
+          "calibration_artifact_sha256": "a90f9184f0dd1967de16f8a3f247d1fef8d719763fbbac9228f7a51d2fb32829",
           "calibration_trained_through": "2026-12-12",
           "calibration_training_events": 19,
           "calibration_training_fights": 242,
-          "nominal_over_probability": 0.4466044045535482,
+          "nominal_over_probability": 0.44499659714702305,
           "policy_version": "bayesian-logistic-total-calibration-v1",
           "posterior_interval_mass": 0.8,
-          "posterior_lower_over_probability": 0.43995944384893576,
-          "posterior_mean_over_probability": 0.4568441673278453,
-          "posterior_upper_over_probability": 0.47257787650645405,
+          "posterior_lower_over_probability": 0.43815530032561584,
+          "posterior_mean_over_probability": 0.4555428496676138,
+          "posterior_upper_over_probability": 0.47174720972439094,
           "schedule_contract_version": "verified-pre-fight-schedule-v1",
           "status": "available"
         }
@@ -1216,10 +1216,10 @@
       "division": "Welterweight",
       "fighter_id": "b997be68943010fc",
       "fighter_name": "Geoff Neal",
-      "fighter_win_probability": 0.5514549195279201,
+      "fighter_win_probability": 0.5518572586730721,
       "forecast_status": "candidate_model",
       "joint_outcome_grid": {
-        "decision_mass_before_scheduled_end": 0.04072800137799873,
+        "decision_mass_before_scheduled_end": 0.04081075431519158,
         "execution_enabled": false,
         "limitations": [
           "interval_times_not_exact_finish_times",
@@ -1231,265 +1231,265 @@
           {
             "end_seconds": 150,
             "outcome": "fighter_ko_tko",
-            "probability": 0.04544927721533523,
+            "probability": 0.04555393639865133,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "fighter_submission",
-            "probability": 0.010798049412592341,
+            "probability": 0.010736135131874646,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "fighter_decision",
-            "probability": 0.001331770585643775,
+            "probability": 0.00134179522541562,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "fighter_other",
-            "probability": 4.85172577912398e-05,
+            "probability": 4.665373429759655e-05,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "opponent_ko_tko",
-            "probability": 0.034277600688236036,
+            "probability": 0.03417040243280667,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "opponent_submission",
-            "probability": 0.008607191065223112,
+            "probability": 0.00858866294868624,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "opponent_decision",
-            "probability": 0.0012651388626659858,
+            "probability": 0.0012721062816432652,
             "start_seconds": 0
           },
           {
             "end_seconds": 300,
             "outcome": "fighter_ko_tko",
-            "probability": 0.03793466794848941,
+            "probability": 0.03800431798689103,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "fighter_submission",
-            "probability": 0.00984930285715752,
+            "probability": 0.009791923445143227,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "fighter_decision",
-            "probability": 0.0021412806576953207,
+            "probability": 0.0021536375796315566,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "fighter_other",
-            "probability": 4.952506674499013e-05,
+            "probability": 4.7565866743435985e-05,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "opponent_ko_tko",
-            "probability": 0.02880391652477128,
+            "probability": 0.02870885768064017,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "opponent_submission",
-            "probability": 0.00768603735860813,
+            "probability": 0.00766876769791755,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "opponent_decision",
-            "probability": 0.0020033110939045575,
+            "probability": 0.002011345649305264,
             "start_seconds": 150
           },
           {
             "end_seconds": 450,
             "outcome": "fighter_ko_tko",
-            "probability": 0.03171637685956258,
+            "probability": 0.03176079713036166,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "fighter_submission",
-            "probability": 0.008999194737991541,
+            "probability": 0.00894621782159351,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "fighter_decision",
-            "probability": 0.0034487026135926343,
+            "probability": 0.00346266452653857,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "fighter_other",
-            "probability": 5.063978688084481e-05,
+            "probability": 4.8579812750573104e-05,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "opponent_ko_tko",
-            "probability": 0.024245472311039133,
+            "probability": 0.02416201499554671,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "opponent_submission",
-            "probability": 0.0068751395076605114,
+            "probability": 0.0068592561822427515,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "opponent_decision",
-            "probability": 0.003177580576869489,
+            "probability": 0.0031856748148464463,
             "start_seconds": 300
           },
           {
             "end_seconds": 600,
             "outcome": "fighter_ko_tko",
-            "probability": 0.026479593159813308,
+            "probability": 0.02650608146777365,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "fighter_submission",
-            "probability": 0.008210739315026151,
+            "probability": 0.008162188324426245,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "fighter_decision",
-            "probability": 0.0055464915322937965,
+            "probability": 0.005559604515443946,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "fighter_other",
-            "probability": 5.1705783691711115e-05,
+            "probability": 4.954638149189158e-05,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "opponent_ko_tko",
-            "probability": 0.020379344452915813,
+            "probability": 0.020307014121044565,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "opponent_submission",
-            "probability": 0.006141026835131799,
+            "probability": 0.006126665202164364,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "opponent_decision",
-            "probability": 0.005032979996044427,
+            "probability": 0.0050386229204411005,
             "start_seconds": 450
           },
           {
             "end_seconds": 750,
             "outcome": "fighter_ko_tko",
-            "probability": 0.02196175624114309,
+            "probability": 0.02197612500960249,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "fighter_submission",
-            "probability": 0.007441986843164724,
+            "probability": 0.007398185346593689,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "fighter_decision",
-            "probability": 0.008861535517856598,
+            "probability": 0.008868064309569471,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "fighter_other",
-            "probability": 5.244624517133028e-05,
+            "probability": 5.020182457368874e-05,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "opponent_ko_tko",
-            "probability": 0.01701679594194399,
+            "probability": 0.01695549393486475,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "opponent_submission",
-            "probability": 0.005449146641246852,
+            "probability": 0.005436541748190673,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "opponent_decision",
-            "probability": 0.00791920994143215,
+            "probability": 0.007917238492356335,
             "start_seconds": 600
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_ko_tko",
-            "probability": 0.022275570482471127,
+            "probability": 0.022369568176403905,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_submission",
-            "probability": 0.010215265834124396,
+            "probability": 0.010179508027086923,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_decision",
-            "probability": 0.26859140266666387,
+            "probability": 0.2687621289720333,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_other",
-            "probability": 9.460136306210418e-05,
+            "probability": 9.063376132940163e-05,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "opponent_ko_tko",
-            "probability": 0.01270083210488104,
+            "probability": 0.01271971856730961,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "opponent_submission",
-            "probability": 0.007125244057113998,
+            "probability": 0.0071261532355757,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "opponent_decision",
-            "probability": 0.23264200497761797,
+            "probability": 0.23258774731200071,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_decision",
-            "probability": 0.019854519543960523,
+            "probability": 0.019991197896850846,
             "start_seconds": 900
           },
           {
             "end_seconds": 900,
             "outcome": "opponent_decision",
-            "probability": 0.017197107534773534,
+            "probability": 0.01730045710934513,
             "start_seconds": 900
           }
         ],
@@ -1498,29 +1498,29 @@
       },
       "matchup_id": "matchup_36c148e40d4e477978bf905af4bf1c4c35966e609cec1cacb2d0ab195e379896",
       "method_probabilities": {
-        "decision": 0.5790130361010146,
-        "ko_tko": 0.3232412039306021,
-        "other": 0.00034743550334222033,
-        "submission": 0.09739832446504107
+        "decision": 0.5794522856054215,
+        "ko_tko": 0.3231943279018965,
+        "other": 0.0003331813811865876,
+        "submission": 0.0970202051114955
       },
       "opponent_id": "5442f1bc4b47eaf3",
       "opponent_name": "Chris Curtis",
       "schedule_basis": "ufc_standard_non_main_non_title",
       "scheduled_rounds": 3,
       "terminal_probabilities": {
-        "fighter_decision": 0.30977570311770647,
-        "fighter_ko_tko": 0.18581724190681476,
-        "fighter_other": 0.00034743550334222033,
-        "fighter_submission": 0.05551453900005667,
-        "opponent_decision": 0.26923733298330815,
-        "opponent_ko_tko": 0.1374239620237873,
+        "fighter_decision": 0.31013909302548326,
+        "fighter_ko_tko": 0.18617082616968406,
+        "fighter_other": 0.0003331813811865876,
+        "fighter_submission": 0.05521415809671823,
+        "opponent_decision": 0.26931319257993824,
+        "opponent_ko_tko": 0.13702350173221248,
         "opponent_other": 0.0,
-        "opponent_submission": 0.0418837854649844
+        "opponent_submission": 0.041806047014777276
       },
       "total_round_over_probabilities": {
-        "0.5": 0.8982224549125122,
-        "1.5": 0.7312413070115442,
-        "2.5": 0.5906965485646686
+        "0.5": 0.8982903078466247,
+        "1.5": 0.7314786866564724,
+        "2.5": 0.5911271130579355
       },
       "total_round_over_probability_posteriors": {
         "0.5": {
@@ -1534,16 +1534,16 @@
           "status": "unavailable"
         },
         "2.5": {
-          "calibration_artifact_sha256": "90a07f28f4ad5c47f373c8d884164b3fc700f024c4cee83c781be3884f91ccfd",
+          "calibration_artifact_sha256": "a90f9184f0dd1967de16f8a3f247d1fef8d719763fbbac9228f7a51d2fb32829",
           "calibration_trained_through": "2026-12-12",
           "calibration_training_events": 19,
           "calibration_training_fights": 242,
-          "nominal_over_probability": 0.5906965485646686,
+          "nominal_over_probability": 0.5911271130579355,
           "policy_version": "bayesian-logistic-total-calibration-v1",
           "posterior_interval_mass": 0.8,
-          "posterior_lower_over_probability": 0.5468296646305407,
-          "posterior_mean_over_probability": 0.5733943715787143,
-          "posterior_upper_over_probability": 0.6017873829384968,
+          "posterior_lower_over_probability": 0.5470558056800446,
+          "posterior_mean_over_probability": 0.5737442869049973,
+          "posterior_upper_over_probability": 0.6022678810905248,
           "schedule_contract_version": "verified-pre-fight-schedule-v1",
           "status": "available"
         }
@@ -1554,10 +1554,10 @@
       "division": "Heavyweight",
       "fighter_id": "a67f5afa8d6a1b80",
       "fighter_name": "Ryan Spann",
-      "fighter_win_probability": 0.520381554774311,
+      "fighter_win_probability": 0.5202829385141697,
       "forecast_status": "candidate_model",
       "joint_outcome_grid": {
-        "decision_mass_before_scheduled_end": 0.04316265944188023,
+        "decision_mass_before_scheduled_end": 0.04345721119587621,
         "execution_enabled": false,
         "limitations": [
           "interval_times_not_exact_finish_times",
@@ -1569,265 +1569,265 @@
           {
             "end_seconds": 150,
             "outcome": "fighter_ko_tko",
-            "probability": 0.07065060170658431,
+            "probability": 0.07096273895878047,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "fighter_submission",
-            "probability": 0.035440288174530814,
+            "probability": 0.03537075791481304,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "fighter_decision",
-            "probability": 0.0007861339625239838,
+            "probability": 0.0007931914570393005,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "fighter_other",
-            "probability": 6.227380055849031e-05,
+            "probability": 6.0054716201289374e-05,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "opponent_ko_tko",
-            "probability": 0.03044524477115361,
+            "probability": 0.030393230584735503,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "opponent_submission",
-            "probability": 0.011773865984816325,
+            "probability": 0.011755396515058079,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "opponent_decision",
-            "probability": 0.0024756127281181884,
+            "probability": 0.002507375226452433,
             "start_seconds": 0
           },
           {
             "end_seconds": 300,
             "outcome": "fighter_ko_tko",
-            "probability": 0.05574406677174081,
+            "probability": 0.05594755654766297,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "fighter_submission",
-            "probability": 0.03055842060605932,
+            "probability": 0.03048653932111049,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "fighter_decision",
-            "probability": 0.0011948522695565144,
+            "probability": 0.0012031177351524858,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "fighter_other",
-            "probability": 6.009075668241391e-05,
+            "probability": 5.786285313830469e-05,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "opponent_ko_tko",
-            "probability": 0.024184330918836854,
+            "probability": 0.024131615995720272,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "opponent_submission",
-            "probability": 0.009938792277620456,
+            "probability": 0.009919300047705606,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "opponent_decision",
-            "probability": 0.0037056669542530497,
+            "probability": 0.0037465054265040714,
             "start_seconds": 150
           },
           {
             "end_seconds": 450,
             "outcome": "fighter_ko_tko",
-            "probability": 0.04407416816010734,
+            "probability": 0.04420305016179295,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "fighter_submission",
-            "probability": 0.02640384987017361,
+            "probability": 0.026332509567482336,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "fighter_decision",
-            "probability": 0.0018198456607381218,
+            "probability": 0.0018287678979153233,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "fighter_other",
-            "probability": 5.810488755498628e-05,
+            "probability": 5.586926136349531e-05,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "opponent_ko_tko",
-            "probability": 0.019250914907037325,
+            "probability": 0.01920066660441476,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "opponent_submission",
-            "probability": 0.00840718938001499,
+            "probability": 0.00838774332639406,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "opponent_decision",
-            "probability": 0.005558437839195821,
+            "probability": 0.005609882453646494,
             "start_seconds": 300
           },
           {
             "end_seconds": 600,
             "outcome": "fighter_ko_tko",
-            "probability": 0.034785020824661714,
+            "probability": 0.03486236860581845,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "fighter_submission",
-            "probability": 0.022773316054953713,
+            "probability": 0.022704393809335022,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "fighter_decision",
-            "probability": 0.002766798747110989,
+            "probability": 0.002774869658982778,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "fighter_other",
-            "probability": 5.608417368012823e-05,
+            "probability": 5.384923686948202e-05,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "opponent_ko_tko",
-            "probability": 0.01529647425779111,
+            "probability": 0.015250347703257257,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "opponent_submission",
-            "probability": 0.0070988943895931795,
+            "probability": 0.007080155153692785,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "opponent_decision",
-            "probability": 0.008322653044006355,
+            "probability": 0.008385224503701183,
             "start_seconds": 450
           },
           {
             "end_seconds": 750,
             "outcome": "fighter_ko_tko",
-            "probability": 0.02723073150095089,
+            "probability": 0.02727258109828989,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "fighter_submission",
-            "probability": 0.019482477758413427,
+            "probability": 0.019417453356631302,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "fighter_decision",
-            "probability": 0.004172337970055152,
+            "probability": 0.0041762961341190565,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "fighter_other",
-            "probability": 5.3694139026405044e-05,
+            "probability": 5.148146244702981e-05,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "opponent_ko_tko",
-            "probability": 0.01205563811607684,
+            "probability": 0.012014560359679429,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "opponent_submission",
-            "probability": 0.005945515243567367,
+            "probability": 0.005927957983372309,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "opponent_decision",
-            "probability": 0.012360320266322052,
+            "probability": 0.012431980702363083,
             "start_seconds": 600
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_ko_tko",
-            "probability": 0.02087769496537091,
+            "probability": 0.020879197706013666,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_submission",
-            "probability": 0.020214659751179396,
+            "probability": 0.02009439492581432,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_decision",
-            "probability": 0.09559255653454604,
+            "probability": 0.0951944449785342,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_other",
-            "probability": 7.321015861709717e-05,
+            "probability": 6.990406941646116e-05,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "opponent_ko_tko",
-            "probability": 0.006801521240237893,
+            "probability": 0.006778849955584086,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "opponent_submission",
-            "probability": 0.005876547053701928,
+            "probability": 0.0058441133045964945,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "opponent_decision",
-            "probability": 0.2744716361357789,
+            "probability": 0.27468472760038215,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_decision",
-            "probability": 0.005450275568934565,
+            "probability": 0.005429687079445593,
             "start_seconds": 900
           },
           {
             "end_seconds": 900,
             "outcome": "opponent_decision",
-            "probability": 0.01564918971756672,
+            "probability": 0.01566742803857033,
             "start_seconds": 900
           }
         ],
@@ -1836,29 +1836,29 @@
       },
       "matchup_id": "matchup_dd716c0e34384b94ce2bebc11d16cac760b62b54f37e2d98e268b6c53750e1e2",
       "method_probabilities": {
-        "decision": 0.4343263173987065,
-        "ko_tko": 0.3613964081405496,
-        "other": 0.00036345791611952093,
-        "submission": 0.20391381654462454
+        "decision": 0.43443349889280847,
+        "ko_tko": 0.3618967642817497,
+        "other": 0.00034902159943606234,
+        "submission": 0.20332071522600584
       },
       "opponent_id": "cdb7b38b1b357f26",
       "opponent_name": "Louie Sutherland",
       "schedule_basis": "ufc_standard_non_main_non_title",
       "scheduled_rounds": 3,
       "terminal_probabilities": {
-        "fighter_decision": 0.11178280071346537,
-        "fighter_ko_tko": 0.25336228392941595,
-        "fighter_other": 0.00036345791611952093,
-        "fighter_submission": 0.15487301221531027,
-        "opponent_decision": 0.3225435166852411,
-        "opponent_ko_tko": 0.10803412421113363,
+        "fighter_decision": 0.11140037494118873,
+        "fighter_ko_tko": 0.2541274930783584,
+        "fighter_other": 0.00034902159943606234,
+        "fighter_submission": 0.1544060488951865,
+        "opponent_decision": 0.32303312395161976,
+        "opponent_ko_tko": 0.1077692712033913,
         "opponent_other": 0.0,
-        "opponent_submission": 0.04904080432931425
+        "opponent_submission": 0.04891466633081933
       },
       "total_round_over_probabilities": {
-        "0.5": 0.8483659788717144,
-        "1.5": 0.6174072476121428,
-        "2.5": 0.44500729112593346
+        "0.5": 0.8481572546269198,
+        "1.5": 0.6170462674269164,
+        "2.5": 0.44464274765835726
       },
       "total_round_over_probability_posteriors": {
         "0.5": {
@@ -1872,16 +1872,16 @@
           "status": "unavailable"
         },
         "2.5": {
-          "calibration_artifact_sha256": "90a07f28f4ad5c47f373c8d884164b3fc700f024c4cee83c781be3884f91ccfd",
+          "calibration_artifact_sha256": "a90f9184f0dd1967de16f8a3f247d1fef8d719763fbbac9228f7a51d2fb32829",
           "calibration_trained_through": "2026-12-12",
           "calibration_training_events": 19,
           "calibration_training_fights": 242,
-          "nominal_over_probability": 0.44500729112593346,
+          "nominal_over_probability": 0.44464274765835726,
           "policy_version": "bayesian-logistic-total-calibration-v1",
           "posterior_interval_mass": 0.8,
-          "posterior_lower_over_probability": 0.4381673961171237,
-          "posterior_mean_over_probability": 0.45555158893547,
-          "posterior_upper_over_probability": 0.4717528026918672,
+          "posterior_lower_over_probability": 0.43775830739305743,
+          "posterior_mean_over_probability": 0.45525644987673697,
+          "posterior_upper_over_probability": 0.4715643508145759,
           "schedule_contract_version": "verified-pre-fight-schedule-v1",
           "status": "available"
         }
@@ -1892,10 +1892,10 @@
       "division": "Heavyweight",
       "fighter_id": "8667caa0451d245b",
       "fighter_name": "Kennedy Nzechukwu",
-      "fighter_win_probability": 0.6301847266633818,
+      "fighter_win_probability": 0.6303326435906927,
       "forecast_status": "candidate_model",
       "joint_outcome_grid": {
-        "decision_mass_before_scheduled_end": 0.043179881411142464,
+        "decision_mass_before_scheduled_end": 0.0435213784868884,
         "execution_enabled": false,
         "limitations": [
           "interval_times_not_exact_finish_times",
@@ -1907,265 +1907,265 @@
           {
             "end_seconds": 150,
             "outcome": "fighter_ko_tko",
-            "probability": 0.081387112824831,
+            "probability": 0.08121758430407411,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "fighter_submission",
-            "probability": 0.018924160397734834,
+            "probability": 0.018910197752995548,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "fighter_decision",
-            "probability": 0.0021226889639734746,
+            "probability": 0.0021508427597069103,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "fighter_other",
-            "probability": 6.70013259762346e-05,
+            "probability": 6.462680584396687e-05,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "opponent_ko_tko",
-            "probability": 0.026909993297020884,
+            "probability": 0.02697422341507181,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "opponent_submission",
-            "probability": 0.034128764442527264,
+            "probability": 0.03399732802739991,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "opponent_decision",
-            "probability": 0.0012127185069585736,
+            "probability": 0.0012243624383152822,
             "start_seconds": 0
           },
           {
             "end_seconds": 300,
             "outcome": "fighter_ko_tko",
-            "probability": 0.06327761027287478,
+            "probability": 0.06312765170987988,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "fighter_submission",
-            "probability": 0.016079106907178287,
+            "probability": 0.016068622389303112,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "fighter_decision",
-            "probability": 0.003179183959146597,
+            "probability": 0.003216307583428181,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "fighter_other",
-            "probability": 6.370849440713877e-05,
+            "probability": 6.138810525359081e-05,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "opponent_ko_tko",
-            "probability": 0.021063951157095386,
+            "probability": 0.021114329916667597,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "opponent_submission",
-            "probability": 0.028388780331377386,
+            "probability": 0.028281819257123766,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "opponent_decision",
-            "probability": 0.001788773390429903,
+            "probability": 0.0018035818038435053,
             "start_seconds": 150
           },
           {
             "end_seconds": 450,
             "outcome": "fighter_ko_tko",
-            "probability": 0.04933638454886308,
+            "probability": 0.049206185651556114,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "fighter_submission",
-            "probability": 0.013700299121630038,
+            "probability": 0.013692782813941333,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "fighter_decision",
-            "probability": 0.004774938465151006,
+            "probability": 0.004823219067795164,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "fighter_other",
-            "probability": 6.074829734380147e-05,
+            "probability": 5.847715921923054e-05,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "opponent_ko_tko",
-            "probability": 0.01653441800174118,
+            "probability": 0.0165743366743605,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "opponent_submission",
-            "probability": 0.02368076493877646,
+            "probability": 0.02359393613466573,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "opponent_decision",
-            "probability": 0.002645900268612068,
+            "probability": 0.0026643556309075144,
             "start_seconds": 300
           },
           {
             "end_seconds": 600,
             "outcome": "fighter_ko_tko",
-            "probability": 0.03841696080361243,
+            "probability": 0.03830539968544,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "fighter_submission",
-            "probability": 0.011658337097567292,
+            "probability": 0.011653195305447003,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "fighter_decision",
-            "probability": 0.0071623960617760545,
+            "probability": 0.007223648939168576,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "fighter_other",
-            "probability": 5.785079228446898e-05,
+            "probability": 5.563249469411116e-05,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "opponent_ko_tko",
-            "probability": 0.012962131384647644,
+            "probability": 0.01299377195226754,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "opponent_submission",
-            "probability": 0.019728004228008907,
+            "probability": 0.019657744558310517,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "opponent_decision",
-            "probability": 0.003908679381227059,
+            "probability": 0.0039308708149681645,
             "start_seconds": 450
           },
           {
             "end_seconds": 750,
             "outcome": "fighter_ko_tko",
-            "probability": 0.029673230044350393,
+            "probability": 0.029579099447591357,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "fighter_submission",
-            "probability": 0.009840775019239679,
+            "probability": 0.009837460071927985,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "fighter_decision",
-            "probability": 0.010657001360033528,
+            "probability": 0.010731512293657494,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "fighter_other",
-            "probability": 5.464754385156651e-05,
+            "probability": 5.249953485554935e-05,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "opponent_ko_tko",
-            "probability": 0.010079756959381693,
+            "probability": 0.010104596511932724,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "opponent_submission",
-            "probability": 0.01630259399043765,
+            "probability": 0.01624619370778187,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "opponent_decision",
-            "probability": 0.0057276010538342,
+            "probability": 0.005752677155097609,
             "start_seconds": 600
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_ko_tko",
-            "probability": 0.021148448221894368,
+            "probability": 0.02107228062129452,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_submission",
-            "probability": 0.009491656054531313,
+            "probability": 0.009473373807563294,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_decision",
-            "probability": 0.2269708376193346,
+            "probability": 0.2276251663596676,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_other",
-            "probability": 6.926367885611786e-05,
+            "probability": 6.633550925664762e-05,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "opponent_ko_tko",
-            "probability": 0.005286355422527779,
+            "probability": 0.005305253528011881,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "opponent_submission",
-            "probability": 0.014978898451201691,
+            "probability": 0.014904045461625763,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "opponent_decision",
-            "probability": 0.11823088771500799,
+            "probability": 0.11827779422505158,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_decision",
-            "probability": 0.012010378786939604,
+            "probability": 0.01205915341713145,
             "start_seconds": 900
           },
           {
             "end_seconds": 900,
             "outcome": "opponent_decision",
-            "probability": 0.0062563004158046375,
+            "probability": 0.006266135195903933,
             "start_seconds": 900
           }
         ],
@@ -2174,29 +2174,29 @@
       },
       "matchup_id": "matchup_569439a276f22d92f5662edb14f249ff58f8f04e14463f2d6071b5450ab3e8dd",
       "method_probabilities": {
-        "decision": 0.4066482859482293,
-        "ko_tko": 0.3760763529388407,
-        "other": 0.00037322013271932816,
-        "submission": 0.2169021409802108
+        "decision": 0.40774962768464296,
+        "ko_tko": 0.375574713418148,
+        "other": 0.0003589596091230964,
+        "submission": 0.21631669928808583
       },
       "opponent_id": "87e4a3a5080ee7ce",
       "opponent_name": "Elisha Ellison",
       "schedule_basis": "ufc_standard_non_main_non_title",
       "scheduled_rounds": 3,
       "terminal_probabilities": {
-        "fighter_decision": 0.2668774252163549,
-        "fighter_ko_tko": 0.2832397467164261,
-        "fighter_other": 0.00037322013271932816,
-        "fighter_submission": 0.07969433459788144,
-        "opponent_decision": 0.13977086073187445,
-        "opponent_ko_tko": 0.09283660622241457,
+        "fighter_decision": 0.26782985042055535,
+        "fighter_ko_tko": 0.28250820141983596,
+        "fighter_other": 0.0003589596091230964,
+        "fighter_submission": 0.07963563214117829,
+        "opponent_decision": 0.1399197772640876,
+        "opponent_ko_tko": 0.09306651199831206,
         "opponent_other": 0.0,
-        "opponent_submission": 0.13720780638232935
+        "opponent_submission": 0.13668106714690756
       },
       "total_round_over_probabilities": {
-        "0.5": 0.8352475602409777,
-        "1.5": 0.5906729920863506,
-        "2.5": 0.41444302636609803
+        "0.5": 0.8354608344965925,
+        "1.5": 0.5911738405986474,
+        "2.5": 0.41504953812550677
       },
       "total_round_over_probability_posteriors": {
         "0.5": {
@@ -2210,16 +2210,16 @@
           "status": "unavailable"
         },
         "2.5": {
-          "calibration_artifact_sha256": "90a07f28f4ad5c47f373c8d884164b3fc700f024c4cee83c781be3884f91ccfd",
+          "calibration_artifact_sha256": "a90f9184f0dd1967de16f8a3f247d1fef8d719763fbbac9228f7a51d2fb32829",
           "calibration_trained_through": "2026-12-12",
           "calibration_training_events": 19,
           "calibration_training_fights": 242,
-          "nominal_over_probability": 0.41444302636609803,
+          "nominal_over_probability": 0.41504953812550677,
           "policy_version": "bayesian-logistic-total-calibration-v1",
           "posterior_interval_mass": 0.8,
-          "posterior_lower_over_probability": 0.403949446431999,
-          "posterior_mean_over_probability": 0.4307793697922932,
-          "posterior_upper_over_probability": 0.45586434896925,
+          "posterior_lower_over_probability": 0.40462665888893395,
+          "posterior_mean_over_probability": 0.43127159960784517,
+          "posterior_upper_over_probability": 0.4561816785115177,
           "schedule_contract_version": "verified-pre-fight-schedule-v1",
           "status": "available"
         }
@@ -2230,10 +2230,10 @@
       "division": "Middleweight",
       "fighter_id": "b12fb759e02378de",
       "fighter_name": "Gilbert Urbina",
-      "fighter_win_probability": 0.5771108538003638,
+      "fighter_win_probability": 0.5779888449418694,
       "forecast_status": "candidate_model",
       "joint_outcome_grid": {
-        "decision_mass_before_scheduled_end": 0.04121122208253287,
+        "decision_mass_before_scheduled_end": 0.04164390613599692,
         "execution_enabled": false,
         "limitations": [
           "interval_times_not_exact_finish_times",
@@ -2245,265 +2245,265 @@
           {
             "end_seconds": 150,
             "outcome": "fighter_ko_tko",
-            "probability": 0.11458424902108158,
+            "probability": 0.11460023706939296,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "fighter_submission",
-            "probability": 0.003364468696049537,
+            "probability": 0.0033511432321791847,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "fighter_decision",
-            "probability": 0.002927195683872017,
+            "probability": 0.0029755105077856133,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "fighter_other",
-            "probability": 6.903880786866705e-05,
+            "probability": 6.650886844121465e-05,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "opponent_ko_tko",
-            "probability": 0.04956806535705998,
+            "probability": 0.04952996458966672,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "opponent_submission",
-            "probability": 0.06053169580036381,
+            "probability": 0.06035797017849174,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "opponent_decision",
-            "probability": 0.0009649382490759894,
+            "probability": 0.000972982826710072,
             "start_seconds": 0
           },
           {
             "end_seconds": 300,
             "outcome": "fighter_ko_tko",
-            "probability": 0.08224423824603917,
+            "probability": 0.08222947595075507,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "fighter_submission",
-            "probability": 0.002639051874200375,
+            "probability": 0.0026287422489156037,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "fighter_decision",
-            "probability": 0.004047316666127338,
+            "probability": 0.004107549834977294,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "fighter_other",
-            "probability": 6.060289353612028e-05,
+            "probability": 5.8320808573745886e-05,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "opponent_ko_tko",
-            "probability": 0.03581907372764071,
+            "probability": 0.0357905861163415,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "opponent_submission",
-            "probability": 0.04648310622867218,
+            "probability": 0.04635212222982298,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "opponent_decision",
-            "probability": 0.0013139564613848613,
+            "probability": 0.0013231328822339533,
             "start_seconds": 150
           },
           {
             "end_seconds": 450,
             "outcome": "fighter_ko_tko",
-            "probability": 0.059400392131526314,
+            "probability": 0.059372456050813205,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "fighter_submission",
-            "probability": 0.002082968161952197,
+            "probability": 0.002075001932229529,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "fighter_decision",
-            "probability": 0.005631004629239991,
+            "probability": 0.005705841191005351,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "fighter_other",
-            "probability": 5.352993389145587e-05,
+            "probability": 5.14615662279696e-05,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "opponent_ko_tko",
-            "probability": 0.026045338304541255,
+            "probability": 0.026024661498389192,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "opponent_submission",
-            "probability": 0.03591788147258999,
+            "probability": 0.03581954836948639,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "opponent_decision",
-            "probability": 0.0018003862931326414,
+            "probability": 0.00181057798688694,
             "start_seconds": 300
           },
           {
             "end_seconds": 600,
             "outcome": "fighter_ko_tko",
-            "probability": 0.04295256342215123,
+            "probability": 0.04291983066851338,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "fighter_submission",
-            "probability": 0.0016460130837346345,
+            "probability": 0.001639851414502424,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "fighter_decision",
-            "probability": 0.007843691961673225,
+            "probability": 0.007935458259064101,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "fighter_other",
-            "probability": 4.733866431690465e-05,
+            "probability": 4.5462985933487466e-05,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "opponent_ko_tko",
-            "probability": 0.018961015844506275,
+            "probability": 0.018945970693150883,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "opponent_submission",
-            "probability": 0.02778703641238573,
+            "probability": 0.027713162059370945,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "opponent_decision",
-            "probability": 0.0024698260509848943,
+            "probability": 0.002480541528203447,
             "start_seconds": 450
           },
           {
             "end_seconds": 750,
             "outcome": "fighter_ko_tko",
-            "probability": 0.03083967117710697,
+            "probability": 0.030806226438874634,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "fighter_submission",
-            "probability": 0.0012915309244605478,
+            "probability": 0.0012867613580566715,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "fighter_decision",
-            "probability": 0.010848658794011166,
+            "probability": 0.010958014266745609,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "fighter_other",
-            "probability": 4.1567716564052916e-05,
+            "probability": 3.987864841843062e-05,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "opponent_ko_tko",
-            "probability": 0.013706105634441584,
+            "probability": 0.013694814413744273,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "opponent_submission",
-            "probability": 0.021344924483348994,
+            "probability": 0.0212892114422429,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "opponent_decision",
-            "probability": 0.0033642472930307467,
+            "probability": 0.0033742968523845407,
             "start_seconds": 600
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_ko_tko",
-            "probability": 0.01703441450743001,
+            "probability": 0.01697310473196255,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_submission",
-            "probability": 0.0009654311072929163,
+            "probability": 0.0009583317926592747,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_decision",
-            "probability": 0.179066720053201,
+            "probability": 0.17975765930549556,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_other",
-            "probability": 4.083145585318088e-05,
+            "probability": 3.896971562495999e-05,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "opponent_ko_tko",
-            "probability": 0.005570884603303146,
+            "probability": 0.005560828634024642,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "opponent_submission",
-            "probability": 0.0151992296078488,
+            "probability": 0.015104568005275818,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "opponent_decision",
-            "probability": 0.053820768050113654,
+            "probability": 0.053655308443708125,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_decision",
-            "probability": 0.007388364187183188,
+            "probability": 0.007407046094721501,
             "start_seconds": 900
           },
           {
             "end_seconds": 900,
             "outcome": "opponent_decision",
-            "probability": 0.0022206663252111345,
+            "probability": 0.0022109063079956107,
             "start_seconds": 900
           }
         ],
@@ -2512,29 +2512,29 @@
       },
       "matchup_id": "matchup_e56cb781427c6bed5897a1c01cd724bc3ffcc9b70f1d7e7e40c2de96285665a9",
       "method_probabilities": {
-        "decision": 0.2837077406982419,
-        "ko_tko": 0.4967260119768282,
-        "other": 0.0003129094720303817,
-        "submission": 0.2192533378528997
+        "decision": 0.28467482628791774,
+        "ko_tko": 0.49644815685562904,
+        "other": 0.0003006025932198082,
+        "submission": 0.21857641426323343
       },
       "opponent_id": "0cd0456d6029cec2",
       "opponent_name": "Robert Valentin",
       "schedule_basis": "ufc_standard_non_main_non_title",
       "scheduled_rounds": 3,
       "terminal_probabilities": {
-        "fighter_decision": 0.21775295197530795,
-        "fighter_ko_tko": 0.3470555285053352,
-        "fighter_other": 0.0003129094720303817,
-        "fighter_submission": 0.011989463847690207,
-        "opponent_decision": 0.06595478872293392,
-        "opponent_ko_tko": 0.14967048347149295,
+        "fighter_decision": 0.21884707945979504,
+        "fighter_ko_tko": 0.3469013309103119,
+        "fighter_other": 0.0003006025932198082,
+        "fighter_submission": 0.011939831978542688,
+        "opponent_decision": 0.0658277468281227,
+        "opponent_ko_tko": 0.14954682594531718,
         "opponent_other": 0.0,
-        "opponent_submission": 0.2072638740052095
+        "opponent_submission": 0.20663658228469076
       },
       "total_round_over_probabilities": {
-        "0.5": 0.7679903483846284,
-        "1.5": 0.46445150136015395,
-        "2.5": 0.281307309897437
+        "0.5": 0.7681456827273325,
+        "1.5": 0.4647962040606738,
+        "2.5": 0.281666723031468
       },
       "total_round_over_probability_posteriors": {
         "0.5": {
@@ -2548,16 +2548,16 @@
           "status": "unavailable"
         },
         "2.5": {
-          "calibration_artifact_sha256": "90a07f28f4ad5c47f373c8d884164b3fc700f024c4cee83c781be3884f91ccfd",
+          "calibration_artifact_sha256": "a90f9184f0dd1967de16f8a3f247d1fef8d719763fbbac9228f7a51d2fb32829",
           "calibration_trained_through": "2026-12-12",
           "calibration_training_events": 19,
           "calibration_training_fights": 242,
-          "nominal_over_probability": 0.281307309897437,
+          "nominal_over_probability": 0.281666723031468,
           "policy_version": "bayesian-logistic-total-calibration-v1",
           "posterior_interval_mass": 0.8,
-          "posterior_lower_over_probability": 0.2581153642361562,
-          "posterior_mean_over_probability": 0.32117061327831775,
-          "posterior_upper_over_probability": 0.3821666760402635,
+          "posterior_lower_over_probability": 0.2584982543901861,
+          "posterior_mean_over_probability": 0.3214724866709301,
+          "posterior_upper_over_probability": 0.3823813102902316,
           "schedule_contract_version": "verified-pre-fight-schedule-v1",
           "status": "available"
         }
@@ -2568,10 +2568,10 @@
       "division": "Flyweight",
       "fighter_id": "5e9ca8dd7d783a75",
       "fighter_name": "Alden Coria",
-      "fighter_win_probability": 0.5545127088881697,
+      "fighter_win_probability": 0.5546361028132819,
       "forecast_status": "candidate_model",
       "joint_outcome_grid": {
-        "decision_mass_before_scheduled_end": 0.03692026198858959,
+        "decision_mass_before_scheduled_end": 0.037236040562878714,
         "execution_enabled": false,
         "limitations": [
           "interval_times_not_exact_finish_times",
@@ -2583,265 +2583,265 @@
           {
             "end_seconds": 150,
             "outcome": "fighter_ko_tko",
-            "probability": 0.043137113667434994,
+            "probability": 0.04319392191165041,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "fighter_submission",
-            "probability": 0.013260052604477587,
+            "probability": 0.013239793340375701,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "fighter_decision",
-            "probability": 0.0014871071903585253,
+            "probability": 0.001508821405629724,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "fighter_other",
-            "probability": 5.556756138778836e-05,
+            "probability": 5.360786917142458e-05,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "opponent_ko_tko",
-            "probability": 0.03582777656783069,
+            "probability": 0.03585879307884176,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "opponent_submission",
-            "probability": 0.02425041370218741,
+            "probability": 0.024243622648533348,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "opponent_decision",
-            "probability": 0.0009873623723643393,
+            "probability": 0.000999657069463204,
             "start_seconds": 0
           },
           {
             "end_seconds": 300,
             "outcome": "fighter_ko_tko",
-            "probability": 0.03531920021773105,
+            "probability": 0.03534267099673934,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "fighter_submission",
-            "probability": 0.011864676469669485,
+            "probability": 0.011843251269917674,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "fighter_decision",
-            "probability": 0.0023455080124939478,
+            "probability": 0.0023751656967397022,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "fighter_other",
-            "probability": 5.5641731079613844e-05,
+            "probability": 5.3605240057423144e-05,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "opponent_ko_tko",
-            "probability": 0.02953326467323942,
+            "probability": 0.02954821047394285,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "opponent_submission",
-            "probability": 0.021242746729452835,
+            "probability": 0.021230842824337307,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "opponent_decision",
-            "probability": 0.0015336887922918951,
+            "probability": 0.0015501868618943459,
             "start_seconds": 150
           },
           {
             "end_seconds": 450,
             "outcome": "fighter_ko_tko",
-            "probability": 0.02897339301242673,
+            "probability": 0.02897419127713091,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "fighter_submission",
-            "probability": 0.01063641496508061,
+            "probability": 0.010614411163078928,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "fighter_decision",
-            "probability": 0.0037064682750851934,
+            "probability": 0.0037461504378567814,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "fighter_other",
-            "probability": 5.5822418313305776e-05,
+            "probability": 5.37057976579996e-05,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "opponent_ko_tko",
-            "probability": 0.024391121905236596,
+            "probability": 0.0243950619563963,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "opponent_submission",
-            "probability": 0.018643648632873877,
+            "probability": 0.018628255270011905,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "opponent_decision",
-            "probability": 0.002386858283822098,
+            "probability": 0.002408531263281013,
             "start_seconds": 300
           },
           {
             "end_seconds": 600,
             "outcome": "fighter_ko_tko",
-            "probability": 0.023741472166942272,
+            "probability": 0.02372701436209614,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "fighter_submission",
-            "probability": 0.009524768645620713,
+            "probability": 0.009502561412551343,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "fighter_decision",
-            "probability": 0.005850640922486161,
+            "probability": 0.005901960934679461,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "fighter_other",
-            "probability": 5.5941802001934555e-05,
+            "probability": 5.374708470323311e-05,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "opponent_ko_tko",
-            "probability": 0.020122034397026135,
+            "probability": 0.02011835569873419,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "opponent_submission",
-            "probability": 0.016344473624726165,
+            "probability": 0.016326644685897427,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "opponent_decision",
-            "probability": 0.0037105288739593656,
+            "probability": 0.00373800897125946,
             "start_seconds": 450
           },
           {
             "end_seconds": 750,
             "outcome": "fighter_ko_tko",
-            "probability": 0.01933584013084658,
+            "probability": 0.019311493999163903,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "fighter_submission",
-            "probability": 0.008477361678335845,
+            "probability": 0.008455250397391768,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "fighter_decision",
-            "probability": 0.009178965032365807,
+            "probability": 0.009241627454553598,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "fighter_other",
-            "probability": 5.572003368176452e-05,
+            "probability": 5.34600873580399e-05,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "opponent_ko_tko",
-            "probability": 0.016499056543228734,
+            "probability": 0.016490128856674606,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "opponent_submission",
-            "probability": 0.014241576971459023,
+            "probability": 0.014222066735975538,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "opponent_decision",
-            "probability": 0.005733134233362253,
+            "probability": 0.005765930467521428,
             "start_seconds": 600
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_ko_tko",
-            "probability": 0.01942432662751343,
+            "probability": 0.019349848637813832,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_submission",
-            "probability": 0.011525045392081372,
+            "probability": 0.01145205091469826,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_decision",
-            "probability": 0.2755484658700807,
+            "probability": 0.2757039010519952,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_other",
-            "probability": 9.954409915391425e-05,
+            "probability": 9.500695106089646e-05,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "opponent_ko_tko",
-            "probability": 0.01219648405068583,
+            "probability": 0.012177168646821503,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "opponent_submission",
-            "probability": 0.018443803560013107,
+            "probability": 0.018350603715611386,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "opponent_decision",
-            "probability": 0.1668090247332116,
+            "probability": 0.1667392028171882,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_decision",
-            "probability": 0.020797650361520474,
+            "probability": 0.020788883119210257,
             "start_seconds": 900
           },
           {
             "end_seconds": 900,
             "outcome": "opponent_decision",
-            "probability": 0.012590292464859078,
+            "probability": 0.012572625144332302,
             "start_seconds": 900
           }
         ],
@@ -2850,29 +2850,29 @@
       },
       "matchup_id": "matchup_20eef4ee8701dd8636d15b302c9fd971823775f1fb1cf7ebd6fd21ba46b9c616",
       "method_probabilities": {
-        "decision": 0.5126656954182613,
-        "ko_tko": 0.3085010839601424,
-        "other": 0.00037823764561832125,
-        "submission": 0.178454982975978
+        "decision": 0.5130406526956046,
+        "ko_tko": 0.30848685989600577,
+        "other": 0.0003631330300090168,
+        "submission": 0.1781093543783806
       },
       "opponent_id": "22e3458965d5d08a",
       "opponent_name": "Michael Aljarouj",
       "schedule_basis": "ufc_standard_non_main_non_title",
       "scheduled_rounds": 3,
       "terminal_probabilities": {
-        "fighter_decision": 0.3189148056643908,
-        "fighter_ko_tko": 0.16993134582289504,
-        "fighter_other": 0.00037823764561832125,
-        "fighter_submission": 0.06528831975526561,
-        "opponent_decision": 0.19375088975387061,
-        "opponent_ko_tko": 0.1385697381372474,
+        "fighter_decision": 0.3192665101006647,
+        "fighter_ko_tko": 0.16989914118459454,
+        "fighter_other": 0.0003631330300090168,
+        "fighter_submission": 0.06510731849801368,
+        "opponent_decision": 0.19377414259493997,
+        "opponent_ko_tko": 0.1385877187114112,
         "opponent_other": 0.0,
-        "opponent_submission": 0.11316666322071241
+        "opponent_submission": 0.1130020358803669
       },
       "total_round_over_probabilities": {
-        "0.5": 0.8809946063339587,
-        "1.5": 0.690306152215162,
-        "2.5": 0.5374346371591194
+        "0.5": 0.8809017826763343,
+        "1.5": 0.6901375421472921,
+        "2.5": 0.537229290998732
       },
       "total_round_over_probability_posteriors": {
         "0.5": {
@@ -2886,16 +2886,16 @@
           "status": "unavailable"
         },
         "2.5": {
-          "calibration_artifact_sha256": "90a07f28f4ad5c47f373c8d884164b3fc700f024c4cee83c781be3884f91ccfd",
+          "calibration_artifact_sha256": "a90f9184f0dd1967de16f8a3f247d1fef8d719763fbbac9228f7a51d2fb32829",
           "calibration_trained_through": "2026-12-12",
           "calibration_training_events": 19,
           "calibration_training_fights": 242,
-          "nominal_over_probability": 0.5374346371591194,
+          "nominal_over_probability": 0.537229290998732,
           "policy_version": "bayesian-logistic-total-calibration-v1",
           "posterior_interval_mass": 0.8,
-          "posterior_lower_over_probability": 0.5191975595584701,
-          "posterior_mean_over_probability": 0.5302458293465003,
-          "posterior_upper_over_probability": 0.5421150729009058,
+          "posterior_lower_over_probability": 0.519092008325142,
+          "posterior_mean_over_probability": 0.5300798703237594,
+          "posterior_upper_over_probability": 0.541884347889037,
           "schedule_contract_version": "verified-pre-fight-schedule-v1",
           "status": "available"
         }
@@ -2906,10 +2906,10 @@
       "division": "Lightweight",
       "fighter_id": "f53d4f21d1b5f2dc",
       "fighter_name": "Diego Ferreira",
-      "fighter_win_probability": 0.22485405241350825,
+      "fighter_win_probability": 0.22523994913232856,
       "forecast_status": "candidate_model",
       "joint_outcome_grid": {
-        "decision_mass_before_scheduled_end": 0.04443956613558139,
+        "decision_mass_before_scheduled_end": 0.04468898304866966,
         "execution_enabled": false,
         "limitations": [
           "interval_times_not_exact_finish_times",
@@ -2921,265 +2921,265 @@
           {
             "end_seconds": 150,
             "outcome": "fighter_ko_tko",
-            "probability": 0.011744999798462217,
+            "probability": 0.01183306761736927,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "fighter_submission",
-            "probability": 0.00728012712570133,
+            "probability": 0.007259197159352146,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "fighter_decision",
-            "probability": 0.0007430924083645706,
+            "probability": 0.0007506971815967633,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "fighter_other",
-            "probability": 4.6119042811928356e-05,
+            "probability": 4.4475552798834266e-05,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "opponent_ko_tko",
-            "probability": 0.07618016601778334,
+            "probability": 0.0758933732580112,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "opponent_submission",
-            "probability": 0.018013489206965237,
+            "probability": 0.018016247009796035,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "opponent_decision",
-            "probability": 0.0022600140858954386,
+            "probability": 0.002281594436737303,
             "start_seconds": 0
           },
           {
             "end_seconds": 300,
             "outcome": "fighter_ko_tko",
-            "probability": 0.009646714883540729,
+            "probability": 0.009715600141436097,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "fighter_submission",
-            "probability": 0.006534558759360863,
+            "probability": 0.006515892136785059,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "fighter_decision",
-            "probability": 0.0011757205877784098,
+            "probability": 0.001185813576113751,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "fighter_other",
-            "probability": 4.632615237352961e-05,
+            "probability": 4.4626786194193985e-05,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "opponent_ko_tko",
-            "probability": 0.06299414218701102,
+            "probability": 0.06275306309940558,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "opponent_submission",
-            "probability": 0.01582909239958745,
+            "probability": 0.01583177482808428,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "opponent_decision",
-            "probability": 0.003521587377520507,
+            "probability": 0.0035503160574363777,
             "start_seconds": 150
           },
           {
             "end_seconds": 450,
             "outcome": "fighter_ko_tko",
-            "probability": 0.007936522565337325,
+            "probability": 0.007990353832426415,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "fighter_submission",
-            "probability": 0.005875136422308568,
+            "probability": 0.005858457361348676,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "fighter_decision",
-            "probability": 0.001863330124229763,
+            "probability": 0.0018762562135585614,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "fighter_other",
-            "probability": 4.6611873699947234e-05,
+            "probability": 4.4853254672640695e-05,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "opponent_ko_tko",
-            "probability": 0.05217744409626597,
+            "probability": 0.05197447305075786,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "opponent_submission",
-            "probability": 0.013932805300513116,
+            "probability": 0.01393538506373686,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "opponent_decision",
-            "probability": 0.005496549894944689,
+            "probability": 0.00553375180511901,
             "start_seconds": 300
           },
           {
             "end_seconds": 600,
             "outcome": "fighter_ko_tko",
-            "probability": 0.006517618878812502,
+            "probability": 0.006559465983460118,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "fighter_submission",
-            "probability": 0.0052726329187231715,
+            "probability": 0.005257735742869271,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "fighter_decision",
-            "probability": 0.0029477006731113134,
+            "probability": 0.0029632886857899866,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "fighter_other",
-            "probability": 4.681389578772508e-05,
+            "probability": 4.499853823166138e-05,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "opponent_ko_tko",
-            "probability": 0.043139323447569614,
+            "probability": 0.04296861489861734,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "opponent_submission",
-            "probability": 0.012241341551391845,
+            "probability": 0.01224374953946426,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "opponent_decision",
-            "probability": 0.008563469869228756,
+            "probability": 0.00860950991740413,
             "start_seconds": 450
           },
           {
             "end_seconds": 750,
             "outcome": "fighter_ko_tko",
-            "probability": 0.005311760955790694,
+            "probability": 0.005343948609107781,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "fighter_submission",
-            "probability": 0.004695998755805854,
+            "probability": 0.004682799371125596,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "fighter_decision",
-            "probability": 0.004627727853950489,
+            "probability": 0.004644586955788318,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "fighter_other",
-            "probability": 4.665990628444782e-05,
+            "probability": 4.4801666198099785e-05,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "opponent_ko_tko",
-            "probability": 0.03539604294240521,
+            "probability": 0.03525363711591451,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "opponent_submission",
-            "probability": 0.010673585124277334,
+            "probability": 0.010675819349968335,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "opponent_decision",
-            "probability": 0.01324037326055746,
+            "probability": 0.01329316821912546,
             "start_seconds": 600
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_ko_tko",
-            "probability": 0.0047601552199043815,
+            "probability": 0.004792609137138147,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_submission",
-            "probability": 0.005695207763932181,
+            "probability": 0.00567688880648961,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_decision",
-            "probability": 0.12392866168057755,
+            "probability": 0.12401939020724793,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_other",
-            "probability": 7.436142080992175e-05,
+            "probability": 7.126362706496527e-05,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "opponent_ko_tko",
-            "probability": 0.023341562312517564,
+            "probability": 0.023300982891667363,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "opponent_submission",
-            "probability": 0.012331116225250434,
+            "probability": 0.012329256859418214,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "opponent_decision",
-            "probability": 0.3436586881910125,
+            "probability": 0.3440684573407328,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_decision",
-            "probability": 0.007989492746048849,
+            "probability": 0.008018880988164681,
             "start_seconds": 900
           },
           {
             "end_seconds": 900,
             "outcome": "opponent_decision",
-            "probability": 0.022155154095794327,
+            "probability": 0.02224687612627456,
             "start_seconds": 900
           }
         ],
@@ -3188,29 +3188,29 @@
       },
       "matchup_id": "matchup_7d9d241c618c1f3295df1827ba041d34ae6f65294ddc92655d35df6b46c5214a",
       "method_probabilities": {
-        "decision": 0.5421715628490146,
-        "ko_tko": 0.33914645330540055,
-        "other": 0.0003068922917674999,
-        "submission": 0.1183750915538174
+        "decision": 0.5430425877110896,
+        "ko_tko": 0.33837918963531166,
+        "other": 0.00029501942516039543,
+        "submission": 0.11828320322843834
       },
       "opponent_id": "e2be0c1a9b886d92",
       "opponent_name": "MarQuel Mederos",
       "schedule_basis": "ufc_standard_non_main_non_title",
       "scheduled_rounds": 3,
       "terminal_probabilities": {
-        "fighter_decision": 0.14327572607406094,
-        "fighter_ko_tko": 0.045917772301847855,
-        "fighter_other": 0.0003068922917674999,
-        "fighter_submission": 0.03535366174583197,
-        "opponent_decision": 0.3988958367749536,
-        "opponent_ko_tko": 0.2932286810035527,
+        "fighter_decision": 0.14345891380825998,
+        "fighter_ko_tko": 0.04623504532093782,
+        "fighter_other": 0.00029501942516039543,
+        "fighter_submission": 0.03525097057797036,
+        "opponent_decision": 0.3995836739028297,
+        "opponent_ko_tko": 0.29214414431437385,
         "opponent_other": 0.0,
-        "opponent_submission": 0.08302142980798542
+        "opponent_submission": 0.08303223265046798
       },
       "total_round_over_probabilities": {
-        "0.5": 0.8837319923140161,
-        "1.5": 0.6966554496895442,
-        "2.5": 0.5439343996558478
+        "0.5": 0.8839213477843385,
+        "1.5": 0.6971107305772632,
+        "2.5": 0.5445246059841983
       },
       "total_round_over_probability_posteriors": {
         "0.5": {
@@ -3224,16 +3224,16 @@
           "status": "unavailable"
         },
         "2.5": {
-          "calibration_artifact_sha256": "90a07f28f4ad5c47f373c8d884164b3fc700f024c4cee83c781be3884f91ccfd",
+          "calibration_artifact_sha256": "a90f9184f0dd1967de16f8a3f247d1fef8d719763fbbac9228f7a51d2fb32829",
           "calibration_trained_through": "2026-12-12",
           "calibration_training_events": 19,
           "calibration_training_fights": 242,
-          "nominal_over_probability": 0.5439343996558478,
+          "nominal_over_probability": 0.5445246059841983,
           "policy_version": "bayesian-logistic-total-calibration-v1",
           "posterior_interval_mass": 0.8,
-          "posterior_lower_over_probability": 0.5225426073803863,
-          "posterior_mean_over_probability": 0.5355016305045772,
-          "posterior_upper_over_probability": 0.549418175803148,
+          "posterior_lower_over_probability": 0.5228466747811926,
+          "posterior_mean_over_probability": 0.5359790444564033,
+          "posterior_upper_over_probability": 0.5500811967330913,
           "schedule_contract_version": "verified-pre-fight-schedule-v1",
           "status": "available"
         }
@@ -3244,10 +3244,10 @@
       "division": "Lightweight",
       "fighter_id": "04ff3a711504d6b3",
       "fighter_name": "Magomed Zaynukov",
-      "fighter_win_probability": 0.7163500789023826,
+      "fighter_win_probability": 0.722134844208545,
       "forecast_status": "candidate_model",
       "joint_outcome_grid": {
-        "decision_mass_before_scheduled_end": 0.010334502061155831,
+        "decision_mass_before_scheduled_end": 0.010531492248023341,
         "execution_enabled": false,
         "limitations": [
           "interval_times_not_exact_finish_times",
@@ -3259,265 +3259,265 @@
           {
             "end_seconds": 150,
             "outcome": "fighter_ko_tko",
-            "probability": 0.06911494737389871,
+            "probability": 0.07391173097813326,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "fighter_submission",
-            "probability": 0.011960684139633386,
+            "probability": 0.012346071315315737,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "fighter_decision",
-            "probability": 0.00043192719819501235,
+            "probability": 0.00045142688041190104,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "fighter_other",
-            "probability": 1.1047959762112785e-08,
+            "probability": 1.0146483193347974e-08,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "opponent_ko_tko",
-            "probability": 0.0004443460891872553,
+            "probability": 0.00043688014440183056,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "opponent_submission",
-            "probability": 0.022996299320844123,
+            "probability": 0.02364540664081293,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "opponent_decision",
-            "probability": 0.00021966059292829047,
+            "probability": 0.00022703326981666805,
             "start_seconds": 0
           },
           {
             "end_seconds": 300,
             "outcome": "fighter_ko_tko",
-            "probability": 0.05753223666075521,
+            "probability": 0.061111378172100356,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "fighter_submission",
-            "probability": 0.010880432864079494,
+            "probability": 0.011159647943311536,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "fighter_decision",
-            "probability": 0.0006926035261515545,
+            "probability": 0.0007180843583740224,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "fighter_other",
-            "probability": 1.1247108312820957e-08,
+            "probability": 1.0252415912618817e-08,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "opponent_ko_tko",
-            "probability": 0.0003723852421000903,
+            "probability": 0.0003637724443287059,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "opponent_submission",
-            "probability": 0.02047995371675225,
+            "probability": 0.020924181679236736,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "opponent_decision",
-            "probability": 0.000346890432328306,
+            "probability": 0.0003557578483314149,
             "start_seconds": 150
           },
           {
             "end_seconds": 450,
             "outcome": "fighter_ko_tko",
-            "probability": 0.04808147389770119,
+            "probability": 0.05074666618841341,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "fighter_submission",
-            "probability": 0.009937189293886876,
+            "probability": 0.010130921276931172,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "fighter_decision",
-            "probability": 0.00111502879170165,
+            "probability": 0.0011472029413725584,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "fighter_other",
-            "probability": 1.1495474662148603e-08,
+            "probability": 1.0404318191914499e-08,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "opponent_ko_tko",
-            "probability": 0.0003133219332701408,
+            "probability": 0.00030421037636847633,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "opponent_submission",
-            "probability": 0.018311639343916122,
+            "probability": 0.018596315736817033,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "opponent_decision",
-            "probability": 0.0005499962507277429,
+            "probability": 0.0005598816185500365,
             "start_seconds": 300
           },
           {
             "end_seconds": 600,
             "outcome": "fighter_ko_tko",
-            "probability": 0.04030104539754459,
+            "probability": 0.042275877095186966,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "fighter_submission",
-            "probability": 0.009102338409125266,
+            "probability": 0.0092267139990226,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "fighter_decision",
-            "probability": 0.0018003605616353417,
+            "probability": 0.0018386738881501338,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "fighter_other",
-            "probability": 1.178378921218078e-08,
+            "probability": 1.0592554492863836e-08,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "opponent_ko_tko",
-            "probability": 0.0002643998227527515,
+            "probability": 0.0002552218898595618,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "opponent_submission",
-            "probability": 0.016420920827535834,
+            "probability": 0.016580782096944767,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "opponent_decision",
-            "probability": 0.000874579235628502,
+            "probability": 0.0008839701515904715,
             "start_seconds": 450
           },
           {
             "end_seconds": 750,
             "outcome": "fighter_ko_tko",
-            "probability": 0.03382537431413657,
+            "probability": 0.035274838080730495,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "fighter_submission",
-            "probability": 0.008348917173931797,
+            "probability": 0.008416518248466624,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "fighter_decision",
-            "probability": 0.0029108555867898957,
+            "probability": 0.0029515929018871043,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "fighter_other",
-            "probability": 1.2095693734088649e-08,
+            "probability": 1.080127641554372e-08,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "opponent_ko_tko",
-            "probability": 0.00022341857712395208,
+            "probability": 0.00021446138635168848,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "opponent_submission",
-            "probability": 0.014745365703630471,
+            "probability": 0.014807113475102265,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "opponent_decision",
-            "probability": 0.001392599885069534,
+            "probability": 0.0013978683895390297,
             "start_seconds": 600
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_ko_tko",
-            "probability": 0.08823840634648521,
+            "probability": 0.08877268755606708,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_submission",
-            "probability": 0.029474347793577705,
+            "probability": 0.02863135531900154,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_decision",
-            "probability": 0.2269117894650428,
+            "probability": 0.2211584571899526,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_other",
-            "probability": 5.611346035808842e-08,
+            "probability": 4.8211810159066714e-08,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "opponent_ko_tko",
-            "probability": 0.00042887125810263003,
+            "probability": 0.00039776266907150243,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "opponent_submission",
-            "probability": 0.04958839747193591,
+            "probability": 0.04798557350384263,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "opponent_decision",
-            "probability": 0.10521699807597786,
+            "probability": 0.1015283304660546,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_decision",
-            "probability": 0.06569000632462431,
+            "probability": 0.06186489946685757,
             "start_seconds": 900
           },
           {
             "end_seconds": 900,
             "outcome": "opponent_decision",
-            "probability": 0.030459877317805736,
+            "probability": 0.02840063200443465,
             "start_seconds": 900
           }
         ],
@@ -3526,29 +3526,29 @@
       },
       "matchup_id": "matchup_c31887fa27905532509824eef02e983b7842ea8d7d33b6a22b55229ac08922f9",
       "method_probabilities": {
-        "decision": 0.4386131732446065,
-        "ko_tko": 0.3391402269130583,
-        "other": 1.1378348604144018e-07,
-        "submission": 0.22224648605884922
+        "decision": 0.42348381137532276,
+        "ko_tko": 0.3540654869810133,
+        "other": 1.0040885836535556e-07,
+        "submission": 0.2224506012348056
       },
       "opponent_id": "b4e8867d60ef0e69",
       "opponent_name": "Piero Guaylupo",
       "schedule_basis": "ufc_standard_non_main_non_title",
       "scheduled_rounds": 3,
       "terminal_probabilities": {
-        "fighter_decision": 0.29955257145414055,
-        "fighter_ko_tko": 0.33709348399052147,
-        "fighter_other": 1.1378348604144018e-07,
-        "fighter_submission": 0.07970390967423452,
-        "opponent_decision": 0.13906060179046598,
-        "opponent_ko_tko": 0.00204674292253682,
+        "fighter_decision": 0.2901303376270059,
+        "fighter_ko_tko": 0.35209317807063156,
+        "fighter_other": 1.0040885836535556e-07,
+        "fighter_submission": 0.07991122810204922,
+        "opponent_decision": 0.13335347374831688,
+        "opponent_ko_tko": 0.0019723089103817655,
         "opponent_other": 0.0,
-        "opponent_submission": 0.1425425763846147
+        "opponent_submission": 0.1425393731327564
       },
       "total_round_over_probabilities": {
-        "0.5": 0.8948321242373535,
-        "1.5": 0.7262189495414,
-        "2.5": 0.5960087501670125
+        "0.5": 0.8889814406246245,
+        "1.5": 0.712863399383755,
+        "2.5": 0.5787397463870925
       },
       "total_round_over_probability_posteriors": {
         "0.5": {
@@ -3562,16 +3562,16 @@
           "status": "unavailable"
         },
         "2.5": {
-          "calibration_artifact_sha256": "90a07f28f4ad5c47f373c8d884164b3fc700f024c4cee83c781be3884f91ccfd",
+          "calibration_artifact_sha256": "a90f9184f0dd1967de16f8a3f247d1fef8d719763fbbac9228f7a51d2fb32829",
           "calibration_trained_through": "2026-12-12",
           "calibration_training_events": 19,
           "calibration_training_fights": 242,
-          "nominal_over_probability": 0.5960087501670125,
+          "nominal_over_probability": 0.5787397463870925,
           "policy_version": "bayesian-logistic-total-calibration-v1",
           "posterior_interval_mass": 0.8,
-          "posterior_lower_over_probability": 0.549622212081071,
-          "posterior_mean_over_probability": 0.5777112602375226,
-          "posterior_upper_over_probability": 0.6077107780305948,
+          "posterior_lower_over_probability": 0.5405733479385225,
+          "posterior_mean_over_probability": 0.5636886518452994,
+          "posterior_upper_over_probability": 0.5884328495063891,
           "schedule_contract_version": "verified-pre-fight-schedule-v1",
           "status": "available"
         }
@@ -3582,10 +3582,10 @@
       "division": "Bantamweight",
       "fighter_id": "a54b961a1f8be1d5",
       "fighter_name": "John Garza",
-      "fighter_win_probability": 0.8479269727163515,
+      "fighter_win_probability": 0.8474675915866191,
       "forecast_status": "candidate_model",
       "joint_outcome_grid": {
-        "decision_mass_before_scheduled_end": 0.041748997083418435,
+        "decision_mass_before_scheduled_end": 0.042119694712630884,
         "execution_enabled": false,
         "limitations": [
           "interval_times_not_exact_finish_times",
@@ -3597,265 +3597,265 @@
           {
             "end_seconds": 150,
             "outcome": "fighter_ko_tko",
-            "probability": 0.1938715779196532,
+            "probability": 0.1928948371495958,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "fighter_submission",
-            "probability": 0.010080046782020121,
+            "probability": 0.010111552696641065,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "fighter_decision",
-            "probability": 0.00335443739329523,
+            "probability": 0.00339327399290366,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "fighter_other",
-            "probability": 6.015967426606357e-05,
+            "probability": 5.7956411578045685e-05,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "opponent_ko_tko",
-            "probability": 0.014878292234398353,
+            "probability": 0.014989686013625065,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "opponent_submission",
-            "probability": 0.019508866301174897,
+            "probability": 0.019462211518886517,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "opponent_decision",
-            "probability": 0.0006573374168839146,
+            "probability": 0.0006610995714528478,
             "start_seconds": 0
           },
           {
             "end_seconds": 300,
             "outcome": "fighter_ko_tko",
-            "probability": 0.13767997048357225,
+            "probability": 0.1370631824868833,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "fighter_submission",
-            "probability": 0.007822940772988328,
+            "probability": 0.007854726459439468,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "fighter_decision",
-            "probability": 0.004588927320319461,
+            "probability": 0.004638723461288684,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "fighter_other",
-            "probability": 5.2249436665142176e-05,
+            "probability": 5.0327304059820624e-05,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "opponent_ko_tko",
-            "probability": 0.010637547843109975,
+            "probability": 0.010726339287980202,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "opponent_submission",
-            "probability": 0.014822463617408946,
+            "probability": 0.014800806688255065,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "opponent_decision",
-            "probability": 0.0008856168408834022,
+            "probability": 0.0008902733321988616,
             "start_seconds": 150
           },
           {
             "end_seconds": 450,
             "outcome": "fighter_ko_tko",
-            "probability": 0.09864823507088562,
+            "probability": 0.0982624755610704,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "fighter_submission",
-            "probability": 0.006125470787303218,
+            "probability": 0.006156175089460575,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "fighter_decision",
-            "probability": 0.006333803771504192,
+            "probability": 0.006398007118244676,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "fighter_other",
-            "probability": 4.578462747747191e-05,
+            "probability": 4.409329231318592e-05,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "opponent_ko_tko",
-            "probability": 0.007673471850063714,
+            "probability": 0.007744211520199549,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "opponent_submission",
-            "probability": 0.011362416111804092,
+            "probability": 0.011356519909081333,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "opponent_decision",
-            "probability": 0.0012038304253231122,
+            "probability": 0.0012096132497358037,
             "start_seconds": 300
           },
           {
             "end_seconds": 600,
             "outcome": "fighter_ko_tko",
-            "probability": 0.07092494691141192,
+            "probability": 0.07068792198830928,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "fighter_submission",
-            "probability": 0.004812824752334591,
+            "probability": 0.0048415172660420105,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "fighter_decision",
-            "probability": 0.008772213105837227,
+            "probability": 0.008854857551143711,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "fighter_other",
-            "probability": 4.025769468209713e-05,
+            "probability": 3.8764305914856025e-05,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "opponent_ko_tko",
-            "probability": 0.005554352349606225,
+            "probability": 0.005610395877040394,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "opponent_submission",
-            "probability": 0.008740014055285407,
+            "probability": 0.008743710516281013,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "opponent_decision",
-            "probability": 0.00164201041938084,
+            "probability": 0.0016491506492307593,
             "start_seconds": 450
           },
           {
             "end_seconds": 750,
             "outcome": "fighter_ko_tko",
-            "probability": 0.050715540594499696,
+            "probability": 0.05057491390521802,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "fighter_submission",
-            "probability": 0.003760910195360291,
+            "probability": 0.003786905174515826,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "fighter_decision",
-            "probability": 0.012083314598711755,
+            "probability": 0.012188516870066678,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "fighter_other",
-            "probability": 3.520549529746384e-05,
+            "probability": 3.3894085490956326e-05,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "opponent_ko_tko",
-            "probability": 0.003998593804080065,
+            "probability": 0.004042427415376883,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "opponent_submission",
-            "probability": 0.006686300826205158,
+            "probability": 0.006695433461393369,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "opponent_decision",
-            "probability": 0.0022275057912793063,
+            "probability": 0.0022361789163652074,
             "start_seconds": 600
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_ko_tko",
-            "probability": 0.02683617534080804,
+            "probability": 0.02681467075198424,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_submission",
-            "probability": 0.0026932181435969245,
+            "probability": 0.0027140437555869144,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_decision",
-            "probability": 0.19106757905691882,
+            "probability": 0.19240702941021923,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_other",
-            "probability": 3.3129222611106754e-05,
+            "probability": 3.18731697341024e-05,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "opponent_ko_tko",
-            "probability": 0.0015569672088254286,
+            "probability": 0.0015795745219398226,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "opponent_submission",
-            "probability": 0.0045611563008325015,
+            "probability": 0.004571323549106856,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "opponent_decision",
-            "probability": 0.0341383801948075,
+            "probability": 0.03421767416044621,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_decision",
-            "probability": 0.007488053564331294,
+            "probability": 0.007567352328914517,
             "start_seconds": 900
           },
           {
             "end_seconds": 900,
             "outcome": "opponent_decision",
-            "probability": 0.0013379036922955586,
+            "probability": 0.0013457782547852068,
             "start_seconds": 900
           }
         ],
@@ -3864,29 +3864,29 @@
       },
       "matchup_id": "matchup_c787c2fe30404def9673b3a9c62757950c52321b7107eda6fc02d21d9c3edf56",
       "method_probabilities": {
-        "decision": 0.27578091359177165,
-        "ko_tko": 0.6229756716109145,
-        "other": 0.0002667861509993454,
-        "submission": 0.10097662864631447
+        "decision": 0.277657528866996,
+        "ko_tko": 0.620990636479223,
+        "other": 0.000256908569090967,
+        "submission": 0.10109492608469
       },
       "opponent_id": "148bb103cfbf123e",
       "opponent_name": "Toshiomi Kazama",
       "schedule_basis": "ufc_standard_non_main_non_title",
       "scheduled_rounds": 3,
       "terminal_probabilities": {
-        "fighter_decision": 0.233688328810918,
-        "fighter_ko_tko": 0.5786764463208307,
-        "fighter_other": 0.0002667861509993454,
-        "fighter_submission": 0.03529541143360347,
-        "opponent_decision": 0.04209258478085363,
-        "opponent_ko_tko": 0.04429922529008375,
+        "fighter_decision": 0.23544776073278115,
+        "fighter_ko_tko": 0.5762980018430611,
+        "fighter_other": 0.000256908569090967,
+        "fighter_submission": 0.03546492044168586,
+        "opponent_decision": 0.04220976813421489,
+        "opponent_ko_tko": 0.044692634636161924,
         "opponent_other": 0.0,
-        "opponent_submission": 0.065681217212711
+        "opponent_submission": 0.06563000564300416
       },
       "total_round_over_probabilities": {
-        "0.5": 0.7575892822783084,
-        "1.5": 0.44970655331899934,
-        "2.5": 0.2697125627250272
+        "0.5": 0.758429382645317,
+        "1.5": 0.45123390788510603,
+        "2.5": 0.2712493199027171
       },
       "total_round_over_probability_posteriors": {
         "0.5": {
@@ -3900,16 +3900,16 @@
           "status": "unavailable"
         },
         "2.5": {
-          "calibration_artifact_sha256": "90a07f28f4ad5c47f373c8d884164b3fc700f024c4cee83c781be3884f91ccfd",
+          "calibration_artifact_sha256": "a90f9184f0dd1967de16f8a3f247d1fef8d719763fbbac9228f7a51d2fb32829",
           "calibration_trained_through": "2026-12-12",
           "calibration_training_events": 19,
           "calibration_training_fights": 242,
-          "nominal_over_probability": 0.2697125627250272,
+          "nominal_over_probability": 0.2712493199027171,
           "policy_version": "bayesian-logistic-total-calibration-v1",
           "posterior_interval_mass": 0.8,
-          "posterior_lower_over_probability": 0.24579279385089517,
-          "posterior_mean_over_probability": 0.3113950102117971,
-          "posterior_upper_over_probability": 0.3751668991061715,
+          "posterior_lower_over_probability": 0.247421147720514,
+          "posterior_mean_over_probability": 0.31269347240626433,
+          "posterior_upper_over_probability": 0.3761020404463367,
           "schedule_contract_version": "verified-pre-fight-schedule-v1",
           "status": "available"
         }
@@ -3920,10 +3920,10 @@
       "division": "Heavyweight",
       "fighter_id": "e56cee1ad697db04",
       "fighter_name": "Steven Asplund",
-      "fighter_win_probability": 0.7193766242161881,
+      "fighter_win_probability": 0.7191997727345137,
       "forecast_status": "candidate_model",
       "joint_outcome_grid": {
-        "decision_mass_before_scheduled_end": 0.035568270992650225,
+        "decision_mass_before_scheduled_end": 0.03574003302326554,
         "execution_enabled": false,
         "limitations": [
           "interval_times_not_exact_finish_times",
@@ -3935,265 +3935,265 @@
           {
             "end_seconds": 150,
             "outcome": "fighter_ko_tko",
-            "probability": 0.08677350120746324,
+            "probability": 0.08668955017904133,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "fighter_submission",
-            "probability": 0.015143851293697217,
+            "probability": 0.015092294405261995,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "fighter_decision",
-            "probability": 0.0017609331653573375,
+            "probability": 0.001777667307768439,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "fighter_other",
-            "probability": 5.32097493592062e-05,
+            "probability": 5.1218588935497466e-05,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "opponent_ko_tko",
-            "probability": 0.02543859207009483,
+            "probability": 0.0254523711369867,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "opponent_submission",
-            "probability": 0.012973648015461909,
+            "probability": 0.012947894637042549,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "opponent_decision",
-            "probability": 0.0007705283403749908,
+            "probability": 0.0007770123290527884,
             "start_seconds": 0
           },
           {
             "end_seconds": 300,
             "outcome": "fighter_ko_tko",
-            "probability": 0.06928260367719544,
+            "probability": 0.06918905150967757,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "fighter_submission",
-            "probability": 0.01321369539141152,
+            "probability": 0.013168578716034962,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "fighter_decision",
-            "probability": 0.002708412576645209,
+            "probability": 0.0027296091145295642,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "fighter_other",
-            "probability": 5.195744775647677e-05,
+            "probability": 4.995744376961078e-05,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "opponent_ko_tko",
-            "probability": 0.020448524341846696,
+            "probability": 0.020457740316773318,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "opponent_submission",
-            "probability": 0.011082326265625076,
+            "probability": 0.011060194764678693,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "opponent_decision",
-            "probability": 0.0011671497722531463,
+            "probability": 0.001175316460699123,
             "start_seconds": 150
           },
           {
             "end_seconds": 450,
             "outcome": "fighter_ko_tko",
-            "probability": 0.055541729998411775,
+            "probability": 0.05544745685259748,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "fighter_submission",
-            "probability": 0.011576315885477542,
+            "probability": 0.011537086979581456,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "fighter_decision",
-            "probability": 0.0041825861390458775,
+            "probability": 0.004208468304907338,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "fighter_other",
-            "probability": 5.0940420929076585e-05,
+            "probability": 4.89267573857831e-05,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "opponent_ko_tko",
-            "probability": 0.016503991749652478,
+            "probability": 0.016510518141908657,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "opponent_submission",
-            "probability": 0.009505125944610034,
+            "probability": 0.009486369131659518,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "opponent_decision",
-            "probability": 0.0017750994346248385,
+            "probability": 0.0017850704237351237,
             "start_seconds": 300
           },
           {
             "end_seconds": 600,
             "outcome": "fighter_ko_tko",
-            "probability": 0.04456019318075369,
+            "probability": 0.044470489963258274,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "fighter_submission",
-            "probability": 0.010149599521355607,
+            "probability": 0.010115781912409872,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "fighter_decision",
-            "probability": 0.006464090460244357,
+            "probability": 0.006493721965714023,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "fighter_other",
-            "probability": 4.9981548659925755e-05,
+            "probability": 4.795552918658492e-05,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "opponent_ko_tko",
-            "probability": 0.013330562713970004,
+            "probability": 0.013335514382724624,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "opponent_submission",
-            "probability": 0.00815863077392986,
+            "probability": 0.00814297859284841,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "opponent_decision",
-            "probability": 0.0027017878305374437,
+            "probability": 0.002713325636826894,
             "start_seconds": 450
           },
           {
             "end_seconds": 750,
             "outcome": "fighter_ko_tko",
-            "probability": 0.035585945349257714,
+            "probability": 0.03550439665743251,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "fighter_submission",
-            "probability": 0.008857909202169304,
+            "probability": 0.008829227115176754,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "fighter_decision",
-            "probability": 0.009944289004854126,
+            "probability": 0.009974319119122884,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "fighter_other",
-            "probability": 4.881582889719576e-05,
+            "probability": 4.67897668706754e-05,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "opponent_ko_tko",
-            "probability": 0.010717950509571932,
+            "probability": 0.010722073530106431,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "opponent_submission",
-            "probability": 0.0069707653397399405,
+            "probability": 0.006958033350388477,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "opponent_decision",
-            "probability": 0.0040933942687128985,
+            "probability": 0.0041055223609093635,
             "start_seconds": 600
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_ko_tko",
-            "probability": 0.03338900086616121,
+            "probability": 0.03337022348181068,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_submission",
-            "probability": 0.011247477856604272,
+            "probability": 0.011217466072361845,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_decision",
-            "probability": 0.27881748779220494,
+            "probability": 0.2791213084738914,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_other",
-            "probability": 8.145294830315655e-05,
+            "probability": 7.799951062590221e-05,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "opponent_ko_tko",
-            "probability": 0.007399958411642773,
+            "probability": 0.007427049737947093,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "opponent_submission",
-            "probability": 0.008431694448851402,
+            "probability": 0.008421499556196806,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "opponent_decision",
-            "probability": 0.11123795607957036,
+            "probability": 0.11136584622683335,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_decision",
-            "probability": 0.01984064370397265,
+            "probability": 0.019940227007161384,
             "start_seconds": 900
           },
           {
             "end_seconds": 900,
             "outcome": "opponent_decision",
-            "probability": 0.007915689472741232,
+            "probability": 0.007955896548168417,
             "start_seconds": 900
           }
         ],
@@ -4202,29 +4202,29 @@
       },
       "matchup_id": "matchup_e585f86ca80b5dc74bf0d3d3739940c2743eb72c085db1179add95af6be6ae33",
       "method_probabilities": {
-        "decision": 0.4533800480411394,
-        "ko_tko": 0.4189725540760218,
-        "other": 0.0003363579439050376,
-        "submission": 0.1273110399389337
+        "decision": 0.45412331127932004,
+        "ko_tko": 0.41857643589026466,
+        "other": 0.0003228475967740539,
+        "submission": 0.12697740523364134
       },
       "opponent_id": "1a97a3ef4c758fae",
       "opponent_name": "Gokhan Saricam",
       "schedule_basis": "ufc_standard_non_main_non_title",
       "scheduled_rounds": 3,
       "terminal_probabilities": {
-        "fighter_decision": 0.3237184428423245,
-        "fighter_ko_tko": 0.3251329742792431,
-        "fighter_other": 0.0003363579439050376,
-        "fighter_submission": 0.07018884915071547,
-        "opponent_decision": 0.12966160519881492,
-        "opponent_ko_tko": 0.0938395797967787,
+        "fighter_decision": 0.32424532129309497,
+        "fighter_ko_tko": 0.32467116864381784,
+        "fighter_other": 0.0003228475967740539,
+        "fighter_submission": 0.06996043520082688,
+        "opponent_decision": 0.12987798998622507,
+        "opponent_ko_tko": 0.09390526724644682,
         "opponent_other": 0.0,
-        "opponent_submission": 0.05712219078821822
+        "opponent_submission": 0.05701697003281445
       },
       "total_round_over_probabilities": {
-        "0.5": 0.8570857361581912,
-        "1.5": 0.6399952771127059,
-        "2.5": 0.47836136158005205
+        "0.5": 0.8572119914159106,
+        "1.5": 0.6403576464979726,
+        "2.5": 0.4788975166149969
       },
       "total_round_over_probability_posteriors": {
         "0.5": {
@@ -4238,16 +4238,16 @@
           "status": "unavailable"
         },
         "2.5": {
-          "calibration_artifact_sha256": "90a07f28f4ad5c47f373c8d884164b3fc700f024c4cee83c781be3884f91ccfd",
+          "calibration_artifact_sha256": "a90f9184f0dd1967de16f8a3f247d1fef8d719763fbbac9228f7a51d2fb32829",
           "calibration_trained_through": "2026-12-12",
           "calibration_training_events": 19,
           "calibration_training_fights": 242,
-          "nominal_over_probability": 0.47836136158005205,
+          "nominal_over_probability": 0.4788975166149969,
           "policy_version": "bayesian-logistic-total-calibration-v1",
           "posterior_interval_mass": 0.8,
-          "posterior_lower_over_probability": 0.47564779631591747,
-          "posterior_mean_over_probability": 0.4825204230557644,
-          "posterior_upper_over_probability": 0.48891329227277697,
+          "posterior_lower_over_probability": 0.4762509554962348,
+          "posterior_mean_over_probability": 0.4829535812709342,
+          "posterior_upper_over_probability": 0.48918821341423624,
           "schedule_contract_version": "verified-pre-fight-schedule-v1",
           "status": "available"
         }
@@ -4258,10 +4258,10 @@
       "division": "Women's Strawweight",
       "fighter_id": "e94085e821bd81de",
       "fighter_name": "Sam Hughes",
-      "fighter_win_probability": 0.7794058531665986,
+      "fighter_win_probability": 0.7790344563547977,
       "forecast_status": "candidate_model",
       "joint_outcome_grid": {
-        "decision_mass_before_scheduled_end": 0.0585265560956886,
+        "decision_mass_before_scheduled_end": 0.05900091259086823,
         "execution_enabled": false,
         "limitations": [
           "interval_times_not_exact_finish_times",
@@ -4273,265 +4273,265 @@
           {
             "end_seconds": 150,
             "outcome": "fighter_ko_tko",
-            "probability": 0.0986133130106238,
+            "probability": 0.0985237500093443,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "fighter_submission",
-            "probability": 0.030074586815890817,
+            "probability": 0.030068519930467823,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "fighter_decision",
-            "probability": 0.0038396772342324825,
+            "probability": 0.003891600122055223,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "fighter_other",
-            "probability": 7.141347755528305e-05,
+            "probability": 6.89145980656409e-05,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "opponent_ko_tko",
-            "probability": 0.029073726401446322,
+            "probability": 0.02917497537905944,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "opponent_submission",
-            "probability": 0.014678548610777447,
+            "probability": 0.014697561315288224,
             "start_seconds": 0
           },
           {
             "end_seconds": 150,
             "outcome": "opponent_decision",
-            "probability": 0.0008651465519281204,
+            "probability": 0.0008755005982379472,
             "start_seconds": 0
           },
           {
             "end_seconds": 300,
             "outcome": "fighter_ko_tko",
-            "probability": 0.07552863739424462,
+            "probability": 0.07541173969833466,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "fighter_submission",
-            "probability": 0.025172517120672463,
+            "probability": 0.025160721207902758,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "fighter_decision",
-            "probability": 0.0056650753205465575,
+            "probability": 0.005730672383682843,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "fighter_other",
-            "probability": 6.689224923538493e-05,
+            "probability": 6.446310565931365e-05,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "opponent_ko_tko",
-            "probability": 0.022418606893546664,
+            "probability": 0.022488853277855957,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "opponent_submission",
-            "probability": 0.012027931800748714,
+            "probability": 0.012040271978174885,
             "start_seconds": 150
           },
           {
             "end_seconds": 300,
             "outcome": "opponent_decision",
-            "probability": 0.0012570908775046115,
+            "probability": 0.0012700205682608806,
             "start_seconds": 150
           },
           {
             "end_seconds": 450,
             "outcome": "fighter_ko_tko",
-            "probability": 0.057956461216383245,
+            "probability": 0.057830554973906795,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "fighter_submission",
-            "probability": 0.02110900342938821,
+            "probability": 0.02109378397386354,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "fighter_decision",
-            "probability": 0.008373957803176306,
+            "probability": 0.008454799786717045,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "fighter_other",
-            "probability": 6.277482729080656e-05,
+            "probability": 6.04131660424492e-05,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "opponent_ko_tko",
-            "probability": 0.01731931273728841,
+            "probability": 0.017367787545949684,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "opponent_submission",
-            "probability": 0.00987444985181657,
+            "probability": 0.009882064588263621,
             "start_seconds": 300
           },
           {
             "end_seconds": 450,
             "outcome": "opponent_decision",
-            "probability": 0.001830028184656854,
+            "probability": 0.0018458033756829704,
             "start_seconds": 300
           },
           {
             "end_seconds": 600,
             "outcome": "fighter_ko_tko",
-            "probability": 0.04430098628745878,
+            "probability": 0.04417667606193808,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "fighter_submission",
-            "probability": 0.017633159710963072,
+            "probability": 0.017615832724202453,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "fighter_decision",
-            "probability": 0.012330400214033903,
+            "probability": 0.012425628066164079,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "fighter_other",
-            "probability": 5.868357713225711e-05,
+            "probability": 5.639871938777834e-05,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "opponent_ko_tko",
-            "probability": 0.013328277065331346,
+            "probability": 0.013360999879620385,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "opponent_submission",
-            "probability": 0.008075253883086471,
+            "probability": 0.008079348731161522,
             "start_seconds": 450
           },
           {
             "end_seconds": 600,
             "outcome": "opponent_decision",
-            "probability": 0.0026538123279341986,
+            "probability": 0.0026722518881291558,
             "start_seconds": 450
           },
           {
             "end_seconds": 750,
             "outcome": "fighter_ko_tko",
-            "probability": 0.033411759465880285,
+            "probability": 0.033295927081837415,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "fighter_submission",
-            "probability": 0.014533391326573983,
+            "probability": 0.014514907147569847,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "fighter_decision",
-            "probability": 0.017914223717801644,
+            "probability": 0.018017551515367117,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "fighter_other",
-            "probability": 5.412800831005128e-05,
+            "probability": 5.194805480840085e-05,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "opponent_ko_tko",
-            "probability": 0.010120262693140576,
+            "probability": 0.010141351200903233,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "opponent_submission",
-            "probability": 0.0065158920064673645,
+            "probability": 0.006517295619962094,
             "start_seconds": 600
           },
           {
             "end_seconds": 750,
             "outcome": "opponent_decision",
-            "probability": 0.003797143863873923,
+            "probability": 0.003817084286570971,
             "start_seconds": 600
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_ko_tko",
-            "probability": 0.017181318805560366,
+            "probability": 0.017087606359273467,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_submission",
-            "probability": 0.010114004076588336,
+            "probability": 0.010069304609576618,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_decision",
-            "probability": 0.2752811665837459,
+            "probability": 0.2753078828103825,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_other",
-            "probability": 4.9499455549468585e-05,
+            "probability": 4.7285003704297054e-05,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "opponent_ko_tko",
-            "probability": 0.003829495394369277,
+            "probability": 0.0038357166235538885,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "opponent_submission",
-            "probability": 0.004319569926454375,
+            "probability": 0.004307085425907123,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "opponent_decision",
-            "probability": 0.056553398607394195,
+            "probability": 0.056536444160242866,
             "start_seconds": 750
           },
           {
             "end_seconds": 900,
             "outcome": "fighter_decision",
-            "probability": 0.010008822037760682,
+            "probability": 0.01000757524454325,
             "start_seconds": 900
           },
           {
             "end_seconds": 900,
             "outcome": "opponent_decision",
-            "probability": 0.002056199155635855,
+            "probability": 0.002055127202377407,
             "start_seconds": 900
           }
         ],
@@ -4540,29 +4540,29 @@
       },
       "matchup_id": "matchup_052079450ed901b43000f577a3a365383ac47f01afacd7fed5746f5365b56a3d",
       "method_probabilities": {
-        "decision": 0.4024261424802252,
-        "ko_tko": 0.42308215736527366,
-        "other": 0.00036339159507325154,
-        "submission": 0.17412830855942782
+        "decision": 0.40290794200841423,
+        "ko_tko": 0.42269593809157724,
+        "other": 0.00034942264766788,
+        "submission": 0.1740466972523405
       },
       "opponent_id": "d7c3816669784109",
       "opponent_name": "Karolina Kowalkiewicz",
       "schedule_basis": "ufc_standard_non_main_non_title",
       "scheduled_rounds": 3,
       "terminal_probabilities": {
-        "fighter_decision": 0.33341332291129744,
-        "fighter_ko_tko": 0.32699247618015104,
-        "fighter_other": 0.00036339159507325154,
-        "fighter_submission": 0.11863666248007688,
-        "opponent_decision": 0.06901281956892776,
-        "opponent_ko_tko": 0.0960896811851226,
+        "fighter_decision": 0.33383570992891204,
+        "fighter_ko_tko": 0.3263262541846347,
+        "fighter_other": 0.00034942264766788,
+        "fighter_submission": 0.11852306959358304,
+        "opponent_decision": 0.06907223207950221,
+        "opponent_ko_tko": 0.09636968390694257,
         "opponent_other": 0.0,
-        "opponent_submission": 0.05549164607935094
+        "opponent_submission": 0.055523627658757464
       },
       "total_round_over_probabilities": {
-        "0.5": 0.8227835878975458,
-        "1.5": 0.5641208481910462,
-        "2.5": 0.37939347404305834
+        "0.5": 0.8226991780474814,
+        "1.5": 0.563997228417184,
+        "2.5": 0.37925402743956155
       },
       "total_round_over_probability_posteriors": {
         "0.5": {
@@ -4576,16 +4576,16 @@
           "status": "unavailable"
         },
         "2.5": {
-          "calibration_artifact_sha256": "90a07f28f4ad5c47f373c8d884164b3fc700f024c4cee83c781be3884f91ccfd",
+          "calibration_artifact_sha256": "a90f9184f0dd1967de16f8a3f247d1fef8d719763fbbac9228f7a51d2fb32829",
           "calibration_trained_through": "2026-12-12",
           "calibration_training_events": 19,
           "calibration_training_fights": 242,
-          "nominal_over_probability": 0.37939347404305834,
+          "nominal_over_probability": 0.37925402743956155,
           "policy_version": "bayesian-logistic-total-calibration-v1",
           "posterior_interval_mass": 0.8,
-          "posterior_lower_over_probability": 0.36495320526555886,
-          "posterior_mean_over_probability": 0.40225433710996683,
-          "posterior_upper_over_probability": 0.43732474076067007,
+          "posterior_lower_over_probability": 0.36479850437400596,
+          "posterior_mean_over_probability": 0.40214034176184665,
+          "posterior_upper_over_probability": 0.43724995549285883,
           "schedule_contract_version": "verified-pre-fight-schedule-v1",
           "status": "available"
         }
@@ -4598,12 +4598,12 @@
   "model_version": "candidate-discrete-time-competing-risks-v2-verified-schedules",
   "omitted_training_unknown_schedule": 0,
   "paper_only": true,
-  "publication_sha256": "5d329347cf51ad423916bc555446c1962ccf05b54aff94681138ce3843ab0d96",
+  "publication_sha256": "34fd01be0dcb71b333a2404731da2f92af42cf8d4395b126f44f117a07577323",
   "schedule_contract": "five rounds for UFCStats title labels and the first-listed main event; otherwise three rounds",
   "schedule_contract_version": "verified-pre-fight-schedule-v1",
   "schema_version": 1,
   "selected_c": 0.01,
-  "source_commit_sha": "307788903a9cd9bbe06298d85a379574d2a3e7bc",
+  "source_commit_sha": "677b0f73cee0a2468f4aaa1967de5ff16d64be83",
   "training_fights": 1180,
   "training_input_sha256": "1dc033d817fdacd997ccd1071d957be042a2f95adb6c3d9ff12f2e6e97bd85f4",
   "training_risk_rows": 5370,
